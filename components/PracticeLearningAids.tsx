@@ -96,7 +96,7 @@ export function PracticeExplanationHint({
       <button
         ref={triggerRef}
         type="button"
-        className="lt-btn-ghost lt-hint-trigger inline-flex items-center gap-2 px-4 py-2 text-sm"
+        className="lt-aid-trigger lt-hint-trigger"
         dir={copy.dir}
         lang={copy.lang}
         aria-haspopup="dialog"

@@ -28,14 +28,14 @@ export default function PracticeKeywordControl({
   if (!keywords.length) return null;
   const copy = keywordDialogCopy(language);
   return (
-    <div className="mt-4">
+    <div className={sectionLabel ? 'mt-4' : 'shrink-0'}>
       {sectionLabel ? (
         <h3 className="mb-2 text-sm font-bold text-[#102D4E]">{sectionLabel}</h3>
       ) : null}
       <button
         ref={triggerRef}
         type="button"
-        className="inline-flex min-h-11 items-center rounded-full border border-[#168CBA]/40 bg-[#E7F4F9] px-4 text-sm font-bold text-[#168CBA]"
+        className="lt-aid-trigger lt-keyword-trigger"
         dir={copy.dir}
         lang={copy.lang}
         aria-haspopup="dialog"
@@ -44,6 +44,9 @@ export default function PracticeKeywordControl({
         data-testid="practice-keyword-trigger"
         onClick={() => setOpen(true)}
       >
+        <svg viewBox="0 0 24 24" aria-hidden className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M4 7h16M4 12h16M4 17h10" />
+        </svg>
         {copy.triggerLabel}
       </button>
       <PracticeKeywordDialog

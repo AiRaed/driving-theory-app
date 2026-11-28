@@ -17,6 +17,7 @@ import DvsaLicenceNotice from '@/components/DvsaLicenceNotice';
 import TopicGlyph from '@/components/TopicGlyph';
 import BilingualLabel from '@/components/BilingualLabel';
 import { enLabel } from '@/lib/i18n/ui-strings';
+import { isRtlLang } from '@/lib/i18n/languages';
 import PaywallOverlay from '@/components/PaywallOverlay';
 import ContentMaintenanceNotice from '@/components/ContentMaintenanceNotice';
 import { useAccess } from '@/lib/providers/AccessProvider';
@@ -1163,12 +1164,19 @@ export default function PracticePage() {
               return null;
             })()}
 
-            <div className="mt-4 flex items-center justify-between gap-3">
+            <div
+              className="mt-4 flex flex-wrap items-center gap-2"
+              dir={isRtlLang(translationLang) ? 'rtl' : 'ltr'}
+            >
               <PracticeExplanationHint
                 questionId={currentQuestion.id}
                 language={translationLang === 'ar' ? 'ar' : 'en'}
               />
-              <span className="practice-voice">
+              <PracticeKeywordControl
+                questionId={currentQuestion.id}
+                language={translationLang === 'ar' ? 'ar' : 'en'}
+              />
+              <span className="practice-voice ms-auto">
                 <TTSButton
                   text={currentQuestion.promptEn}
                   options={shuffledOptions}
@@ -1553,11 +1561,6 @@ export default function PracticePage() {
                 </div>
               );
             })()}
-
-            <PracticeKeywordControl
-              questionId={currentQuestion.id}
-              language={translationLang === 'ar' ? 'ar' : 'en'}
-            />
 
             <div className="mt-6 flex flex-wrap items-center gap-2">
               <button
