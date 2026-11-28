@@ -1029,6 +1029,40 @@
     background: var(--teal);
   }
 
+  /* Dashboard progress card. Motion only when the learner has not asked for less. */
+  @media (prefers-reduced-motion: no-preference) {
+    .lt-dash-ring-on {
+      transition: stroke-dashoffset 900ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .lt-dash-seg-on {
+      transition: width 800ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .lt-dash-stat-on {
+      animation: lt-dash-stat 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .lt-dash-stat-on:nth-child(2) {
+      animation-delay: 70ms;
+    }
+
+    .lt-dash-stat-on:nth-child(3) {
+      animation-delay: 140ms;
+    }
+  }
+
+  @keyframes lt-dash-stat {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     *,
     *::before,

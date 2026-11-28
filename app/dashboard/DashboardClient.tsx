@@ -229,6 +229,7 @@ export default function DashboardClient() {
           progress={learningProgress.summary.overall}
           lang={lang}
           status={learningProgress.status}
+          variant="dashboard"
           showRemaining
           showCompleted
         />

@@ -5,13 +5,14 @@ import {
   applyLatestAnswer,
   completionPercent,
   formatCompletionPercent,
+  formatDashboardPercent,
   incorrectQuestionIds,
   isTopicFullyAnswered,
   summariseProgress,
   topicEntryChoice,
 } from './calculate';
 import type { TopicProgress } from './types';
-import { progressCopy, progressDir } from './copy';
+import { progressCopy, progressDir, progressMotivation } from './copy';
 import { buildRetrySession, tallyRetrySession } from './retry';
 import type { ProgressAnswer, ProgressQuestionRef } from './types';
 
@@ -114,6 +115,12 @@ run('small completion totals keep one decimal place', () => {
   assert.equal(formatCompletionPercent(50), '50');
   assert.equal(formatCompletionPercent(0), '0');
   assert.equal(formatCompletionPercent(100), '100');
+  assert.equal(formatDashboardPercent(0), '0.0');
+  assert.equal(formatDashboardPercent(0.4), '0.4');
+  assert.equal(formatDashboardPercent(50), '50.0');
+  assert.equal(formatDashboardPercent(66.66), '66.7');
+  assert.equal(formatDashboardPercent(100), '100.0');
+  assert.equal(formatDashboardPercent(Number.NaN), '0.0');
 });
 
 run('skipped questions stay unanswered', () => {
@@ -178,6 +185,28 @@ run('english and arabic progress labels are both present', () => {
   assert.ok(ar.allCorrected.length > 0);
   assert.equal(progressDir('ar'), 'rtl');
   assert.equal(progressDir('en'), 'ltr');
+  assert.notEqual(en.motivateStart, ar.motivateStart);
+  assert.notEqual(en.motivateComplete, ar.motivateComplete);
+  assert.equal(
+    progressMotivation('en', { total: 10, answered: 0, incorrect: 0 }),
+    en.motivateStart
+  );
+  assert.equal(
+    progressMotivation('en', { total: 10, answered: 4, incorrect: 1 }),
+    en.motivateContinue
+  );
+  assert.equal(
+    progressMotivation('en', { total: 10, answered: 10, incorrect: 0 }),
+    en.motivateComplete
+  );
+  assert.equal(
+    progressMotivation('en', { total: 10, answered: 10, incorrect: 2 }),
+    en.motivateReview
+  );
+  assert.equal(
+    progressMotivation('ar', { total: 0, answered: 0, incorrect: 0 }),
+    ar.motivateEmptyBank
+  );
 });
 
 run('a retry session stays stable after a question is corrected', () => {
@@ -325,6 +354,16 @@ run('practice restart does not delete saved progress', () => {
   const dashboard = fs.readFileSync(path.join(root, 'app/dashboard/DashboardClient.tsx'), 'utf8');
   assert.match(dashboard, /useLearnerProgress\(Boolean\(user\) && statusConfirmed, user\?\.id\)/);
   assert.match(dashboard, /<LearningProgressPanel/);
+  assert.match(dashboard, /variant="dashboard"/);
+  assert.doesNotMatch(page, /variant="dashboard"/);
+  const panel = fs.readFileSync(path.join(root, 'components/LearningProgressPanel.tsx'), 'utf8');
+  assert.match(panel, /variant === 'dashboard'/);
+  assert.match(panel, /formatDashboardPercent/);
+  assert.match(panel, /progressMotivation/);
+  assert.match(panel, /progress\.correct/);
+  assert.match(panel, /shown\.incorrect/);
+  assert.match(panel, /shown\.unanswered/);
+  assert.match(panel, /prefers-reduced-motion/);
 });
 
 run('progress saves do not trust a client correctness flag', () => {

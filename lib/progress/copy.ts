@@ -26,6 +26,11 @@ export interface ProgressCopy {
   retryRemaining: string;
   backToTopics: string;
   allCorrected: string;
+  motivateStart: string;
+  motivateContinue: string;
+  motivateComplete: string;
+  motivateReview: string;
+  motivateEmptyBank: string;
 }
 
 const EN: ProgressCopy = {
@@ -54,6 +59,11 @@ const EN: ProgressCopy = {
   retryRemaining: 'Retry Remaining Incorrect Questions ({n})',
   backToTopics: 'Back to Practice Topics',
   allCorrected: 'Great work! You have corrected all your incorrect answers in this topic.',
+  motivateStart: 'Start with one question. Each answer moves this forward.',
+  motivateContinue: 'You are building momentum. Keep going.',
+  motivateComplete: 'Every published question is answered. Excellent work.',
+  motivateReview: 'Every question is answered. Review the ones you missed.',
+  motivateEmptyBank: 'Published questions will appear here when they are available.',
 };
 
 const AR: ProgressCopy = {
@@ -82,6 +92,11 @@ const AR: ProgressCopy = {
   retryRemaining: 'إعادة الأسئلة غير الصحيحة المتبقية ({n})',
   backToTopics: 'العودة إلى مواضيع التدريب',
   allCorrected: 'أحسنت! لقد صحّحت كل إجاباتك غير الصحيحة في هذا الموضوع.',
+  motivateStart: 'ابدأ بسؤال واحد. كل إجابة تحرّك هذا التقدّم.',
+  motivateContinue: 'أنت تتقدّم بثبات. واصل التدريب.',
+  motivateComplete: 'أجبت عن كل الأسئلة المنشورة. أحسنت.',
+  motivateReview: 'أجبت عن كل الأسئلة. راجع ما لم تكن إجابته صحيحة.',
+  motivateEmptyBank: 'ستظهر الأسئلة المنشورة هنا عندما تصبح متاحة.',
 };
 
 export function progressCopy(lang: string): ProgressCopy {
@@ -94,4 +109,18 @@ export function progressDir(lang: string): 'rtl' | 'ltr' {
 
 export function fillProgress(template: string, values: Record<string, number | string>): string {
   return template.replace(/\{(\w+)\}/g, (_, key: string) => String(values[key] ?? ''));
+}
+
+/** Supportive line for the dashboard card. Uses the real counts only. */
+export function progressMotivation(
+  lang: string,
+  progress: { total: number; answered: number; incorrect: number }
+): string {
+  const copy = progressCopy(lang);
+  if (progress.total <= 0) return copy.motivateEmptyBank;
+  if (progress.answered <= 0) return copy.motivateStart;
+  if (progress.answered >= progress.total) {
+    return progress.incorrect > 0 ? copy.motivateReview : copy.motivateComplete;
+  }
+  return copy.motivateContinue;
 }

@@ -24,6 +24,13 @@ export function completionPercent(part: number, whole: number): number {
   return Math.round((part / whole) * 1000) / 10;
 }
 
+/** Dashboard ring label. Same rounding, always one decimal: 0 → "0.0", 100 → "100.0". */
+export function formatDashboardPercent(value: number): string {
+  const rounded = Math.round(Number(value) * 10) / 10;
+  if (!Number.isFinite(rounded)) return '0.0';
+  return rounded.toFixed(1);
+}
+
 /** 50 stays "50". 0.4 stays "0.4". */
 export function formatCompletionPercent(value: number): string {
   const rounded = Math.round(value * 10) / 10;
