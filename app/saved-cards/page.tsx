@@ -60,11 +60,11 @@ function SavedWave() {
     >
       <path
         d="M0 36c90 28 170-22 280-4 100 16 150 30 250 8 110-24 170-34 270-6 90 26 150 6 230-8 60-10 110 0 170 12v42H0Z"
-        fill="rgba(22,140,186,0.55)"
+        fill="rgba(210,236,245,0.48)"
       />
       <path
         d="M0 56c130 16 210-18 340 0 110 14 170 16 270 0 120-18 190-6 290 8 80 10 150 2 300-6v22H0Z"
-        fill="rgba(22,140,186,0.28)"
+        fill="rgba(8,72,98,0.34)"
       />
     </svg>
   );
@@ -250,7 +250,7 @@ export default function SavedCardsPage() {
   return (
     <div dir="ltr" className="min-h-screen overflow-x-clip bg-[#F7F9FC] pb-28 md:pb-10">
       <div className="mx-auto w-full min-w-0 max-w-[1120px] px-4 py-4 sm:px-6 sm:py-6">
-        <section className="relative overflow-hidden rounded-[22px] bg-[#102D4E] px-4 pb-7 pt-4 text-white shadow-[0_12px_28px_rgba(16,45,78,0.12)] sm:px-7 sm:pb-8 sm:pt-6">
+        <section className="relative overflow-hidden rounded-[22px] bg-[#168CBA] px-4 pb-7 pt-4 text-white shadow-[0_12px_28px_rgba(16,45,78,0.12)] sm:px-7 sm:pb-8 sm:pt-6">
           <SavedWave />
           <div className="relative z-[1] flex items-center gap-3 sm:gap-4">
             <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white/10 sm:h-14 sm:w-14">

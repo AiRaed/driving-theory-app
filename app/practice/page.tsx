@@ -87,8 +87,8 @@ function shuffleArray<T>(array: T[]): T[] {
 function PracticeWave() {
   return (
     <svg aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-14 w-full sm:h-16" viewBox="0 0 1200 80" preserveAspectRatio="none">
-      <path d="M0 36c90 28 170-22 280-4 100 16 150 30 250 8 110-24 170-34 270-6 90 26 150 6 230-8 60-10 110 0 170 12v42H0Z" fill="rgba(22,140,186,0.55)" />
-      <path d="M0 56c130 16 210-18 340 0 110 14 170 16 270 0 120-18 190-6 290 8 80 10 150 2 300-6v22H0Z" fill="rgba(22,140,186,0.28)" />
+      <path d="M0 36c90 28 170-22 280-4 100 16 150 30 250 8 110-24 170-34 270-6 90 26 150 6 230-8 60-10 110 0 170 12v42H0Z" fill="rgba(255,196,198,0.42)" />
+      <path d="M0 56c130 16 210-18 340 0 110 14 170 16 270 0 120-18 190-6 290 8 80 10 150 2 300-6v22H0Z" fill="rgba(120,14,18,0.34)" />
     </svg>
   );
 }
@@ -832,7 +832,7 @@ export default function PracticePage() {
       <div className={cn('mx-auto w-full min-w-0 px-4 py-4 sm:px-6 sm:py-6', showTopicsGrid ? 'max-w-[1120px]' : 'max-w-[1000px]')}>
         {showTopicsGrid ? (
           <>
-            <section className="relative overflow-hidden rounded-[22px] bg-[#102D4E] px-4 pb-7 pt-4 text-white shadow-[0_12px_28px_rgba(16,45,78,0.12)] sm:px-7 sm:pb-8 sm:pt-6">
+            <section className="relative overflow-hidden rounded-[22px] bg-[#D71920] px-4 pb-7 pt-4 text-white shadow-[0_12px_28px_rgba(16,45,78,0.12)] sm:px-7 sm:pb-8 sm:pt-6">
               <PracticeWave />
               <div className="relative z-[1] flex flex-wrap items-center gap-3 sm:gap-4">
                 <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white/10 sm:h-14 sm:w-14">
@@ -931,7 +931,7 @@ export default function PracticePage() {
             </button>
 
             <article className="w-full min-w-0 overflow-hidden rounded-[22px] border border-[#E6EDF5] bg-white shadow-[0_12px_28px_rgba(16,45,78,0.06)]">
-              <header className="relative overflow-hidden bg-[#102D4E] px-4 pb-6 pt-3.5 text-white sm:px-6 sm:pb-7 sm:pt-5">
+              <header className="relative overflow-hidden bg-[#D71920] px-4 pb-6 pt-3.5 text-white sm:px-6 sm:pb-7 sm:pt-5">
                 <PracticeWave />
                 <div className="relative z-[1] flex items-center gap-3">
                   <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10 text-white sm:h-11 sm:w-11">
