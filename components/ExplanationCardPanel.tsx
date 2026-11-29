@@ -1,5 +1,6 @@
 'use client';
 
+import AiIllustrationCaption from '@/components/AiIllustrationCaption';
 import ArabicDraftNote from '@/components/ArabicDraftNote';
 import SaveCardButton from '@/components/SaveCardButton';
 import {
@@ -46,12 +47,15 @@ export default function ExplanationCardPanel({
   return (
     <div>
       {imageUrl ? (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
-          src={imageUrl}
-          alt={card.image_alt || copy.imageAltFallback}
-          className="lt-hint-dialog-image"
-        />
+        <div className="lt-ai-illustration">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={imageUrl}
+            alt={card.image_alt || copy.imageAltFallback}
+            className="lt-hint-dialog-image lt-ai-illustration-image"
+          />
+          <AiIllustrationCaption language={language} imageUrl={imageUrl} />
+        </div>
       ) : null}
       {videoUrl ? (
         isDirectVideo(videoUrl) ? (

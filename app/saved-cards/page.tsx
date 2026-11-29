@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import AiIllustrationCaption from '@/components/AiIllustrationCaption';
 import PracticeHintDialog from '@/components/PracticeHintDialog';
 import PracticeKeywordDialog from '@/components/PracticeKeywordDialog';
 import { savedCardLanguageView } from '@/lib/i18n/arabic/display';
@@ -350,12 +351,15 @@ export default function SavedCardsPage() {
                       </span>
                     </header>
                     {learner.image_url ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={learner.image_url}
-                        alt={learner.image_alt || ''}
-                        className="block h-auto w-full max-h-[min(52vh,24rem)] object-contain"
-                      />
+                      <div className="lt-ai-illustration lt-ai-illustration-inline">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={learner.image_url}
+                          alt={learner.image_alt || ''}
+                          className="block h-auto w-full max-h-[min(52vh,24rem)] object-contain"
+                        />
+                        <AiIllustrationCaption language={lang} imageUrl={learner.image_url} />
+                      </div>
                     ) : null}
                     <div className="flex min-w-0 flex-1 flex-col px-4 pb-4 pt-3">
                       {copy.englishBody ? (
@@ -424,12 +428,15 @@ export default function SavedCardsPage() {
                       </span>
                     </header>
                     {card.image_url ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={card.image_url}
-                        alt={card.image_alt || ''}
-                        className="lt-hint-dialog-image"
-                      />
+                      <div className="lt-ai-illustration">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={card.image_url}
+                          alt={card.image_alt || ''}
+                          className="lt-hint-dialog-image lt-ai-illustration-image"
+                        />
+                        <AiIllustrationCaption language={lang} imageUrl={card.image_url} />
+                      </div>
                     ) : card.video_url && /\.(mp4|webm|ogg)(\?|#|$)/i.test(card.video_url) ? (
                       <video className="lt-hint-dialog-image" src={card.video_url} controls playsInline />
                     ) : card.video_url ? (

@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
+import AiIllustrationCaption from '@/components/AiIllustrationCaption';
 import ArabicDraftNote from '@/components/ArabicDraftNote';
 import { keywordDisplay } from '@/lib/i18n/arabic/display';
 import { useSessionUserId } from '@/lib/saved-cards/useSessionUserId';
@@ -348,12 +349,15 @@ export default function PracticeKeywordDialog({
         </header>
         <div className="lt-keyword-card-scroll">
           {showImage && keyword.image_url ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={keyword.image_url}
-              alt={keyword.image_alt || copy.imageAltFallback}
-              className="lt-keyword-card-image object-contain"
-            />
+            <div className="lt-ai-illustration">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={keyword.image_url}
+                alt={keyword.image_alt || copy.imageAltFallback}
+                className="lt-keyword-card-image lt-ai-illustration-image object-contain"
+              />
+              <AiIllustrationCaption language={language} imageUrl={keyword.image_url} />
+            </div>
           ) : null}
           <p
             id={descriptionId}
