@@ -7,7 +7,7 @@ import { hintDialogCopy, type PracticeHintCard } from '@/lib/learning-cards/hint
 
 type HintCard = PracticeHintCard;
 
-function usePublishedExplanation(questionId: string, language: string) {
+export function usePublishedExplanation(questionId: string, language: string) {
   const [card, setCard] = useState<HintCard | null>(null);
   useEffect(() => {
     let cancelled = false;
@@ -19,9 +19,9 @@ function usePublishedExplanation(questionId: string, language: string) {
       .then((body) => {
         if (cancelled) return;
         const explanation = body.explanation || null;
-        const text = String(explanation?.explanation || '').trim();
-        const explanationAr = String(body.explanation_ar || '').trim();
-        if (!text && !explanationAr) {
+        const text = typeof explanation?.explanation === 'string' ? explanation.explanation : '';
+        const explanationAr = typeof body.explanation_ar === 'string' ? body.explanation_ar : '';
+        if (!text.trim() && !explanationAr.trim()) {
           setCard(null);
           return;
         }

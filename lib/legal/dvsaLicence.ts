@@ -25,11 +25,9 @@ export const REVISION_NOT_LIVE_TEST =
 export const REVISION_NOT_LIVE_TEST_AR =
   'هذه أسئلة مراجعة من DVSA. ليست أسئلة الاختبار النظري المباشر.';
 
-export const HINT_DISCLAIMER =
-  'This learning hint has been created by LingoTheory and is separate from the DVSA revision material.';
+export const HINT_DISCLAIMER = 'This is the official DVSA explanation.';
 
-export const HINT_DISCLAIMER_AR =
-  'أُعدّ تلميح التعلم هذا من قِبل LingoTheory وهو منفصل عن مادة المراجعة الخاصة بـ DVSA.';
+export const HINT_DISCLAIMER_AR = 'هذا هو الشرح الرسمي من DVSA.';
 
 export const KEYWORD_DISCLAIMER =
   'This keyword card has been created by LingoTheory as additional learning support and is not part of the DVSA revision material.';

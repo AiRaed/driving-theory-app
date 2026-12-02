@@ -37,9 +37,9 @@ export default function ExplanationCardPanel({
   const copy = hintDialogCopy(language);
   const media = hintMediaVisibility(card);
   const storedArabic = String(card.language || '').trim().toLowerCase() === 'ar';
-  const english = storedArabic ? '' : String(card.explanation || '').trim();
-  const arabic = String(card.explanation_ar || (storedArabic ? card.explanation : '') || '').trim();
-  const showArabic = isArabicHintLanguage(language) && arabic.length > 0;
+  const english = storedArabic ? '' : String(card.explanation || '');
+  const arabic = String(card.explanation_ar || (storedArabic ? card.explanation : '') || '');
+  const showArabic = isArabicHintLanguage(language) && arabic.trim().length > 0;
   const imageUrl = media.image && card.image_url ? card.image_url : '';
   const videoUrl = media.video && card.video_url ? card.video_url : '';
   const describedByEnglish = Boolean(english);
@@ -76,7 +76,12 @@ export default function ExplanationCardPanel({
           />
         )
       ) : null}
-      {english ? (
+      {english.trim() ? (
+        <p dir={copy.dir} lang={copy.lang} className="lt-hint-dialog-kicker" data-testid="dvsa-explanation-attribution">
+          {copy.officialLabel}
+        </p>
+      ) : null}
+      {english.trim() ? (
         <p
           id={describedByEnglish ? descriptionId : undefined}
           dir="ltr" lang="en"
@@ -86,7 +91,10 @@ export default function ExplanationCardPanel({
         </p>
       ) : null}
       {showArabic ? (
-        <div className={english ? 'mt-3' : undefined}>
+        <div className={english.trim() ? 'mt-3' : undefined}>
+          <p dir="rtl" lang="ar" className="lt-hint-dialog-kicker">
+            {copy.arabicTranslationLabel}
+          </p>
           <ArabicDraftNote show={card.arabic_review === 'draft'} />
           <p
             id={describedByEnglish ? undefined : descriptionId}
@@ -116,6 +124,16 @@ export default function ExplanationCardPanel({
       >
         {copy.disclaimer}
       </p>
+      {imageUrl || videoUrl ? (
+        <p
+          dir={copy.dir}
+          lang={copy.lang}
+          className="lt-hint-dialog-note"
+          data-testid="lingo-media-note"
+        >
+          {copy.mediaDisclaimer}
+        </p>
+      ) : null}
     </div>
   );
 }

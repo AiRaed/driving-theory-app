@@ -9,6 +9,7 @@ import PracticeLearningAids, {
   PracticeExplanationHint,
 } from '@/components/PracticeLearningAids';
 import PracticeKeywordControl from '@/components/PracticeKeywordControl';
+import PracticeHighwayCodeControl from '@/components/PracticeHighwayCodeControl';
 import { shouldSelectAnswer } from '@/lib/keyword-cards/keywordActivation';
 import AnswerOptionContent from '@/components/AnswerOptionContent';
 import ArabicDraftNote from '@/components/ArabicDraftNote';
@@ -1173,6 +1174,10 @@ export default function PracticePage() {
                 language={translationLang === 'ar' ? 'ar' : 'en'}
               />
               <PracticeKeywordControl
+                questionId={currentQuestion.id}
+                language={translationLang === 'ar' ? 'ar' : 'en'}
+              />
+              <PracticeHighwayCodeControl
                 questionId={currentQuestion.id}
                 language={translationLang === 'ar' ? 'ar' : 'en'}
               />

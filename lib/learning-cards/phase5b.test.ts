@@ -213,6 +213,7 @@ run('Practice mounts learning aids; Mock Test does not', () => {
   const mock = readFileSync(path.join(root, 'app/mock-test/page.tsx'), 'utf8');
   assert.ok(practice.includes('PracticeLearningAids'));
   assert.ok(practice.includes('PracticeExplanationHint'));
+  assert.ok(!practice.includes('PracticeOfficialExplanation'));
   assert.ok(!mock.includes('PracticeLearningAids'));
   assert.ok(!mock.includes('KeywordInlineText'));
   assert.ok(!mock.includes('SaveCardButton'));

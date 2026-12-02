@@ -1,0 +1,5803 @@
+{
+  "schema": "lingotheory.ar_keyword_drafts.v1",
+  "language": "ar",
+  "review_status": "draft",
+  "human_reviewed": false,
+  "published": false,
+  "do_not_write_database": true,
+  "do_not_publish": true,
+  "review_required": true,
+  "keyword_count": 290,
+  "note": "Arabic content for the existing canonical keyword cards. Not a second card. Not published.",
+  "keywords": [
+    {
+      "draft_id": "kw_20-mph-zone",
+      "term_en": "20 mph zone",
+      "term_normalized": "20 mph zone",
+      "translation_ar": "منطقة 20 ميلاً في الساعة",
+      "explanation_ar": "منطقة يكون حد السرعة فيها 20 ميلاً في الساعة. تعني إشارة النهاية أن هذا القيد قد انتهى وأن قيد 30 ميلاً في الساعة يبدأ. انظر حولك من كل الجهات قبل أن تزيد السرعة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2299"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_999",
+      "term_en": "999",
+      "term_normalized": "999",
+      "translation_ar": "999",
+      "explanation_ar": "رقم هاتف خدمات الطوارئ في المملكة المتحدة. يمكن للموظف أيضاً أن يوجهك إلى أقرب جهاز إزالة الرجفان متاح للعموم.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2957",
+        "AB2958",
+        "AB2959"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_accelerator",
+      "term_en": "Accelerator",
+      "term_normalized": "accelerator",
+      "translation_ar": "دواسة الوقود",
+      "explanation_ar": "الدواسة التي تزيد سرعة المحرك. إذا اقتحم أحدهم أمامك، خفف الضغط عليها وتراجع إلى الخلف بدلاً من الكبح بحدة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1062",
+        "BB1069",
+        "BB1271",
+        "BB1455",
+        "BB1500",
+        "BB1579",
+        "BB1741"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_advanced-driver-assistance",
+      "term_en": "Advanced driver assistance",
+      "term_normalized": "advanced driver assistance",
+      "translation_ar": "أنظمة مساعدة السائق",
+      "explanation_ar": "أنظمة تساعد السائق، مثل مثبت السرعة التكيفي. هي ليست قيادة ذاتية. تبقى أنت المسؤول، ويجب أن تكون مستعداً لتولي القيادة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB4430",
+        "BB4431",
+        "BB4433",
+        "BB4434",
+        "BB4435",
+        "BB4437"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_advanced-stop-line",
+      "term_en": "Advanced stop line",
+      "term_normalized": "advanced stop line",
+      "translation_ar": "خط التوقف المتقدم",
+      "explanation_ar": "صندوق فيه خطان للتوقف عند إشارات المرور حتى ينتظر راكبو الدراجات أمام بقية المرور. عندما يكون الضوء أحمر، توقف عند الخط الأول.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2860"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_airbag",
+      "term_en": "Airbag",
+      "term_normalized": "airbag",
+      "translation_ar": "الوسادة الهوائية",
+      "explanation_ar": "وسادة تنتفخ في تصادم خطير. قد تصيب الوسادة الهوائية الأمامية طفلاً إصابة خطيرة إذا كان في مقعد مواجه للخلف، لذلك يجب إطفاؤها أو نقل المقعد إلى مكان آخر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1640",
+        "BB1770"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_airway",
+      "term_en": "Airway",
+      "term_normalized": "airway",
+      "translation_ar": "مجرى الهواء",
+      "explanation_ar": "الممر من الفم والأنف إلى الرئتين. بعد وضع مصاب في وضع الإفاقة، تأكد أن المجرى يبقى مفتوحاً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2870",
+        "AB2917",
+        "AB2920",
+        "AB2927",
+        "AB2928"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_alcohol",
+      "term_en": "Alcohol",
+      "term_normalized": "alcohol",
+      "translation_ar": "الكحول",
+      "explanation_ar": "يضعف الكحول تقديرك للسرعة وتناسق حركتك وسيطرتك، وقد يجعلك مفرط الثقة. هناك عواقب خطيرة إذا قدت وقد تكون فوق حد القيادة تحت تأثير الكحول.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2902",
+        "BB1109",
+        "BB1113",
+        "BB1459"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_amber-reflective-studs",
+      "term_en": "Amber reflective studs",
+      "term_normalized": "amber reflective studs",
+      "translation_ar": "المسامير العاكسة الكهرمانية",
+      "explanation_ar": "مسامير طريق سريع على الحافة اليمنى لمسار المركبات، بجانب الفاصل الأوسط.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2242",
+        "AB2424"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_anti-dazzle-mirror",
+      "term_en": "Anti-dazzle mirror",
+      "term_normalized": "anti-dazzle mirror",
+      "translation_ar": "مرآة مانعة للإبهار",
+      "explanation_ar": "وضع في المرآة الداخلية يخفف وهج الأضواء الأمامية خلفك ليلاً. تبقى الأضواء ظاهرة، لكن الإبهار يقل.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1674"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_anti-lock-brakes",
+      "term_en": "Anti-lock brakes",
+      "term_normalized": "anti-lock brakes",
+      "translation_ar": "المكابح المانعة للانغلاق",
+      "explanation_ar": "نظام يساعد على منع انغلاق العجلات عند الكبح بقوة. إذا بقي ضوء التحذير لنظام ABS مضاءً، فافحص المكابح قبل مواصلة السير. يستطيع الدليل أو الورشة إخبارك إن كان آمناً أن تقود إلى هناك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1036",
+        "BB1317",
+        "BB1322",
+        "BB1660"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_anticipation",
+      "term_en": "Anticipation",
+      "term_normalized": "anticipation",
+      "translation_ar": "التوقع",
+      "explanation_ar": "قراءة الطريق مبكراً، حتى يتسع الوقت لتخفيف السرعة أو تغيير موضعك قبل أن يبلغك الخطر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2036",
+        "AB2117",
+        "AB2160",
+        "AB2384",
+        "AB2717",
+        "AB2820",
+        "AB2830",
+        "BB1225",
+        "BB1444",
+        "BB1500",
+        "BB1512",
+        "BB1622",
+        "BB1672"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_aquaplaning",
+      "term_en": "Aquaplaning",
+      "term_normalized": "aquaplaning",
+      "translation_ar": "التزحلق على الماء",
+      "explanation_ar": "عندما يرتفع الإطار فوق طبقة من الماء ويفقد تماسه بالطريق. قد يصبح المقود خفيفاً فجأة. خفف الضغط ولا تكبح حتى يعود إحساس المقود طبيعياً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1405"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_arm-signal",
+      "term_en": "Arm signal",
+      "term_normalized": "arm signal",
+      "translation_ar": "إشارة بالذراع",
+      "explanation_ar": "إشارة باليد تُستخدم حتى يرى مستخدمو الطريق الآخرون ما تنوي فعله، مثلاً إذا كانت إشارات الانعطاف لا تُرى. يبيّن دليل الطريق (Highway Code) هذه الإشارات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2407",
+        "AB2408",
+        "AB2892",
+        "BB1237"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_automatic-transmission",
+      "term_en": "Automatic transmission",
+      "term_normalized": "automatic transmission",
+      "translation_ar": "ناقل حركة أوتوماتيكي",
+      "explanation_ar": "علبة تروس تغيّر الغيار عنك. عندما توقف وأنت مواجه لنزول، اختر وضع Park إذا كانت السيارة أوتوماتيكية. يُستخدم الضغط الكامل على دواسة الوقود عندما تحتاج إلى غيار أدنى لتسارع أسرع.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1075",
+        "BB1596"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_bleeding",
+      "term_en": "Bleeding",
+      "term_normalized": "bleeding",
+      "translation_ar": "النزيف",
+      "explanation_ar": "فقدان كمية خطيرة من الدم. إذا لم يكن في الجرح جسم عالق، أضجع الشخص إن أمكن واضغط بثبات بمادة نظيفة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2855",
+        "AB2931"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_blind-spot",
+      "term_en": "Blind spot",
+      "term_normalized": "blind spot",
+      "translation_ar": "النقطة العمياء",
+      "explanation_ar": "المنطقة حول مركبتك التي لا تُظهرها المرايا. انظر حولك، بما في ذلك من فوق كتفك، قبل الانطلاق أو تغيير المسار أو الانعطاف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2001",
+        "AB2123",
+        "AB2160",
+        "AB2687",
+        "BB1145",
+        "BB1147",
+        "BB1390",
+        "BB1626"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_blind-spot-monitoring",
+      "term_en": "Blind-spot monitoring",
+      "term_normalized": "blind-spot monitoring",
+      "translation_ar": "مراقبة النقطة العمياء",
+      "explanation_ar": "حساسات تحذرك من مركبة في النقطة العمياء. تعمل فقط إذا كانت الحساسات نظيفة، وهي لا تغني عن النظر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB4432"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_blue-badge",
+      "term_en": "Blue Badge",
+      "term_normalized": "blue badge",
+      "translation_ar": "الشارة الزرقاء",
+      "explanation_ar": "شارة لشخص ذي إعاقة. أوقف في موقف ذوي الإعاقة فقط عندما تحملها أنت أو أحد الركاب، واعرضها بحيث تُقرأ عبر الزجاج الأمامي. استخدام مكان مخصص لسائقي ذوي الإعاقة غير قانوني إلا إذا كان مسموحاً لك. تمنح هذه الأماكن مساحة إضافية لمن حركتهم محدودة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1528",
+        "BB1784"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_blue-flashing-lights",
+      "term_en": "Blue flashing lights",
+      "term_normalized": "blue flashing lights",
+      "translation_ar": "أضواء زرقاء وامضة",
+      "explanation_ar": "أضواء وامضة لونها أزرق على مركبة طوارئ مثل سيارة الإسعاف. انسحب إلى الجانب حيث تستطيع المرور بأمان.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2029",
+        "AB2031"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_bollard",
+      "term_en": "Bollard",
+      "term_normalized": "bollard",
+      "translation_ar": "حاجز عمودي",
+      "explanation_ar": "عمود قصير ثابت يُستخدم لفصل جزء من الطريق أو حمايته. لا تفترض أن مركبة عريضة تستطيع العبور إذا سدّت هذه الأعمدة الفجوة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2031"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_box-junction",
+      "term_en": "Box junction",
+      "term_normalized": "box junction",
+      "translation_ar": "تقاطع الصندوق الأصفر",
+      "explanation_ar": "صندوق متقاطع لونه أصفر عند تقاطع، يُرسم حتى لا يُسد التقاطع. لا تدخل إلا إذا كان مخرجك خالياً. يجوز أن تنتظر داخل الصندوق للانعطاف يميناً إذا كان مخرجك خالياً، لكن حركة قادمة، أو مركبات أخرى تنتظر الانعطاف يميناً، تمنعك من الانعطاف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2211",
+        "AB2281",
+        "AB2282",
+        "BB1355"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_brake-fade",
+      "term_en": "Brake fade",
+      "term_normalized": "brake fade",
+      "translation_ar": "ضعف المكابح",
+      "explanation_ar": "فقدان المكابح قوتها لارتفاع حرارتها، وقد يحدث ذلك في نزول طويل. اختر غيار أدنى حتى لا تُبقي قدمك ضاغطة على المكابح.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1408"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_brake-fluid",
+      "term_en": "Brake fluid",
+      "term_normalized": "brake fluid",
+      "translation_ar": "سائل المكابح",
+      "explanation_ar": "السائل الذي ينقل القوة من دواسة المكابح إلى المكابح. إذا انخفض المستوى كثيراً، قد يدخل الهواء وتفشل المكابح. افحصه كثيراً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2940"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_brake-lights",
+      "term_en": "Brake lights",
+      "term_normalized": "brake lights",
+      "translation_ar": "أضواء المكابح",
+      "explanation_ar": "أضواء لونها أحمر في المؤخرة تضيء عند الضغط على دواسة المكابح، لتنبّه السائقين خلفك إلى أنك تُبطئ.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1014",
+        "BB1198",
+        "BB1339",
+        "BB1622",
+        "BB1685"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_breakaway-cable",
+      "term_en": "Breakaway cable",
+      "term_normalized": "breakaway cable",
+      "translation_ar": "كبل الانفصال",
+      "explanation_ar": "كبل يشغّل مكابح المقطورة إذا انفصلت المقطورة، ثم ينقطع حتى تستطيع مركبة القطر الابتعاد.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1708"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_breakdown",
+      "term_en": "Breakdown",
+      "term_normalized": "breakdown",
+      "translation_ar": "العطل",
+      "explanation_ar": "عندما لا تعود المركبة صالحة للقيادة. حذّر المرور الآخر. على طريق سريع، استخدم الكتف الصلب أو منطقة الطوارئ، واستخدم هاتف الطوارئ إن أمكن.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2232",
+        "AB2525",
+        "AB2690",
+        "AB2786",
+        "AB2790",
+        "AB2843",
+        "AB2847",
+        "AB2856",
+        "AB2857",
+        "AB2951",
+        "BB1252",
+        "BB1254",
+        "BB1301",
+        "BB1481",
+        "BB1575",
+        "BB1602",
+        "BB1670",
+        "BB1688",
+        "BB1704",
+        "BB1785"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_bright-clothing",
+      "term_en": "Bright clothing",
+      "term_normalized": "bright clothing",
+      "translation_ar": "ملابس ساطعة",
+      "explanation_ar": "ملابس يسهل رؤيتها. يرتديها راكبو الدراجات النارية حتى يلاحظهم الآخرون، خصوصاً عند التقاطعات وفي الضوء الضعيف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2156",
+        "AB2941"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_broken-white-line",
+      "term_en": "Broken white line",
+      "term_normalized": "broken white line",
+      "translation_ar": "خط أبيض متقطع",
+      "explanation_ar": "خط لونه أبيض مكوّن من قطع. في وسط الطريق، القطع القصيرة والفراغات الأطول هي خط الوسط المعتاد. القطع الأطول تنبّه إلى خطر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2676",
+        "BB1747"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_built-up-area",
+      "term_en": "Built-up area",
+      "term_normalized": "built-up area",
+      "translation_ar": "منطقة مبنية",
+      "explanation_ar": "منطقة فيها مبانٍ، مثل بلدة أو قرية. بعض القواعد أشد هناك، ومنها الأوقات التي يجوز فيها استخدام البوق ليلاً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2039",
+        "AB2056",
+        "AB2634",
+        "AB2754",
+        "BB1076"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_bunching",
+      "term_en": "Bunching",
+      "term_normalized": "bunching",
+      "translation_ar": "التكدس",
+      "explanation_ar": "تكوّن المرور في مجموعات متقاربة بفجوات قصيرة. تُستخدم حدود السرعة المتغيرة على الطرق السريعة لتقليل ذلك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2792",
+        "AB2839"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_burns",
+      "term_en": "Burns",
+      "term_normalized": "burns",
+      "translation_ar": "الحروق",
+      "explanation_ar": "إصابة الجلد بالحرارة. برّد الحرق بماء نظيف بارد لمدة 20 دقيقة على الأقل. لا تفقع البثور، لأن ذلك قد يسبب عدوى.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2930"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_bus-lane",
+      "term_en": "Bus lane",
+      "term_normalized": "bus lane",
+      "translation_ar": "مسار الحافلات",
+      "explanation_ar": "مسار مخصص للحافلات، وأحياناً للدراجات أو سيارات الأجرة أو الدراجات النارية، في الأوقات المبينة على الإشارة. إذا كانت الإشارة بلا أوقات، فإنه يعمل طوال الليل والنهار.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2335",
+        "AB2336",
+        "AB2886",
+        "BB1022",
+        "BB1581"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_bus-stop",
+      "term_en": "Bus stop",
+      "term_normalized": "bus stop",
+      "translation_ar": "موقف الحافلات",
+      "explanation_ar": "مكان محدد تتوقف فيه الحافلة للركاب. لا توقف حيث تعيق الحافلة أو الناس أثناء الصعود والنزول.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2129",
+        "AB2189",
+        "AB2559",
+        "AB2717",
+        "AB2718",
+        "AB2733",
+        "AB2848",
+        "BB1148",
+        "BB1162"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_caravan",
+      "term_en": "Caravan",
+      "term_normalized": "caravan",
+      "translation_ar": "كرفان",
+      "explanation_ar": "مقطورة سكن تُقطر خلف سيارة. وزّع الحمولة حتى تبقى ثابتة، وركّب مثبت المقطورة على قضيب القطر حيث يساعد ذلك. تُبقى خارج المسار الأيمن في طريق سريع ذي ثلاثة مسارات إلا عندما تُغلق المسارات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1207",
+        "BB1209",
+        "BB1271",
+        "BB1679",
+        "BB1689",
+        "BB1706",
+        "BB1707",
+        "BB1735",
+        "BB1737"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_cardiopulmonary-resuscitation",
+      "term_en": "Cardiopulmonary resuscitation",
+      "term_normalized": "cardiopulmonary resuscitation",
+      "translation_ar": "الإنعاش القلبي الرئوي",
+      "explanation_ar": "الضغط بقوة وسرعة على وسط الصدر عندما لا يتنفس الشخص بشكل طبيعي. تصف الأسئلة نحو ضغطتين في كل ثانية. للبالغ يقولون نحو 5 إلى 6 سنتيمترات بكلتا اليدين. للطفل يقولون يجوز استخدام يد واحدة والضغط نحو 4 إلى 5 سنتيمترات. للرضيع يقولون إصبعين ونحو ثلث عمق الصدر. استمر حتى يتنفس الشخص بشكل طبيعي، أو يتولى مختص الأمر، أو يطلب منك جهاز AED التوقف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2865",
+        "AB2905",
+        "AB2927",
+        "AB2928",
+        "AB2946",
+        "AB2959",
+        "AB2961",
+        "AB2962",
+        "AB2964"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_carriageway",
+      "term_en": "Carriageway",
+      "term_normalized": "carriageway",
+      "translation_ar": "مسار المركبات",
+      "explanation_ar": "جزء الطريق الذي تسير عليه المركبات، لا رصيف المشاة ولا جانب الطريق العشبي.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2236",
+        "AB2242",
+        "AB2244",
+        "AB2424",
+        "AB2570",
+        "AB2575",
+        "AB2576",
+        "AB2612",
+        "AB2786",
+        "AB2846",
+        "AB2882",
+        "BB1081",
+        "BB1199",
+        "BB1220",
+        "BB1235",
+        "BB1481",
+        "BB1649"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_casualty",
+      "term_en": "Casualty",
+      "term_normalized": "casualty",
+      "translation_ar": "مصاب",
+      "explanation_ar": "شخص مصاب. لا تنقل مصاباً إلا إذا وُجد خطر إضافي. كلما وصل العون المناسب أسرع، تحسنت فرصته.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2855",
+        "AB2862",
+        "AB2865",
+        "AB2870",
+        "AB2905",
+        "AB2924",
+        "AB2928",
+        "AB2932",
+        "AB2934",
+        "AB2946",
+        "AB2958",
+        "AB2959",
+        "AB2960",
+        "AB2962",
+        "AB2963",
+        "AB2964"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_catalytic-converter",
+      "term_en": "Catalytic converter",
+      "term_normalized": "catalytic converter",
+      "translation_ar": "المحول الحفاز",
+      "explanation_ar": "وحدة في منظومة العادم تقلل الغازات السامة الخارجة من المحرك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2508",
+        "BB1655"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_central-reservation",
+      "term_en": "Central reservation",
+      "term_normalized": "central reservation",
+      "translation_ar": "الفاصل الأوسط",
+      "explanation_ar": "الشريط الذي يفصل الاتجاهين على طريق مزدوج أو طريق سريع. إذا لم يكن عمقه كافياً لحماية مركبتك، فعامل الجانبين كطريق واحد.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2242",
+        "AB2419",
+        "AB2612",
+        "AB2755",
+        "BB1204",
+        "BB1632"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_centre-line",
+      "term_en": "Centre line",
+      "term_normalized": "centre line",
+      "translation_ar": "خط الوسط",
+      "explanation_ar": "خط أبيض متقطع في وسط الطريق يفصل المرور المتقابل. عندما تصبح القطع أطول من الفراغات، فهو خط التحذير.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2401",
+        "AB2624"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_chicane",
+      "term_en": "Chicane",
+      "term_normalized": "chicane",
+      "translation_ar": "منعطف التهدئة",
+      "explanation_ar": "تعريج مقصود يضيّق الطريق أو يحنيه حتى يضطر المرور إلى تخفيف السرعة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2064",
+        "AB2524",
+        "AB2723"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_child-restraint",
+      "term_en": "Child restraint",
+      "term_normalized": "child restraint",
+      "translation_ar": "مقعد الأطفال",
+      "explanation_ar": "مقعد طفل أو مقعد رافع مصنوع وفق حجم الطفل. إذا كنت تقل ركاباً دون 14 عاماً، فيجب أن تتأكد من استخدامهم حزام الأمان أو مقعد أطفال مناسباً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1280",
+        "BB1347",
+        "BB1754",
+        "BB1755",
+        "BB1763",
+        "BB1765"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_circular-traffic-sign",
+      "term_en": "Circular traffic sign",
+      "term_normalized": "circular traffic sign",
+      "translation_ar": "إشارة مرور دائرية",
+      "explanation_ar": "الإشارة الدائرية تعطي أمراً. الإشارات ذات الدائرة التي لونها أحمر هي في الغالب إشارات منع. إشارة التوقف ثمانية الأضلاع حتى تكون بارزة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2293",
+        "AB2294",
+        "AB2295"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_clearway",
+      "term_en": "Clearway",
+      "term_normalized": "clearway",
+      "translation_ar": "طريق ممنوع التوقف",
+      "explanation_ar": "قيد تُظهره إشارة ويعني أنه يجب ألا تتوقف. التوقف هناك يرجح أن يسد حركة المرور.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2262",
+        "AB2314",
+        "AB2316",
+        "AB2670",
+        "BB1527"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_clutch",
+      "term_en": "Clutch",
+      "term_normalized": "clutch",
+      "translation_ar": "القابض",
+      "explanation_ar": "الدواسة التي تفصل المحرك عن العجلات أثناء تغيير الغيار. إبقاء الضغط عليها أثناء حركة السيارة هو السير والغيار غير معشّق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1433",
+        "BB1686",
+        "BB1717",
+        "BB1742"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_coasting",
+      "term_en": "Coasting",
+      "term_normalized": "coasting",
+      "translation_ar": "السير والغيار غير معشّق",
+      "explanation_ar": "السير والعجلات حرة مع إبقاء القابض مضغوطاً، أو مع ذراع الغيار في الغيار المحايد. تقل السيطرة، ولا يستطيع المحرك المساعدة على إبطاء السيارة أو تثبيتها.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1686",
+        "BB1717",
+        "BB1742",
+        "BB1744"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_comprehensive-insurance",
+      "term_en": "Comprehensive insurance",
+      "term_normalized": "comprehensive insurance",
+      "translation_ar": "تأمين شامل",
+      "explanation_ar": "وثيقة تأمين مركبة أوسع من تغطية الطرف الثالث. يقابلها الشرح الرسمي بتأمين ضد الغير، الذي لا يدفع تعويض الضرر اللاحق بمركبتك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2264",
+        "BB1713"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_concentration",
+      "term_en": "Concentration",
+      "term_normalized": "concentration",
+      "translation_ar": "التركيز",
+      "explanation_ar": "إبقاء انتباهك على الطريق. في الرحلة الطويلة، خطط لتوقفات الراحة. توصي الأسئلة باستراحة لا تقل عن 15 دقيقة بعد كل 2 ساعات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2139",
+        "AB2558",
+        "BB1117",
+        "BB1123",
+        "BB1204",
+        "BB1564"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_contraflow",
+      "term_en": "Contraflow",
+      "term_normalized": "contraflow",
+      "translation_ar": "سير باتجاه معاكس",
+      "explanation_ar": "ترتيب مؤقت، غالباً عند أعمال الطريق، يُوجَّه فيه المرور إلى مسار المركبات المعاكس ويمر بجانب المركبات القادمة بدون الحاجز المعتاد.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2335",
+        "AB2336",
+        "AB2379",
+        "AB2611",
+        "AB2612",
+        "AB2944",
+        "BB1690"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_controlled-parking-zone",
+      "term_en": "Controlled parking zone",
+      "term_normalized": "controlled parking zone",
+      "translation_ar": "منطقة وقوف خاضعة للرقابة",
+      "explanation_ar": "منطقة تبقى قواعد الوقوف فيها سارية إلى أن تمر بالإشارة التي تحدد نهاية المنطقة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2669"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_convex-mirror",
+      "term_en": "Convex mirror",
+      "term_normalized": "convex mirror",
+      "translation_ar": "مرآة محدبة",
+      "explanation_ar": "مرآة مقوّسة إلى الخارج حتى ترى مساحة أوسع. تبدو الأشياء أصغر وأبعد مما هي عليه، وهي لا تُظهر مع ذلك كل النقطة العمياء.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2687"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_countdown-markers",
+      "term_en": "Countdown markers",
+      "term_normalized": "countdown markers",
+      "translation_ar": "علامات العد التنازلي",
+      "explanation_ar": "علامات قبل مخرج طريق سريع. يضعها الشرح الرسمي على مسافة 90 متراً (100 ياردة) بين الواحدة والأخرى، وتكون الأولى قبل طريق الانضمام أو الخروج بـ 270 متراً (300 ياردة).",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2241",
+        "BB1525"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_crawler-lane",
+      "term_en": "Crawler lane",
+      "term_normalized": "crawler lane",
+      "translation_ar": "مسار المركبات البطيئة",
+      "explanation_ar": "مسار إضافي في مقطع صعود شديد للمركبات البطيئة، حتى يستطيع المرور الأسرع التجاوز. يُسمى أيضاً مسار التسلق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2237",
+        "AB2381"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_crossroads",
+      "term_en": "Crossroads",
+      "term_normalized": "crossroads",
+      "translation_ar": "تقاطع رباعي",
+      "explanation_ar": "تقاطع يعبر فيه طريقان.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2179",
+        "AB2180",
+        "AB2343",
+        "AB2577",
+        "AB2579",
+        "AB2651",
+        "AB2739"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_cycle-lane",
+      "term_en": "Cycle lane",
+      "term_normalized": "cycle lane",
+      "translation_ar": "مسار الدراجات",
+      "explanation_ar": "مسار مرسوم لراكبي الدراجات. اقرأ الإشارات لمعرفة وقت عمله وأي مركبات أخرى، إن وُجدت، يجوز لها استخدامه.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1220",
+        "BB1747"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_cycle-route",
+      "term_en": "Cycle route",
+      "term_normalized": "cycle route",
+      "translation_ar": "طريق الدراجات",
+      "explanation_ar": "طريق مؤشّر مُعد لراكبي الدراجات. تعني إشارة التحذير أن واحداً منه أمامك. امنح راكبي الدراجات مسافة كافية إذا احتجت إلى تجاوزهم.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2346",
+        "AB2840",
+        "AB2854"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_dazzle",
+      "term_en": "Dazzle",
+      "term_normalized": "dazzle",
+      "translation_ar": "الإبهار",
+      "explanation_ar": "وهج الأضواء الأمامية الذي يصعّب الرؤية. اخفض أضواءك الأمامية من أجل حركة قادمة وعند السير خلف مركبة. إذا أبهرتك مركبة من الخلف، اضبط المرآة الداخلية على الوضع المانع للإبهار.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2606",
+        "BB1011",
+        "BB1014",
+        "BB1186",
+        "BB1339",
+        "BB1343",
+        "BB1473",
+        "BB1474",
+        "BB1566",
+        "BB1597",
+        "BB1637",
+        "BB1674",
+        "BB1680",
+        "BB1685"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_deaf-pedestrian",
+      "term_en": "Deaf pedestrian",
+      "term_normalized": "deaf pedestrian",
+      "translation_ar": "مشاة أصم",
+      "explanation_ar": "شخص قد لا يسمع المرور أو البوق. للكلب المدرَّب على مساعدة شخص أصم غطاء لونه أصفر أو عنابي. زد الحذر، لأن الشخص قد لا يلاحظ اقتراب المركبات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2851"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_defibrillator",
+      "term_en": "Defibrillator",
+      "term_normalized": "defibrillator",
+      "translation_ar": "جهاز إزالة الرجفان",
+      "explanation_ar": "جهاز، ويُسمى أيضاً AED، يمكنه إعطاء صدمة كهربائية لمحاولة إعادة تشغيل القلب. يجوز لأي شخص استخدام الجهاز العام. يعطي تعليمات منطوقة أو على الشاشة، ولن يعطي الصدمة إلا إذا كانت الصدمة مطلوبة. يمكن لموظف 999 أن يوجهك إلى أقرب جهاز.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2946",
+        "AB2957",
+        "AB2958",
+        "AB2959",
+        "AB2960",
+        "AB2962"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_diamond-shaped-sign",
+      "term_en": "Diamond-shaped sign",
+      "term_normalized": "diamond-shaped sign",
+      "translation_ar": "إشارة معيّنة الشكل",
+      "explanation_ar": "إشارة على شكل معيّن. في هذه الأسئلة تعطي تعليمات لسائقي الترام. ينبغي أن يفهمها السائقون الآخرون أيضاً حتى يتوقعوا حركة الترام.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2036"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_dipped-headlights",
+      "term_en": "Dipped headlights",
+      "term_normalized": "dipped headlights",
+      "translation_ar": "الأضواء الأمامية المنخفضة",
+      "explanation_ar": "شعاع الضوء الأمامي المعتاد، الموجَّه إلى الأسفل حتى يراك الآخرون بدون إبهارهم. استخدمها عندما يأتي المرور نحوك، وعندما تسير خلف مركبة، وعندما تكون الرؤية ضعيفة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2153",
+        "AB2754",
+        "AB2912",
+        "AB2942",
+        "BB1011",
+        "BB1474",
+        "BB1566",
+        "BB1597",
+        "BB1612",
+        "BB1637",
+        "BB1680",
+        "BB1681",
+        "BB1682",
+        "BB1749"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_disqualified",
+      "term_en": "Disqualified",
+      "term_normalized": "disqualified",
+      "translation_ar": "سحب الرخصة",
+      "explanation_ar": "منع صادر عن محكمة من القيادة. القيادة بدون التأمين قد تؤدي إلى غرامة أو نقاط الجزاء أو سحب الرخصة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2819"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_diversion",
+      "term_en": "Diversion",
+      "term_normalized": "diversion",
+      "translation_ar": "تحويل المسار",
+      "explanation_ar": "مسار مؤقت يلتف حول إغلاق. اتبع الرمز على الإشارات التي لونها أصفر. قد يكون ذلك الرمز مثلثاً أسود أو مربعاً أو دائرة أو معيّناً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2530"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_double-solid-white-lines",
+      "term_en": "Double solid white lines",
+      "term_normalized": "double solid white lines",
+      "translation_ar": "خطان أبيضان متصلان مزدوجان",
+      "explanation_ar": "خطان متصلان لونهما أبيض في وسط الطريق. يسمح السؤال الرسمي بعبورهما في حالات محدودة فقط، مثل تجاوز مركبة متوقفة، أو تجاوز راكب دراجة أو حصان أو مركبة صيانة تسير بسرعة 10 أميال في الساعة أو أقل، أو الانعطاف إلى طريق جانبي أو إلى عقار.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2396"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_double-white-lines",
+      "term_en": "Double white lines",
+      "term_normalized": "double white lines",
+      "translation_ar": "خطان أبيضان مزدوجان",
+      "explanation_ar": "خطوط لونها أبيض تمتد في وسط الطريق، وقد يكون كلاهما متصلاً أو يكون أحدهما متقطعاً. يجب ألا توقف أو تقف على طريق موسوم بها، حتى حيث يكون أحد الخطين متقطعاً، إلا لصعود الركاب أو إنزالهم.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2528"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_downhill",
+      "term_en": "Downhill",
+      "term_normalized": "downhill",
+      "translation_ar": "نزول",
+      "explanation_ar": "منحدر ينخفض في اتجاه سيرك. اختر غيار أدنى حتى يساعد المحرك على ضبط السرعة ولا تضعف المكابح.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2365",
+        "BB1075",
+        "BB1408",
+        "BB1433",
+        "BB1659",
+        "BB1717",
+        "BB1741"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_driving-licence",
+      "term_en": "Driving licence",
+      "term_normalized": "driving licence",
+      "translation_ar": "رخصة القيادة",
+      "explanation_ar": "الرخصة التي تبيّن ما يُسمح لك بقيادته. يجوز لضابط الشرطة أن يطلب الاطلاع عليها، مع التأمين، وحيث ينطبق ذلك، شهادة فحص الصلاحية (MOT).",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2874",
+        "AB2877",
+        "AB2936",
+        "BB1696"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_drowsiness",
+      "term_en": "Drowsiness",
+      "term_normalized": "drowsiness",
+      "translation_ar": "النعاس",
+      "explanation_ar": "النعاس، بما في ذلك النعاس الذي يسببه الدواء. لا تقد إذا جعلك الدواء ناعساً. راجع طبيبك إذا لم تكن متأكداً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1115",
+        "BB1116",
+        "BB1117",
+        "BB1120",
+        "BB1123",
+        "BB1779",
+        "BB4436"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_drugs",
+      "term_en": "Drugs",
+      "term_normalized": "drugs",
+      "translation_ar": "المخدرات",
+      "explanation_ar": "المخدرات، ومنها بعض الأدوية، قد تجعلك غير صالح للقيادة. الإدانة بالقيادة وأنت غير صالح بسبب الشراب أو المخدرات قد تجعل التأمين أغلى أيضاً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1112",
+        "BB1116",
+        "BB1564"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_dual-carriageway",
+      "term_en": "Dual carriageway",
+      "term_normalized": "dual carriageway",
+      "translation_ar": "طريق مزدوج",
+      "explanation_ar": "طريق يفصل الفاصل الأوسط فيه بين المرور في الاتجاهين المتقابلين. قد يكون لكل جانب أكثر من مسار.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2248",
+        "AB2269",
+        "AB2357",
+        "AB2358",
+        "AB2430",
+        "AB2616",
+        "AB2618",
+        "AB2660",
+        "AB2755",
+        "AB2766",
+        "AB2844",
+        "BB1207",
+        "BB1209",
+        "BB1240",
+        "BB1454",
+        "BB1575",
+        "BB1632",
+        "BB1670",
+        "BB1694",
+        "BB4431"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_dvla",
+      "term_en": "DVLA",
+      "term_normalized": "dvla",
+      "translation_ar": "وكالة ترخيص السائقين والمركبات (DVLA)",
+      "explanation_ar": "وكالة ترخيص السائقين والمركبات. تُبلغها عند تقديم إقرار عدم الاستخدام (SORN)، وعند تغيّر اسم الحائز أو عنوانه أو بيانات المركبة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2783",
+        "AB2878",
+        "AB2948",
+        "BB1538",
+        "BB1539",
+        "BB1568",
+        "BB1743"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_electronic-stability-control",
+      "term_en": "Electronic stability control",
+      "term_normalized": "electronic stability control",
+      "translation_ar": "نظام الثبات الإلكتروني",
+      "explanation_ar": "نظام يستشعر بدء فقدان السيارة للتماسك ويعدّل المكابح ليساعدك على إبقاء السيطرة. يضيء الضوء لحظة عند عمله. لا يستطيع إنقاذ سيارة فقدت تماسكها كله.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB4417"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_emergency-area",
+      "term_en": "Emergency area",
+      "term_normalized": "emergency area",
+      "translation_ar": "منطقة الطوارئ",
+      "explanation_ar": "موقف عليه إشارة خارج طريق سريع يمكنك التوقف فيه عند الطوارئ. استخدم هاتف الطوارئ واتبع التوجيه قبل العودة إلى الطريق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2786",
+        "AB2950",
+        "BB1259"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_emergency-telephone",
+      "term_en": "Emergency telephone",
+      "term_normalized": "emergency telephone",
+      "translation_ar": "هاتف الطوارئ",
+      "explanation_ar": "هاتف بجانب طريق سريع. هو أفضل من الهاتف المحمول لأن خدمات الطوارئ تستطيع معرفة مكانك. تشير الأسهم على أعمدة العلامات إلى أقرب هاتف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2232",
+        "AB2525",
+        "AB2575",
+        "AB2786",
+        "AB2846",
+        "AB2891",
+        "AB2950",
+        "BB1199",
+        "BB1649",
+        "BB1688",
+        "BB1704"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_emerging",
+      "term_en": "Emerging",
+      "term_normalized": "emerging",
+      "translation_ar": "الخروج إلى الطريق",
+      "explanation_ar": "الخروج من طريق جانبي أو تقاطع أو مدخل خاص إلى الطريق الذي تريد الانضمام إليه. تحقق من مدى الرؤية، وعلى طريق مزدوج تأكد أن الفاصل الأوسط يستطيع حمايتك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2100",
+        "AB2114",
+        "AB2151",
+        "AB2402",
+        "AB2403",
+        "AB2617",
+        "AB2628",
+        "AB2658",
+        "AB2739",
+        "AB2755",
+        "AB2829",
+        "BB1239",
+        "BB1632",
+        "BB1633",
+        "BB1727",
+        "BB1748"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_engine-braking",
+      "term_en": "Engine braking",
+      "term_normalized": "engine braking",
+      "translation_ar": "كبح المحرك",
+      "explanation_ar": "استخدام غيار أدنى ليساعد المحرك على إبطاء المركبة. يفيد ذلك في نزول طويل، حيث قد تسخن المكابح إذا اعتمدت عليها وحدها.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1073",
+        "BB1579",
+        "BB1659",
+        "BB1717",
+        "BB1742",
+        "BB1744"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_engine-oil",
+      "term_en": "Engine oil",
+      "term_normalized": "engine oil",
+      "translation_ar": "زيت المحرك",
+      "explanation_ar": "الزيت الذي يزلّق المحرك. زيادة الزيت ترفع الضغط في الداخل وقد تجعل موانع التسرب ترشح. أفرغ الكمية الزائدة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1508",
+        "BB1602",
+        "BB1756"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_etched-registration-number",
+      "term_en": "Etched registration number",
+      "term_normalized": "etched registration number",
+      "translation_ar": "رقم التسجيل المحفور",
+      "explanation_ar": "رقم تسجيل المركبة المحفور على النوافذ. وسيلة قليلة الكلفة لردع اللصوص المحترفين.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1416"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_exhaust-emissions",
+      "term_en": "Exhaust emissions",
+      "term_normalized": "exhaust emissions",
+      "translation_ar": "انبعاثات العادم",
+      "explanation_ar": "الغازات الخارجة من العادم. التسارع الهادئ والصيانة المنتظمة يساعدان على جعلها أنظف. يقلل المحول الحفاز الغازات السامة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2508",
+        "AB2707",
+        "BB1301",
+        "BB1302",
+        "BB1511",
+        "BB1557",
+        "BB1644",
+        "BB1722"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_eyesight",
+      "term_en": "Eyesight",
+      "term_normalized": "eyesight",
+      "translation_ar": "البصر",
+      "explanation_ar": "مدى جودة بصرك. يجب أن تستطيع قراءة لوحة الأرقام من المسافة المطلوبة. إذا احتجت إلى نظارة لذلك، فارتدها كلما قدت.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1457",
+        "BB1514",
+        "BB1546",
+        "BB1568"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_filler-cap",
+      "term_en": "Filler cap",
+      "term_normalized": "filler cap",
+      "translation_ar": "غطاء التعبئة",
+      "explanation_ar": "غطاء خزان الوقود. إذا كان مرتخياً فقد ينسكب الوقود ويجعل الطريق زلقاً، وخصوصاً الديزل عند المنعطفات والدوارات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1642",
+        "BB1643"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_filtering",
+      "term_en": "Filtering",
+      "term_normalized": "filtering",
+      "translation_ar": "التسلل بين الصفوف",
+      "explanation_ar": "عندما يتحرك سائق دراجة نارية بين مسارات المرور البطيء أو المتوقف. افحص المرايا والمناطق غير الظاهرة قبل تغيير المسار أو الاتجاه.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1147"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_first-aid",
+      "term_en": "First aid",
+      "term_normalized": "first aid",
+      "translation_ar": "الإسعاف الأولي",
+      "explanation_ar": "مساعدة فورية تُقدَّم لمصاب قبل أن تتولى خدمات الطوارئ.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2920"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_flashing-amber",
+      "term_en": "Flashing amber",
+      "term_normalized": "flashing amber",
+      "translation_ar": "ضوء كهرماني وامض",
+      "explanation_ar": "عند معبر بيليكان، يعني الضوء الكهرماني الوامض أن أفسح الطريق للمشاة الموجودين على المعبر. إذا خلا المعبر جاز لك المتابعة. يستخدم معبر بافين ضوءاً كهرماني ثابتاً بدلاً من ذلك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2012",
+        "AB2290",
+        "AB2292",
+        "AB2516",
+        "AB2529",
+        "AB2703",
+        "BB1139"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_flashing-amber-beacon",
+      "term_en": "Flashing amber beacon",
+      "term_normalized": "flashing amber beacon",
+      "translation_ar": "منارة كهرمانية وامضة",
+      "explanation_ar": "ضوء كهرماني وامض على مركبة بطيئة أو خاصة. يجب أن تُظهر المركبات الآلية التي يستخدمها ذوو الإعاقة واحداً منه على طريق مزدوج غير مقيد السرعة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2660",
+        "AB2696",
+        "AB2844"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_flood-water",
+      "term_en": "Flood water",
+      "term_normalized": "flood water",
+      "translation_ar": "مياه الفيضان",
+      "explanation_ar": "ماء ممتد عبر الطريق. بعد اجتيازه بالقيادة، سر ببطء واضغط المكابح برفق حتى تجف وتعود إلى العمل.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2639"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_fog",
+      "term_en": "Fog",
+      "term_normalized": "fog",
+      "translation_ar": "الضباب",
+      "explanation_ar": "ضباب كثيف يضعف الرؤية. استخدم الأضواء الأمامية المنخفضة. استخدم أضواء الضباب فقط ما دامت الرؤية ضعيفة بشدة، واترك فجوة أطول.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2425",
+        "AB2605",
+        "AB2822",
+        "AB2942",
+        "BB1177",
+        "BB1181",
+        "BB1330",
+        "BB1339",
+        "BB1598",
+        "BB1682",
+        "BB1683",
+        "BB1685",
+        "BB1774"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_fog-lights",
+      "term_en": "Fog lights",
+      "term_normalized": "fog lights",
+      "translation_ar": "أضواء الضباب",
+      "explanation_ar": "أضواء إضافية تُستخدم عند انخفاض شديد في الرؤية. استخدمها فقط أثناء الحاجة إليها، ثم أطفئها حتى لا تسبب الإبهار للآخرين.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2942",
+        "BB1325",
+        "BB1330",
+        "BB1339",
+        "BB1597",
+        "BB1683"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_following-too-closely",
+      "term_en": "Following too closely",
+      "term_normalized": "following too closely",
+      "translation_ar": "الاقتراب الزائد",
+      "explanation_ar": "القيادة بفجوة أقصر مما ينبغي خلف المركبة الأمامية. يحد ذلك من رؤيتك للطريق أمامك. إذا اقترب منك أحد أكثر مما ينبغي، فزد تدريجياً الفجوة أمامك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2022",
+        "AB2023",
+        "AB2611",
+        "AB2704",
+        "AB2911",
+        "AB2942"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_footbrake",
+      "term_en": "Footbrake",
+      "term_normalized": "footbrake",
+      "translation_ar": "دواسة المكابح",
+      "explanation_ar": "الدواسة التي تشغّل المكابح الرئيسية. الضغط عليها يشغّل أيضاً أضواء المكابح.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1014",
+        "BB1322"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_ford",
+      "term_en": "Ford",
+      "term_normalized": "ford",
+      "translation_ar": "مخاضة",
+      "explanation_ar": "موضع ضحل يمر فيه الطريق عبر جدول. اعبر ببطء وعلى غيار منخفض، ثم اختبر المكابح بعد الخروج، لأن الماء قد يقلل فعاليتها.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2821",
+        "BB1718"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_front-fog-lights",
+      "term_en": "Front fog lights",
+      "term_normalized": "front fog lights",
+      "translation_ar": "أضواء الضباب الأمامية",
+      "explanation_ar": "أضواء أمامية إضافية تُستخدم عند انخفاض شديد في الرؤية. يحد السؤال الرسمي استخدامها بنحو 100 متر (328 قدماً) أو أقل. أطفئها عندما تستطيع الرؤية إلى أبعد من ذلك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1325",
+        "BB1330"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_fuel-consumption",
+      "term_en": "Fuel consumption",
+      "term_normalized": "fuel consumption",
+      "translation_ar": "استهلاك الوقود",
+      "explanation_ar": "كمية الوقود التي تستهلكها المركبة. التسارع السريع والكبح الشديد وإطارات ناقصة الهواء وحامل السقف المتروك على السيارة كلها تزيدها. النظر بعيداً إلى الأمام، حتى لا تحتاج إلى كبح حاد، يستهلك وقوداً أقل، ويصفه أحد الأسئلة بأنه يحسّن السلامة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2062",
+        "AB2637",
+        "AB2641",
+        "AB2830",
+        "BB1052",
+        "BB1301",
+        "BB1302",
+        "BB1304",
+        "BB1500",
+        "BB1710",
+        "BB1722",
+        "BB1723",
+        "BB1741"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_gantry",
+      "term_en": "Gantry",
+      "term_normalized": "gantry",
+      "translation_ar": "جسر الإشارات",
+      "explanation_ar": "هيكل فوق طريق سريع يحمل إشارات وحدود السرعة للمسارات. يجب أن تتوقف إذا ظهرت إشارة الإغلاق الحمراء فوق كل مسار.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2749",
+        "AB2856"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_give-way",
+      "term_en": "Give way",
+      "term_normalized": "give way",
+      "translation_ar": "أفسح الطريق",
+      "explanation_ar": "دع مستخدمي الطريق الآخرين يمرون أولاً. لا تجعلهم يبطئون أو يتوقفون من أجلك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2012",
+        "AB2033",
+        "AB2102",
+        "AB2119",
+        "AB2122",
+        "AB2219",
+        "AB2292",
+        "AB2320",
+        "AB2352",
+        "AB2392",
+        "AB2403",
+        "AB2573",
+        "AB2615",
+        "AB2659",
+        "AB2674",
+        "AB2717",
+        "AB2733",
+        "AB2763",
+        "AB2952",
+        "AB2955",
+        "BB1132",
+        "BB1139",
+        "BB1399"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_green-arrow",
+      "term_en": "Green arrow",
+      "term_normalized": "green arrow",
+      "translation_ar": "سهم أخضر",
+      "explanation_ar": "في إشارة مسار علوية، يعني السهم الأخضر أن ذلك المسار مفتوح للمرور المواجه للإشارة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1100"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_green-flashing-beacon",
+      "term_en": "Green flashing beacon",
+      "term_normalized": "green flashing beacon",
+      "translation_ar": "منارة خضراء وامضة",
+      "explanation_ar": "ضوء وامض لونه أخضر يعني أن طبيباً يستجيب لنداء طوارئ. أفسح الطريق إذا كان ذلك آمناً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2033"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_green-reflective-studs",
+      "term_en": "Green reflective studs",
+      "term_normalized": "green reflective studs",
+      "translation_ar": "المسامير العاكسة الخضراء",
+      "explanation_ar": "مسامير طريق سريع على امتداد مداخل طرق الانضمام والخروج ومخارجها.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2425"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_hand-held-mobile-phone",
+      "term_en": "Hand-held mobile phone",
+      "term_normalized": "hand-held mobile phone",
+      "translation_ar": "هاتف محمول باليد",
+      "explanation_ar": "هاتف تمسكه بيدك أثناء استخدامه. استخدامه أثناء القيادة أو الركوب غير قانوني، إلا في طوارئ حقيقية. إذا رن، فاتركه حتى تتوقف في مكان آمن.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2008",
+        "BB1287",
+        "BB1294"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_hands-free",
+      "term_en": "Hands-free",
+      "term_normalized": "hands-free",
+      "translation_ar": "دون حمل الهاتف",
+      "explanation_ar": "عدّة هاتف لا تمسكها بيدك. قد تصرف انتباهك عن الطريق رغم ذلك. تتعامل الأسئلة مع هذا التشتت على أنه خطر حقيقي.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1287",
+        "BB1294",
+        "BB1629"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_hard-shoulder",
+      "term_en": "Hard shoulder",
+      "term_normalized": "hard shoulder",
+      "translation_ar": "الكتف الصلب",
+      "explanation_ar": "الشريط المعبّد على طول الحافة اليسرى لطريق سريع. استخدمه للطوارئ أو عند العطل، لا للراحة ولا لاتصال هاتفي. في بعض الطرق السريعة يمكن فتحه كمسار سير عندما يُعرض فوقه حد السرعة الإلزامي. إذا ظهرت فوقه إشارة الإغلاق الحمراء فذلك يعني أنه ليس مفتوحاً كمسار سير.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2232",
+        "AB2236",
+        "AB2244",
+        "AB2525",
+        "AB2572",
+        "AB2576",
+        "AB2612",
+        "AB2747",
+        "AB2789",
+        "AB2790",
+        "AB2792",
+        "AB2843",
+        "AB2846",
+        "AB2856",
+        "AB2857",
+        "AB2882",
+        "AB2891",
+        "AB2951",
+        "BB1199",
+        "BB1259",
+        "BB1481",
+        "BB1649",
+        "BB1688",
+        "BB1690",
+        "BB1779"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_hatched-markings",
+      "term_en": "Hatched markings",
+      "term_normalized": "hatched markings",
+      "translation_ar": "علامات مظللة",
+      "explanation_ar": "خطوط مائلة مرسومة على الطريق لفصل تيارات المرور التي قد يشكّل بعضها خطراً على بعض. إذا حاد المنطقة خط أبيض متصل، فلا تدخلها إلا في طوارئ.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2681"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_hazard-warning-lights",
+      "term_en": "Hazard warning lights",
+      "term_normalized": "hazard warning lights",
+      "translation_ar": "أضواء التحذير الرباعية",
+      "explanation_ar": "إشارات الانعطاف كلها تومض معاً. استخدمها إذا تعطلت وكنت تسبب عائقًا، أو لتنبيه المرور خلفك إلى خطر أمامك على طريق سريع أو طريق مزدوج غير مقيد السرعة. هي ليست عذراً للوقوف المخالف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2618",
+        "AB2914",
+        "AB2926",
+        "AB2945",
+        "AB4422",
+        "BB1198",
+        "BB1240",
+        "BB1481",
+        "BB1523",
+        "BB1575",
+        "BB1670",
+        "BB1704"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_hazard-warning-line",
+      "term_en": "Hazard warning line",
+      "term_normalized": "hazard warning line",
+      "translation_ar": "خط التحذير",
+      "explanation_ar": "علامة وسط تكون فيها القطع التي لونها أبيض أطول من الفراغات. تنبّه إلى خطر أمامك. في خط الوسط العادي تكون القطع أقصر من الفراغات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2398",
+        "AB2401",
+        "AB2676"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_head-restraint",
+      "term_en": "Head restraint",
+      "term_normalized": "head restraint",
+      "translation_ar": "مسند الرأس",
+      "explanation_ar": "الوسادة خلف رأسك. إذا ضُبطت ضبطاً صحيحاً قلّ خطر إصابة الرقبة عند التصادم. لا تتركها منخفضة جداً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1045",
+        "BB1640"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_heavy-goods-vehicle",
+      "term_en": "Heavy goods vehicle",
+      "term_normalized": "heavy goods vehicle",
+      "translation_ar": "مركبة بضائع ثقيلة",
+      "explanation_ar": "مركبة بضائع كبيرة. قد تحتاج إلى حيز إضافي وتنحرف عكس اتجاه الانعطاف قبل المنعطف، فابقَ بعيداً خلفها ولا تتجاوز من الجهة الداخلية. يجب تركيب علامات عاكسة على مركبات البضائع الثقيلة، وعلى المركبات التي يزيد طولها على 13 متراً، وعلى حاويات النفايات الموضوعة في الطريق، حتى يسهل رؤيتها في الظلام.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2085",
+        "BB1012"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_helmet",
+      "term_en": "Helmet",
+      "term_normalized": "helmet",
+      "translation_ar": "خوذة",
+      "explanation_ar": "الخوذة الواقية التي يرتديها سائق دراجة نارية. اتركها على الراكب المصاب إلا إذا كان نزعها ضرورياً. نزعها قد يزيد الإصابة سوءاً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2879",
+        "AB2915",
+        "AB2932",
+        "AB2949"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_high-sided-vehicle",
+      "term_en": "High-sided vehicle",
+      "term_normalized": "high-sided vehicle",
+      "translation_ar": "مركبة عالية الجوانب",
+      "explanation_ar": "مركبة مرتفعة، مثل حافلة أو شاحنة عالية الجوانب. تؤثر فيها الرياح الجانبية أكثر، وقد تحتاج إلى وسط طريق ضيق أو جسر حتى تعبر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2102",
+        "AB2713",
+        "BB1157",
+        "BB1168"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_highway-code",
+      "term_en": "Highway Code",
+      "term_normalized": "highway code",
+      "translation_ar": "دليل الطريق (Highway Code)",
+      "explanation_ar": "الكتاب الرسمي لقواعد الطريق والإرشاد في المملكة المتحدة. يتضمن الإشارات التي يستخدمها ضابط الشرطة عند توجيه المرور.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2246",
+        "AB2248",
+        "AB2264",
+        "AB2407",
+        "AB2429",
+        "AB2847",
+        "AB2935"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_horn",
+      "term_en": "Horn",
+      "term_normalized": "horn",
+      "translation_ar": "البوق",
+      "explanation_ar": "تحذير بوجودك. استخدمه لتنبيه مستخدمي الطريق الآخرين، لا للتحية ولا لإظهار نفاد الصبر. في منطقة مبنية يجب ألا تستخدمه بين 11:30 مساءً و7 صباحاً، أو عندما تكون متوقفاً، إلا إذا كانت مركبة متحركة تشكل خطراً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2039",
+        "AB2056",
+        "AB2119",
+        "AB2136",
+        "AB2634",
+        "AB2635",
+        "AB2693",
+        "AB2767",
+        "BB1132",
+        "BB1397"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_horse",
+      "term_en": "Horse",
+      "term_normalized": "horse",
+      "translation_ar": "حصان",
+      "explanation_ar": "حصان على الطريق، معه راكب أو بدون راكب. الخيول تنفر بسهولة. مرّ ببطء واترك مسافة كافية، وكن مستعداً لاستخدام الجانب الآخر من الطريق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2168",
+        "AB2362",
+        "AB2396",
+        "AB2564",
+        "AB2602",
+        "AB2727",
+        "AB2953",
+        "BB1027",
+        "BB1149",
+        "BB1207"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_hump-bridge",
+      "term_en": "Hump bridge",
+      "term_normalized": "hump bridge",
+      "translation_ar": "جسر محدب",
+      "explanation_ar": "جسر يرتفع بحدة في وسطه. غالباً ما يكون ضيقاً، فقد لا تستطيع تجاوز مركبة قادمة، وقد لا يوجد ممر للمشاة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2003",
+        "AB2767"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_ice-and-snow-on-the-vehicle",
+      "term_en": "Ice and snow on the vehicle",
+      "term_normalized": "ice and snow on the vehicle",
+      "translation_ar": "جليد وثلج على المركبة",
+      "explanation_ar": "جليد أو الثلج عالق بالمركبة. أزله من المرايا ولوحات الأرقام والنوافذ قبل القيادة، حتى ترى ويراك الآخرون.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1066"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_icy-road",
+      "term_en": "Icy road",
+      "term_normalized": "icy road",
+      "translation_ar": "طريق جليدي",
+      "explanation_ar": "طريق عليه جليد على سطحه. التماسك ضعيف ويستغرق التوقف وقتاً أطول بكثير. يقول سؤال رسمي إن مسافات التوقف على الجليد قد تبلغ نحو عشرة أضعاف المسافة على الطريق الجاف. استخدم سرعة منخفضة وغياراً عالياً لتقليل دوران العجل في المكان.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2076",
+        "AB2342",
+        "BB1059",
+        "BB1062",
+        "BB1396",
+        "BB1470"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_indicators",
+      "term_en": "Indicators",
+      "term_normalized": "indicators",
+      "translation_ar": "إشارات الانعطاف",
+      "explanation_ar": "الأضواء الوامضة التي تبيّن نيتك تغيير الاتجاه. ألغها عند الانتهاء حتى لا تضلّل السائقين الآخرين. إذا بقيت إشارة يمنى مضاءة في المركبة أمامك، فلا تفترض أن تجاوزها آمن.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2361",
+        "AB2408",
+        "AB2716",
+        "BB1145",
+        "BB1237",
+        "BB1239",
+        "BB1582",
+        "BB1622",
+        "BB4417"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_inexperienced-driver",
+      "term_en": "Inexperienced driver",
+      "term_normalized": "inexperienced driver",
+      "translation_ar": "سائق قليل الخبرة",
+      "explanation_ar": "سائق خبرته قليلة، ومنهم متعلم ليس واثقاً بعد. تحلَّ بالصبر وامنحه مسافة، وتوقع أن يكون رد فعله أبطأ.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2565"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_insurance",
+      "term_en": "Insurance",
+      "term_normalized": "insurance",
+      "translation_ar": "التأمين",
+      "explanation_ar": "وثيقة تغطي مسؤوليتك عند القيادة. يجب أن تكون مؤمَّناً على المركبة في الطرق العامة. الحد الأدنى القانوني هو تغطية الطرف الثالث. القيادة بدونها قد تعني غرامة غير محدودة، أو نقاطاً، أو سحب الرخصة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2819",
+        "AB2874",
+        "AB2875",
+        "AB2878",
+        "AB2936",
+        "BB1112",
+        "BB1243",
+        "BB1245",
+        "BB1404",
+        "BB1430",
+        "BB1599",
+        "BB1714",
+        "BB1715"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_insurance-excess",
+      "term_en": "Insurance excess",
+      "term_normalized": "insurance excess",
+      "translation_ar": "مبلغ التحمل في التأمين",
+      "explanation_ar": "المبلغ الذي توافق على دفعه من مالك في مطالبة التأمين. تدفع شركة التأمين الباقي. زيادة هذا المبلغ قد تخفض القسط.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1715"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_junction",
+      "term_en": "Junction",
+      "term_normalized": "junction",
+      "translation_ar": "تقاطع",
+      "explanation_ar": "موضع تلتقي فيه الطرق أو تتقاطع. انظر مبكراً إلى المركبات وراكبي الدراجات والمشاة، لأن الرؤية غالباً ما تكون محدودة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2009",
+        "AB2087",
+        "AB2100",
+        "AB2105",
+        "AB2116",
+        "AB2119",
+        "AB2150",
+        "AB2156",
+        "AB2161",
+        "AB2208",
+        "AB2211",
+        "AB2272",
+        "AB2282",
+        "AB2343",
+        "AB2352",
+        "AB2364",
+        "AB2369",
+        "AB2388",
+        "AB2389",
+        "AB2390",
+        "AB2392",
+        "AB2402",
+        "AB2407",
+        "AB2422",
+        "AB2562",
+        "AB2566",
+        "AB2577",
+        "AB2579",
+        "AB2601",
+        "AB2628",
+        "AB2644",
+        "AB2651",
+        "AB2658",
+        "AB2665",
+        "AB2716",
+        "AB2725",
+        "AB2737",
+        "AB2739",
+        "AB2758",
+        "AB2762",
+        "AB2765",
+        "AB2771",
+        "AB2790",
+        "AB2825",
+        "AB2829",
+        "AB2847",
+        "AB2860",
+        "AB2871",
+        "AB2881",
+        "AB2909",
+        "BB1012",
+        "BB1081",
+        "BB1087",
+        "BB1096",
+        "BB1135",
+        "BB1225",
+        "BB1235",
+        "BB1237",
+        "BB1239",
+        "BB1444",
+        "BB1500",
+        "BB1563",
+        "BB1573",
+        "BB1576",
+        "BB1582",
+        "BB1583",
+        "BB1633",
+        "BB1642",
+        "BB1717",
+        "BB1727",
+        "BB1748"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_kerb",
+      "term_en": "Kerb",
+      "term_normalized": "kerb",
+      "translation_ar": "حافة الرصيف",
+      "explanation_ar": "الحافة المرتفعة بين الطريق وبين رصيف المشاة. قد تنحرف مركبة طويلة إلى الخارج قبل المنعطف حتى تبتعد عجلاتها الخلفية عن الحافة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2179",
+        "AB2180",
+        "AB2212",
+        "AB2256",
+        "AB2276",
+        "BB1075"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_kick-down",
+      "term_en": "Kick-down",
+      "term_normalized": "kick-down",
+      "translation_ar": "الضغط الكامل على دواسة الوقود",
+      "explanation_ar": "في السيارة الأوتوماتيكية، الضغط بقوة حتى النهاية على دواسة الوقود، فتنتقل علبة التروس إلى غيار أدنى وتستطيع السيارة التسارع بسرعة أكبر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1596"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_lane-closed",
+      "term_en": "Lane closed",
+      "term_normalized": "lane closed",
+      "translation_ar": "مسار مغلق",
+      "explanation_ar": "مسار يجب أن تغادره لأن إشارة تُظهر أنه مغلق أمامك. إذا كان المرور سريعاً، فانتقل في وقت مبكر كافٍ.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2378",
+        "AB2420",
+        "AB2623",
+        "BB1100",
+        "BB1694"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_lay-by",
+      "term_en": "Lay-by",
+      "term_normalized": "lay-by",
+      "translation_ar": "موقف جانبي",
+      "explanation_ar": "مساحة على جانب الطريق تستطيع المركبات الدخول إليها والتوقف بعيداً عن تيار المرور الرئيسي.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2825",
+        "BB1081",
+        "BB1235"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_learner-driver",
+      "term_en": "Learner driver",
+      "term_normalized": "learner driver",
+      "translation_ar": "سائق متعلم",
+      "explanation_ar": "شخص لم يجتز الاختبار العملي، أو أُلغيت رخصته الكاملة. يجب أن يكون معه مرافق أثناء القيادة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2566",
+        "AB2682",
+        "BB1696"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_left-hand-lane",
+      "term_en": "Left-hand lane",
+      "term_normalized": "left-hand lane",
+      "translation_ar": "المسار الأيسر",
+      "explanation_ar": "المسار الأقصى يساراً في اتجاه سيرك. على طريق سريع تتم العودة إلى الطريق عبر هذا المسار، وتبقى فيه المركبات البطيئة عادة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2219",
+        "AB2222",
+        "AB2223",
+        "AB2241",
+        "AB2269",
+        "AB2357",
+        "AB2358",
+        "AB2389",
+        "AB2423",
+        "AB2426",
+        "AB2561",
+        "AB2572",
+        "AB2573",
+        "AB2576",
+        "AB2602",
+        "AB2609",
+        "AB2612",
+        "AB2616",
+        "AB2745",
+        "AB2750",
+        "AB2751",
+        "AB2849",
+        "AB2884",
+        "AB2951",
+        "BB1099",
+        "BB1197",
+        "BB1525",
+        "BB1666"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_level-crossing",
+      "term_en": "Level crossing",
+      "term_normalized": "level crossing",
+      "translation_ar": "تقاطع سكة حديد",
+      "explanation_ar": "موضع تعبر فيه سكة الحديد الطريق. يضيء أولاً ضوء كهرماني ثابت، ثم أضواء وامضة لونها أحمر، ويجب أن تتوقف. إذا تعطلت على المعبر، أبعد الجميع واستخدم هاتف السكة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2363",
+        "AB2393",
+        "AB2596",
+        "AB2630",
+        "AB2724",
+        "AB2778",
+        "AB2826",
+        "BB1085",
+        "BB1226",
+        "BB1227",
+        "BB1254",
+        "BB1363",
+        "BB1785"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_long-vehicle",
+      "term_en": "Long vehicle",
+      "term_normalized": "long vehicle",
+      "translation_ar": "مركبة طويلة",
+      "explanation_ar": "شاحنة أو حافلة أو مركبة طويلة أخرى. قد تنحرف إلى الخارج قبل المنعطف حتى تبتعد العجلات الخلفية عن حافة الرصيف. ابقَ بعيداً خلفها ولا تحاول التسلل إلى الفجوة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2179",
+        "AB2180",
+        "AB2181",
+        "AB2184",
+        "AB2256",
+        "AB2276",
+        "AB2734",
+        "AB2737",
+        "BB1012"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_lorry",
+      "term_en": "Lorry",
+      "term_normalized": "lorry",
+      "translation_ar": "شاحنة",
+      "explanation_ar": "الكلمة البريطانية المعتادة لمركبة البضائع الكبيرة. في بلدان أخرى قد تُسمى المركبة نفسها truck.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2028",
+        "AB2102",
+        "AB2103",
+        "AB2177",
+        "AB2179",
+        "AB2180",
+        "AB2193",
+        "AB2575",
+        "AB2592",
+        "AB2701",
+        "AB2713",
+        "AB2737",
+        "AB2881",
+        "AB2891",
+        "BB1664"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_lower-gear",
+      "term_en": "Lower gear",
+      "term_normalized": "lower gear",
+      "translation_ar": "غيار أدنى",
+      "explanation_ar": "غيار يمنح مزيداً من كبح المحرك ومزيداً من السيطرة، ويُستخدم في المرتفعات والمنعطفات الحادة وعند الضغط الكامل على دواسة الوقود. أبطئ بالمكابح قبل اختياره.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1073",
+        "BB1166",
+        "BB1408",
+        "BB1579",
+        "BB1596",
+        "BB1659"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_main-beam",
+      "term_en": "Main beam",
+      "term_normalized": "main beam",
+      "translation_ar": "الضوء العالي",
+      "explanation_ar": "أشد شعاع للأضواء الأمامية سطوعاً، ويُسمى أيضاً الشعاع الكامل. استخدمه فقط عندما لا تسبب الإبهار لأحد. اخفضه من أجل حركة قادمة وعندما تسير خلف مركبة أخرى.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2606",
+        "BB1011",
+        "BB1566",
+        "BB1591",
+        "BB1637"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_main-road",
+      "term_en": "Main road",
+      "term_normalized": "main road",
+      "translation_ar": "الطريق الرئيسي",
+      "explanation_ar": "الطريق العابر الأكبر الذي ينضم إليه طريق جانبي.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2105",
+        "AB2134",
+        "AB2346",
+        "AB2402",
+        "AB2952",
+        "AB2955",
+        "BB1145",
+        "BB1225",
+        "BB1228",
+        "BB1230",
+        "BB1233",
+        "BB1576"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_mandatory-speed-limit",
+      "term_en": "Mandatory speed limit",
+      "term_normalized": "mandatory speed limit",
+      "translation_ar": "حد السرعة الإلزامي",
+      "explanation_ar": "حد السرعة يجب الالتزام به. الحدود المبينة داخل دائرة لونها أحمر، ومنها الحدود المؤقتة عند أعمال الطريق، أوامر لا نصائح.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2694",
+        "AB2790",
+        "AB2792",
+        "AB2856",
+        "AB2857"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_manoeuvre",
+      "term_en": "Manoeuvre",
+      "term_normalized": "manoeuvre",
+      "translation_ar": "مناورة",
+      "explanation_ar": "حركة مخططة مثل الانعطاف أو الرجوع للخلف أو الوقوف أو الانطلاق. افحص المرايا والمناطق غير الظاهرة قبل البدء، وأعطِ إشارة إذا كان ذلك يفيد الآخرين.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2001",
+        "AB2181",
+        "AB2255",
+        "AB2305",
+        "AB2690",
+        "AB2734",
+        "AB2736",
+        "AB2881",
+        "BB1132",
+        "BB1229",
+        "BB1381",
+        "BB1692"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_marker-posts",
+      "term_en": "Marker posts",
+      "term_normalized": "marker posts",
+      "translation_ar": "أعمدة العلامات",
+      "explanation_ar": "أعمدة على حافة الكتف الصلب. يشير السهم عليها نحو أقرب هاتف الطوارئ، حتى تستطيع خدمات الطوارئ تحديد مكانك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2232",
+        "AB2525",
+        "BB1688"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_maximum-authorised-mass",
+      "term_en": "Maximum authorised mass",
+      "term_normalized": "maximum authorised mass",
+      "translation_ar": "الكتلة القصوى المسموح بها",
+      "explanation_ar": "أقصى وزن مسموح به لمركبة أو مقطورة، شاملاً الحمولة. يقول السؤال الرسمي إن السائق الذي اجتاز الاختبار حديثاً يجوز له قطر مقطورة حتى 3,500 kg MAM. وتحتاج المقطورة الأثقل إلى اختبار إضافي.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB4418",
+        "BB4425"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_medicine",
+      "term_en": "Medicine",
+      "term_normalized": "medicine",
+      "translation_ar": "الدواء",
+      "explanation_ar": "علاج، ومنه دواء للسعال من شخص آخر ودواء موصوف. بعض الأدوية يسبب النعاس أو يجعلك غير صالح للقيادة. راجع الملصق أو النشرة قبل القيادة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1115",
+        "BB1116",
+        "BB1284",
+        "BB1461",
+        "BB1564"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_middle-lane",
+      "term_en": "Middle lane",
+      "term_normalized": "middle lane",
+      "translation_ar": "المسار الأوسط",
+      "explanation_ar": "المسار الأوسط في مسار المركبات ذي ثلاثة مسارات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2701",
+        "AB2736"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_mini-roundabout",
+      "term_en": "Mini-roundabout",
+      "term_normalized": "mini-roundabout",
+      "translation_ar": "دوار صغير",
+      "explanation_ar": "دوار صغير، وكثيراً ما يكون مجرد دائرة مرسومة. المساحة ضيقة، فقد تنحرف مركبة طويلة بشكل واسع.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2181",
+        "AB2333",
+        "AB2756",
+        "AB2764"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_minimum-speed",
+      "term_en": "Minimum speed",
+      "term_normalized": "minimum speed",
+      "translation_ar": "الحد الأدنى للسرعة",
+      "explanation_ar": "أدنى سرعة تظهر على إشارة. تبيّن الأسئلة 30 ميلاً في الساعة. يُستخدم حيث تعيق المركبات البطيئة المرور، مثلاً في نفق. ينبغي مع ذلك تخفيف السرعة أو التوقف لتجنب اصطدام. خط مائل لونه أحمر عبر الإشارة يعني أن هذا الحد الأدنى قد انتهى.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2254",
+        "AB2327"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_mirrors",
+      "term_en": "Mirrors",
+      "term_normalized": "mirrors",
+      "translation_ar": "المرايا",
+      "explanation_ar": "المرآة الداخلية ومرايا الأبواب. افحصها قبل إعطاء الإشارة أو تغيير السرعة أو تغيير الاتجاه، ثم انظر إلى ما لا تستطيع إظهاره.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2001",
+        "AB2089",
+        "AB2123",
+        "AB2176",
+        "AB2184",
+        "AB2223",
+        "AB2273",
+        "AB2288",
+        "AB2347",
+        "AB2636",
+        "AB2687",
+        "AB2702",
+        "AB2828",
+        "AB2887",
+        "BB1002",
+        "BB1066",
+        "BB1076",
+        "BB1136",
+        "BB1145",
+        "BB1147",
+        "BB1193",
+        "BB1351",
+        "BB1390",
+        "BB1454",
+        "BB1622",
+        "BB1626",
+        "BB1674",
+        "BB1679",
+        "BB4420"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_missing-out-gears",
+      "term_en": "Missing out gears",
+      "term_normalized": "missing out gears",
+      "translation_ar": "تخطي الغيارات",
+      "explanation_ar": "تغيير الغيار بتخطي غيار متوسط عندما يكون ذلك مناسباً. يقلل ذلك الوقت الذي تقضيه في التسارع والتباطؤ، وهو الوقت الذي تستهلك فيه المركبة أكبر قدر من الوقود.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1711"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_moped",
+      "term_en": "Moped",
+      "term_normalized": "moped",
+      "translation_ar": "دراجة آلية صغيرة",
+      "explanation_ar": "مركبة صغيرة ذات عجلتين وقدرة منخفضة. مثل الدراجة النارية، رؤيتها أصعب من السيارة. تجعل ملابس ساطعة الراكب أسهل ملاحظة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2156",
+        "AB2562"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_mot",
+      "term_en": "MOT",
+      "term_normalized": "mot",
+      "translation_ar": "فحص الصلاحية (MOT)",
+      "explanation_ar": "اختبار صلاحية السير للمركبات التي تحتاجه. القيادة بدون شهادة سارية عندما تلزم المركبة بها غير قانونية، وقد يبطل التأمين. يجوز لك القيادة إلى اختبار محدد مسبقاً، أو إلى ورشة لإصلاحات يتطلبها الاختبار.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2436",
+        "AB2874",
+        "AB2875",
+        "AB2877",
+        "AB2878",
+        "BB1245",
+        "BB1347",
+        "BB1511",
+        "BB1697",
+        "BB1698"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_motorcyclist",
+      "term_en": "Motorcyclist",
+      "term_normalized": "motorcyclist",
+      "translation_ar": "سائق دراجة نارية",
+      "explanation_ar": "شخص يركب دراجة نارية. الراكبون أصغر حجماً من السيارات ويسهل عدم ملاحظتهم عند التقاطعات. في طابور بطيء قد يمرون من أي من الجانبين. انظر قبل أن تنعطف أو تغيّر المسار.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2123",
+        "AB2150",
+        "AB2153",
+        "AB2156",
+        "AB2160",
+        "AB2161",
+        "AB2176",
+        "AB2713",
+        "AB2731",
+        "AB2820",
+        "AB2879",
+        "AB2915",
+        "AB2917",
+        "AB2926",
+        "AB2932",
+        "AB2949",
+        "BB1136",
+        "BB1147",
+        "BB1157",
+        "BB1455",
+        "BB1516",
+        "BB1563",
+        "BB1573",
+        "BB1633",
+        "BB1720",
+        "BB2894"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_motorway",
+      "term_en": "Motorway",
+      "term_normalized": "motorway",
+      "translation_ar": "طريق سريع",
+      "explanation_ar": "طريق رئيسي للمرور السريع، يُنضم إليه عبر طرق الانضمام أو الخروج، وله إشاراته ومساميره الخاصة والكتف الصلب أو مناطق طوارئ. ليس كل نوع من المركبات مسموحاً له بالسير عليه.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2219",
+        "AB2222",
+        "AB2223",
+        "AB2225",
+        "AB2232",
+        "AB2236",
+        "AB2237",
+        "AB2241",
+        "AB2242",
+        "AB2243",
+        "AB2244",
+        "AB2248",
+        "AB2338",
+        "AB2381",
+        "AB2418",
+        "AB2419",
+        "AB2422",
+        "AB2423",
+        "AB2424",
+        "AB2425",
+        "AB2426",
+        "AB2428",
+        "AB2488",
+        "AB2525",
+        "AB2529",
+        "AB2570",
+        "AB2572",
+        "AB2573",
+        "AB2575",
+        "AB2576",
+        "AB2592",
+        "AB2609",
+        "AB2611",
+        "AB2612",
+        "AB2618",
+        "AB2623",
+        "AB2694",
+        "AB2701",
+        "AB2743",
+        "AB2744",
+        "AB2745",
+        "AB2746",
+        "AB2747",
+        "AB2748",
+        "AB2749",
+        "AB2750",
+        "AB2751",
+        "AB2752",
+        "AB2760",
+        "AB2786",
+        "AB2788",
+        "AB2789",
+        "AB2790",
+        "AB2792",
+        "AB2813",
+        "AB2832",
+        "AB2839",
+        "AB2843",
+        "AB2845",
+        "AB2846",
+        "AB2852",
+        "AB2856",
+        "AB2857",
+        "AB2882",
+        "AB2891",
+        "AB2911",
+        "AB2945",
+        "AB4422",
+        "BB1005",
+        "BB1121",
+        "BB1168",
+        "BB1193",
+        "BB1197",
+        "BB1198",
+        "BB1199",
+        "BB1204",
+        "BB1207",
+        "BB1209",
+        "BB1240",
+        "BB1252",
+        "BB1259",
+        "BB1473",
+        "BB1474",
+        "BB1481",
+        "BB1520",
+        "BB1523",
+        "BB1525",
+        "BB1575",
+        "BB1618",
+        "BB1649",
+        "BB1664",
+        "BB1670",
+        "BB1681",
+        "BB1685",
+        "BB1688",
+        "BB1689",
+        "BB1690",
+        "BB1779",
+        "BB4430",
+        "BB4435"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_national-speed-limit",
+      "term_en": "National speed limit",
+      "term_normalized": "national speed limit",
+      "translation_ar": "الحد الوطني للسرعة",
+      "explanation_ar": "الحد الأقصى الافتراضي للسرعة حيث لا يُشار إلى حد أدنى. يختلف الرقم بحسب الطريق والمركبة. للسيارات والدراجات النارية، تذكر الأسئلة 70 ميلاً في الساعة على طريق سريع أو طريق مزدوج و60 ميلاً في الساعة على طريق مفرد، إلا إذا أظهرت الإشارات خلاف ذلك. عند القطر بمقطورة تكون السرعة أقل: تذكر الأسئلة 60 ميلاً في الساعة على طريق مزدوج أو طريق سريع. الإشارة دائرة لونها أبيض وفيها شريط قطري أسود.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2222",
+        "AB2246",
+        "AB2248",
+        "AB2429",
+        "AB2430",
+        "AB2824",
+        "AB2845",
+        "BB1011"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_nearside",
+      "term_en": "Nearside",
+      "term_normalized": "nearside",
+      "translation_ar": "الجهة القريبة",
+      "explanation_ar": "جانب المركبة الأقرب إلى حافة الرصيف. في المملكة المتحدة يكون هذا هو اليسار، أي جهة الراكب في سيارة ذات مقود على اليمين. كثيراً ما يمر راكبو الدراجات على الجهة القريبة من طابور.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2577",
+        "BB1095",
+        "BB1199"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_neutral",
+      "term_en": "Neutral",
+      "term_normalized": "neutral",
+      "translation_ar": "الغيار المحايد",
+      "explanation_ar": "وضع الغيار الذي لا يدير فيه المحرك العجلات. ترك السيارة تتدحرج وهي في الغيار المحايد هو السير والغيار غير معشّق، ويقلل التحكم.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1433",
+        "BB1686",
+        "BB1717",
+        "BB1742",
+        "BB1744"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_newly-qualified-driver",
+      "term_en": "Newly qualified driver",
+      "term_normalized": "newly qualified driver",
+      "translation_ar": "سائق حديث التأهيل",
+      "explanation_ar": "سائق حصل للتو على أول رخصة كاملة. يجب أن يكون مؤمَّناً. ست من نقاط الجزاء أو أكثر خلال سنتين تسحب تلك الرخصة في السؤال الرسمي.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1404",
+        "BB1599"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_no-entry",
+      "term_en": "No entry",
+      "term_normalized": "no entry",
+      "translation_ar": "ممنوع الدخول",
+      "explanation_ar": "إشارة تعني أنه يجب ألا تقود إلى ذلك الطريق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2302",
+        "AB2303",
+        "AB2304"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_no-motor-vehicles",
+      "term_en": "No motor vehicles",
+      "term_normalized": "no motor vehicles",
+      "translation_ar": "ممنوع المركبات الآلية",
+      "explanation_ar": "إشارة حظر تعني أنه يجب ألا تستخدم المركبات الآلية ذلك الطريق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2301",
+        "AB2307"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_no-motorcycles",
+      "term_en": "No motorcycles",
+      "term_normalized": "no motorcycles",
+      "translation_ar": "ممنوع الدراجات النارية",
+      "explanation_ar": "إشارة تعني أنه يجب ألا تستخدم الدراجات النارية ذلك الطريق. يجب أن تطيع الإشارات التي تنطبق على نوع المركبة التي تستخدمها.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2591"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_no-overtaking",
+      "term_en": "No overtaking",
+      "term_normalized": "no overtaking",
+      "translation_ar": "ممنوع التجاوز",
+      "explanation_ar": "إشارة تعني أنه يجب ألا تتجاوز المركبات الأخرى.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2308"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_no-stopping",
+      "term_en": "No stopping",
+      "term_normalized": "no stopping",
+      "translation_ar": "ممنوع التوقف",
+      "explanation_ar": "قيد يعني أنه يجب ألا تتوقف، ولو للحظة. طريق ممنوع التوقف هو أحد أشكال هذه القاعدة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2314",
+        "AB2316"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_no-through-road",
+      "term_en": "No through road",
+      "term_normalized": "no through road",
+      "translation_ar": "طريق غير نافذ",
+      "explanation_ar": "طريق لا يؤدي إلى طريق آخر. سيكون عليك أن تستدير وتعود.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2369",
+        "AB2370",
+        "AB2768"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_noseweight",
+      "term_en": "Noseweight",
+      "term_normalized": "noseweight",
+      "translation_ar": "وزن مقدمة المقطورة",
+      "explanation_ar": "القوة المتجهة إلى الأسفل التي تضغط بها وصلة المقطورة على كرة القطر. الحد الأقصى الذي تتحمله مركبتك مذكور في الدليل. يجب أن تضغط الوصلة على الكرة إلى الأسفل، لا أن ترفعها.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1735"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_number-plate",
+      "term_en": "Number plate",
+      "term_normalized": "number plate",
+      "translation_ar": "لوحة الأرقام",
+      "explanation_ar": "لوحة التسجيل على المركبة. معيار البصر في الأسئلة هو القدرة على قراءة إحداها من المسافة المطلوبة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1066",
+        "BB1514"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_observation",
+      "term_en": "Observation",
+      "term_normalized": "observation",
+      "translation_ar": "المراقبة",
+      "explanation_ar": "النظر بعناية في كل الاتجاهات، بما في ذلك المناطق التي لا تغطيها المرايا، قبل أن تتحرك. عند تقاطع محجوب الرؤية قد تضطر إلى التوقف ثم التقدم قليلاً إلى الأمام قبل أن تستطيع الرؤية.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2105",
+        "AB2123",
+        "AB2161",
+        "AB2324",
+        "AB2617"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_obstruction",
+      "term_en": "Obstruction",
+      "term_normalized": "obstruction",
+      "translation_ar": "عائق",
+      "explanation_ar": "شيء يسد الطريق أو يحجب رؤية السائق. قد تكون مركبة معطلة أو سيارة متوقفة بشكل سيئ عائق. أعمدة الزجاج الأمامي قد تحجب رؤيتك أيضاً عند المنعطفات والتقاطعات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2031",
+        "AB2151",
+        "AB2262",
+        "AB2313",
+        "AB2316",
+        "AB2578",
+        "AB2615",
+        "AB2755",
+        "AB2917",
+        "BB1131",
+        "BB1213",
+        "BB1573",
+        "BB1575",
+        "BB1578",
+        "BB1603",
+        "BB1609",
+        "BB1670"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_octagonal-stop-sign",
+      "term_en": "Octagonal stop sign",
+      "term_normalized": "octagonal stop sign",
+      "translation_ar": "إشارة قف الثمانية",
+      "explanation_ar": "ثمانية الأضلاع. تستخدم إشارة التوقف هذا الشكل حتى يتعرف السائقون عليها بسرعة. يجب أن تتوقف عندها.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2294",
+        "AB2325"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_offside",
+      "term_en": "Offside",
+      "term_normalized": "offside",
+      "translation_ar": "الجهة البعيدة",
+      "explanation_ar": "جهة السائق في سيارة ذات مقود على اليمين، وهي الأقرب إلى وسط الطريق. الانعطاف من الجهة البعيدة إلى الجهة البعيدة يعني المرور بمركبة قادمة بحيث تمر جهتَا السائقين إحداهما بالأخرى، وهذا قد يعطي رؤية أوضح.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2577"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_oncoming-traffic",
+      "term_en": "Oncoming traffic",
+      "term_normalized": "oncoming traffic",
+      "translation_ar": "حركة قادمة",
+      "explanation_ar": "المرور القادم نحوك. على جسر ضيق أو منعطف أو حدبة قد تحتاج إلى الانتظار بدلاً من محاولة المرور به.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2003",
+        "AB2005",
+        "AB2102",
+        "AB2211",
+        "AB2281",
+        "AB2282",
+        "AB2319",
+        "AB2320",
+        "AB2362",
+        "AB2379",
+        "AB2575",
+        "AB2577",
+        "AB2611",
+        "AB2615",
+        "AB2624",
+        "AB2659",
+        "AB2674",
+        "AB2742",
+        "AB2766",
+        "AB2847",
+        "AB2881",
+        "AB2944",
+        "AB2952",
+        "AB2956",
+        "BB1011",
+        "BB1096",
+        "BB1186",
+        "BB1225",
+        "BB1355",
+        "BB1690"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_one-way-street",
+      "term_en": "One-way street",
+      "term_normalized": "one-way street",
+      "translation_ar": "شارع باتجاه واحد",
+      "explanation_ar": "شارع يسير فيه كل المرور في الاتجاه نفسه. للانعطاف يميناً، تموضع في المسار الأيمن حتى يستطيع الآخرون المرور عن يسارك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2040",
+        "AB2199",
+        "AB2268",
+        "AB2273",
+        "AB2302",
+        "AB2331",
+        "AB2335",
+        "AB2765",
+        "AB2766",
+        "AB2885",
+        "AB2890",
+        "AB2899",
+        "BB1353"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_overloaded",
+      "term_en": "Overloaded",
+      "term_normalized": "overloaded",
+      "translation_ar": "حمولة زائدة",
+      "explanation_ar": "حمل وزن أكبر مما ينبغي للمركبة. الحمولة الثقيلة تؤثر في التحكم والتوجيه، والسائق مسؤول عن التأكد من أن المركبة ليست ذات حمولة زائدة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1544"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_overtake",
+      "term_en": "Overtake",
+      "term_normalized": "overtake",
+      "translation_ar": "تجاوز",
+      "explanation_ar": "المرور بمركبة متحركة ثم العودة إلى الأمام منها. افعل ذلك فقط عندما ترى أن الطريق أمامك خالٍ. لا تبدأ إذا أخفى منخفض أو منعطف أو تقاطع أو المركبة التي أمامك الخطر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2005",
+        "AB2007",
+        "AB2028",
+        "AB2080",
+        "AB2123",
+        "AB2147",
+        "AB2176",
+        "AB2177",
+        "AB2180",
+        "AB2199",
+        "AB2208",
+        "AB2223",
+        "AB2225",
+        "AB2255",
+        "AB2269",
+        "AB2273",
+        "AB2308",
+        "AB2336",
+        "AB2357",
+        "AB2362",
+        "AB2394",
+        "AB2423",
+        "AB2601",
+        "AB2606",
+        "AB2609",
+        "AB2616",
+        "AB2620",
+        "AB2640",
+        "AB2658",
+        "AB2676",
+        "AB2701",
+        "AB2716",
+        "AB2726",
+        "AB2734",
+        "AB2735",
+        "AB2736",
+        "AB2739",
+        "AB2745",
+        "AB2746",
+        "AB2751",
+        "AB2871",
+        "AB2881",
+        "AB2885",
+        "AB2896",
+        "AB2954",
+        "BB1016",
+        "BB1027",
+        "BB1136",
+        "BB1145",
+        "BB1149",
+        "BB1157",
+        "BB1168",
+        "BB1197",
+        "BB1236",
+        "BB1439",
+        "BB1455",
+        "BB1516",
+        "BB1566",
+        "BB1638",
+        "BB1720",
+        "BB2894"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_overtake-on-the-left",
+      "term_en": "Overtake on the left",
+      "term_normalized": "overtake on the left",
+      "translation_ar": "التجاوز من اليسار",
+      "explanation_ar": "المرور بمركبة أخرى من جانبها الأيسر. تسمح الأسئلة بذلك في حالتين فقط: مركبة أعمال بطيئة تعرض إشارة تطلب منك المرور عن يسارها، وأن تكون في طابور بينما المرور عن يمينك يتحرك بسرعة أبطأ. ليست إذناً عاماً بالمرور من اليسار.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2701",
+        "AB2752"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_park-and-ride",
+      "term_en": "Park-and-ride",
+      "term_normalized": "park-and-ride",
+      "translation_ar": "موقف ثم ركوب",
+      "explanation_ar": "نظام يتيح لك الوقوف في منطقة محددة ثم السفر بالحافلة إلى وسط المدينة. يُستخدم لتخفيف الازدحام، وعادة يكون أرخص وأسهل من الوقوف في الوسط.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2769"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_parking-brake",
+      "term_en": "Parking brake",
+      "term_normalized": "parking brake",
+      "translation_ar": "مكبح الوقوف",
+      "explanation_ar": "المكبح الذي يثبت مركبة متوقفة، ويُسمى أحياناً مكبح اليد. في طابور ليلاً يمكنك تعشيقه وتحرير دواسة المكابح حتى لا تُحدث أضواء المكابح الإبهار للسائق الذي خلفك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1014"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_parking-lights",
+      "term_en": "Parking lights",
+      "term_normalized": "parking lights",
+      "translation_ar": "أضواء الوقوف",
+      "explanation_ar": "أضواء تُترك مضاءة حتى تُرى المركبة المتوقفة. يشترط سؤال رسمي استخدامها عندما تقف ليلاً على طريق يكون حد السرعة فيه أكبر من 30 ميلاً في الساعة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2689",
+        "AB2825",
+        "BB1181"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_pass-plus",
+      "term_en": "Pass Plus",
+      "term_normalized": "pass plus",
+      "translation_ar": "باس بلس (Pass Plus)",
+      "explanation_ar": "دورة للسائقين الجدد، مذكورة في بنك الأسئلة على أنها تشمل القيادة على طريق سريع بعد اجتياز الاختبار.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1599",
+        "BB1618"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_passing-place",
+      "term_en": "Passing place",
+      "term_normalized": "passing place",
+      "translation_ar": "مكان التلاقي",
+      "explanation_ar": "مساحة موسّعة على طريق بمسار واحد. إذا كانت على يمينك، فانتظر مقابلها. لا تقد على جانب الطريق العشبي للمرور.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2742",
+        "AB2956",
+        "BB1554"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_pavement",
+      "term_en": "Pavement",
+      "term_normalized": "pavement",
+      "translation_ar": "رصيف المشاة",
+      "explanation_ar": "الممر المخصص للمشاة بجانب الطريق. حيث لا يوجد رصيف المشاة، قد يسير الناس في الطريق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2288",
+        "AB2587",
+        "AB2730",
+        "AB2887",
+        "AB2889",
+        "AB2952",
+        "AB2955",
+        "BB1142",
+        "BB1206",
+        "BB1665"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_pedestrian-crossing",
+      "term_en": "Pedestrian crossing",
+      "term_normalized": "pedestrian crossing",
+      "translation_ar": "معبر مشاة",
+      "explanation_ar": "مكان مُعد ليعبر الناس الطريق. أبطئ إذا كان الناس ينتظرون. لا تُشِر إليهم بالعبور، لأن سائقاً آخر قد لا يراهم أو قد لا يستطيع التوقف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2015",
+        "AB2088",
+        "AB2394",
+        "AB2892"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_pelican-crossing",
+      "term_en": "Pelican crossing",
+      "term_normalized": "pelican crossing",
+      "translation_ar": "معبر بيليكان",
+      "explanation_ar": "معبر مشاة بزر ضغط. فيه ضوء كهرماني وامض بدلاً من مرحلة أحمر مع كهرماني. أفسح الطريق للناس على المعبر بينما يومض ذلك الضوء.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2012",
+        "AB2290",
+        "AB2292",
+        "AB2491",
+        "AB2703",
+        "BB1139",
+        "BB1140"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_penalty-points",
+      "term_en": "Penalty points",
+      "term_normalized": "penalty points",
+      "translation_ar": "نقاط الجزاء",
+      "explanation_ar": "نقاط تُضاف إلى رخصة القيادة بعد مخالفات معينة. يقول سؤال رسمي إن 6 نقاط أو أكثر خلال 2 سنة من أول رخصة كاملة تسحب تلك الرخصة. ثم تقود كمتعلم إلى أن تجتاز اختباري النظري والعملي مرة أخرى.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2682",
+        "AB2819",
+        "AB2824",
+        "AB2877"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_police-stop-signal",
+      "term_en": "Police stop signal",
+      "term_normalized": "police stop signal",
+      "translation_ar": "إشارة الشرطة للتوقف",
+      "explanation_ar": "أمر بالوقوف على الجانب من ضابط شرطة في مركبة دورية. يومضون الأضواء الأمامية، ويشيرون يساراً، ويوجهون الإشارة إلى اليسار. قف على اليسار حالما يصبح ذلك آمناً، وأطفئ المحرك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2405",
+        "AB2757"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_powered-vehicle-used-by-a-disabled-person",
+      "term_en": "Powered vehicle used by a disabled person",
+      "term_normalized": "powered vehicle used by a disabled person",
+      "translation_ar": "مركبة آلية لشخص من ذوي الإعاقة",
+      "explanation_ar": "مركبة صغيرة منخفضة بطيئة يستخدمها شخص من ذوي الإعاقة، بما في ذلك سكوتر التنقل. يصعب رؤيتها. على طريق مزدوج غير مقيّد يجب أن تُظهر منارة كهرمانية وامضة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2660",
+        "AB2743"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_primary-route",
+      "term_en": "Primary route",
+      "term_normalized": "primary route",
+      "translation_ar": "طريق أساسي",
+      "explanation_ar": "طريق رئيسي عابر، وعادة يكون طريقاً من الصنف A. في إنجلترا وويلز يعمل ضباط المرور على الطرق السريعة وبعض هذه الطرق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2788",
+        "AB2832"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_priority",
+      "term_en": "Priority",
+      "term_normalized": "priority",
+      "translation_ar": "أولوية المرور",
+      "explanation_ar": "من يجب أن يمضي أولاً. وميض أضوائك الأمامية لا يمنح سائقاً آخر أولوية المرور، لأنه قد يسيء فهم الإشارة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2119",
+        "AB2189",
+        "AB2319",
+        "AB2320",
+        "AB2341",
+        "AB2343",
+        "AB2390",
+        "AB2392",
+        "AB2579",
+        "AB2617",
+        "AB2643",
+        "AB2674",
+        "AB2693",
+        "AB2696",
+        "AB2917",
+        "AB2930",
+        "BB1100",
+        "BB1206",
+        "BB1254"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_produce-documents",
+      "term_en": "Produce documents",
+      "term_normalized": "produce documents",
+      "translation_ar": "إبراز الوثائق",
+      "explanation_ar": "إذا طلب ضابط شرطة رخصة القيادة أو التأمين أو فحص الصلاحية (MOT) ولم تكن معك، فقد تضطر إلى أخذها إلى مركز شرطة. يسمح السؤال الرسمي بـ7 أيام.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2874",
+        "AB2901"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_provisional-licence",
+      "term_en": "Provisional licence",
+      "term_normalized": "provisional licence",
+      "translation_ar": "رخصة مؤقتة",
+      "explanation_ar": "رخصة المتعلم. يجب ألا تقود من دون مرافق إلى أن تجتاز الاختبار العملي.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1618"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_puffin-crossing",
+      "term_en": "Puffin crossing",
+      "term_normalized": "puffin crossing",
+      "translation_ar": "معبر بافين",
+      "explanation_ar": "معبر مشاة مزود بحساسات تبقي الضوء أحمر بينما الناس ما زالوا يعبرون. بعد ظهور أخضر، يكون الضوء التالي كهرماني ثابتاً، وليس ضوء كهرماني وامض.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2124",
+        "AB2703"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_pulls-to-one-side",
+      "term_en": "Pulls to one side",
+      "term_normalized": "pulls to one side",
+      "translation_ar": "الانحراف إلى جانب",
+      "explanation_ar": "تنحرف المركبة من تلقاء نفسها إلى اليسار أو اليمين عندما تكبح. يجب أن تكون المكابح فعالة ومضبوطة كما ينبغي، لذا افحصها لدى ميكانيكي مؤهل في أقرب وقت تستطيعه.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1368"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_puncture",
+      "term_en": "Puncture",
+      "term_normalized": "puncture",
+      "translation_ar": "ثقب الإطار",
+      "explanation_ar": "ثقب يُخرج الهواء من الإطار. على طريق سريع، قف على الكتف الصلب أو في منطقة الطوارئ واطلب المساعدة. لا تحاول تغيير العجلة في المرور المتحرك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2818",
+        "BB1199",
+        "BB1259"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_quayside",
+      "term_en": "Quayside",
+      "term_normalized": "quayside",
+      "translation_ar": "رصيف الميناء",
+      "explanation_ar": "حافة طريق بجانب الماء. قد يكون السطح مبتلاً وزلقاً، وقد يكون الانحدار شديداً، وقد لا يوجد حاجز.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2671"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_queuing-traffic",
+      "term_en": "Queuing traffic",
+      "term_normalized": "queuing traffic",
+      "translation_ar": "طابور المرور",
+      "explanation_ar": "صف من المركبات يتحرك ببطء شديد أو متوقف بتقارب. قد يتسلل سائقو الدراجات النارية عبره. ليلاً، قد تُحدث أضواء المكابح الإبهار للسائق الذي خلفك إذا بقيت ضاغطاً على دواسة المكابح.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2272",
+        "AB2282",
+        "AB2578",
+        "AB2748",
+        "AB2882",
+        "BB1014",
+        "BB1147",
+        "BB1240",
+        "BB1523",
+        "BB1748"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_rear-fog-lights",
+      "term_en": "Rear fog lights",
+      "term_normalized": "rear fog lights",
+      "translation_ar": "أضواء الضباب الخلفية",
+      "explanation_ar": "أضواء شديدة السطوع في الخلف تُستخدم عندما تنخفض الرؤية انخفاضاً شديداً. تصف الأسئلة ذلك بنحو 100 متر (328 قدماً) أو أقل. أطفئها عندما تتحسن الرؤية، لأنها تُحدث الإبهار للسائقين خلفك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1339",
+        "BB1343",
+        "BB1598",
+        "BB1680",
+        "BB1685",
+        "BB1749"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_rear-facing-baby-seat",
+      "term_en": "Rear-facing baby seat",
+      "term_normalized": "rear-facing baby seat",
+      "translation_ar": "مقعد الطفل المواجه للخلف",
+      "explanation_ar": "مقعد طفل يواجه الخلف. يجب ألا يُستخدم على مقعد أمامي محمي بالوسادة الهوائية الأمامية النشطة. عطّل تلك الوسادة الهوائية أو ضع المقعد في مكان آخر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1770"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_recovery-position",
+      "term_en": "Recovery position",
+      "term_normalized": "recovery position",
+      "translation_ar": "وضع الإفاقة",
+      "explanation_ar": "وضع لشخص فاقد الوعي يتنفس، يُستخدم للمساعدة على إبقاء مجرى الهواء مفتوحاً. واصل فحص مجرى الهواء إلى أن تصل المساعدة الطبية.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2870"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_red-and-amber",
+      "term_en": "Red and amber",
+      "term_normalized": "red and amber",
+      "translation_ar": "الأحمر مع الكهرماني",
+      "explanation_ar": "إشارات المرور التي تُظهر الأحمر مع الكهرماني معاً. هذا يعني التوقف، مثل اللون أحمر وحده أو اللون كهرماني وحده. انتظر خلف خط التوقف إلى أن يصبح الضوء أخضر والطريق خالياً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2758",
+        "AB2771",
+        "AB2909"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_red-cross",
+      "term_en": "Red cross",
+      "term_normalized": "red cross",
+      "translation_ar": "إشارة الإغلاق الحمراء",
+      "explanation_ar": "إشارة على لوحة علوية على طريق سريع. إشارة الإغلاق الحمراء تعني أن ذلك المسار مغلق أمام المرور المواجه للإشارة. إذا ظهرت إشارة الإغلاق الحمراء فوق كل مسار، فيجب أن تتوقف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2623",
+        "AB2749",
+        "AB2789",
+        "AB2852",
+        "AB2856",
+        "BB1100"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_red-reflective-studs",
+      "term_en": "Red reflective studs",
+      "term_normalized": "red reflective studs",
+      "translation_ar": "المسامير العاكسة الحمراء",
+      "explanation_ar": "مسامير على طريق سريع بين الكتف الصلب والحافة اليسرى لمسار المركبات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2576",
+        "AB2612"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_red-route",
+      "term_en": "Red route",
+      "term_normalized": "red route",
+      "translation_ar": "طريق أحمر",
+      "explanation_ar": "طريق حضري عليه ضوابط صارمة للتوقف والوقوف، يُستخدم لإبقاء المرور متحركاً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2062"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_reflective-studs",
+      "term_en": "Reflective studs",
+      "term_normalized": "reflective studs",
+      "translation_ar": "مسامير عاكسة",
+      "explanation_ar": "عاكسات مرتفعة مثبتة في الطريق تعيد ضوء مصابيحك الأمامية. على طريق سريع، يبيّن اللون أي جزء من الطريق أنت عليه.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2242",
+        "AB2243",
+        "AB2244",
+        "AB2424",
+        "AB2425",
+        "AB2570",
+        "AB2576",
+        "AB2612"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_registered-keeper",
+      "term_en": "Registered keeper",
+      "term_normalized": "registered keeper",
+      "translation_ar": "الحائز المسجّل",
+      "explanation_ar": "الشخص المذكور في شهادة التسجيل (V5C) والمسؤول عن سجل المركبة. يجب أن يُبلغ وكالة ترخيص السائقين والمركبات (DVLA) إذا تغيّر اسمه أو عنوانه أو تفاصيل المركبة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2838",
+        "AB2948",
+        "BB1533",
+        "BB1537",
+        "BB1538"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_rejoin",
+      "term_en": "Rejoin",
+      "term_normalized": "rejoin",
+      "translation_ar": "العودة إلى الطريق",
+      "explanation_ar": "الدخول إلى المسارات المتحركة مرة أخرى بعد التوقف. من منطقة الطوارئ، استخدم الهاتف واتبع نصيحة المشغّل. من الكتف الصلب، زد السرعة على الكتف، ثم انضم إلى فجوة آمنة في المسار الأيسر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2236",
+        "AB2786",
+        "AB2950",
+        "AB2951"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_reversing",
+      "term_en": "Reversing",
+      "term_normalized": "reversing",
+      "translation_ar": "الرجوع للخلف",
+      "explanation_ar": "القيادة إلى الخلف. يجوز لك فك حزام الأمان أثناء مناورة تشمل الرجوع للخلف، ثم تعيد ربطه قبل أن تتابع القيادة. انظر حولك في كل الاتجاهات، لأن رؤيتك محدودة. على طريق سريع يُحظر الرجوع إلى الخلف، أو عبور الفاصل الأوسط، أو القيادة عكس اتجاه المرور.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1131",
+        "BB1132",
+        "BB1133",
+        "BB1204",
+        "BB1228",
+        "BB1229",
+        "BB1230",
+        "BB1232",
+        "BB1233",
+        "BB1353",
+        "BB1381",
+        "BB1397",
+        "BB1595",
+        "BB4419"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_right-hand-lane",
+      "term_en": "Right-hand lane",
+      "term_normalized": "right-hand lane",
+      "translation_ar": "المسار الأيمن",
+      "explanation_ar": "المسار الأقصى إلى اليمين في اتجاه سيرِك. لا يُسمح للمركبات عند القطر بمقطورة باستخدامه على طريق سريع ذي ثلاثة مسارات إلا عندما تُغلق المسارات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2040",
+        "AB2222",
+        "AB2223",
+        "AB2225",
+        "AB2269",
+        "AB2378",
+        "AB2379",
+        "AB2420",
+        "AB2423",
+        "AB2488",
+        "AB2592",
+        "AB2602",
+        "AB2616",
+        "AB2746",
+        "AB2748",
+        "BB1525",
+        "BB1689",
+        "BB1694"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_ring-road",
+      "term_en": "Ring road",
+      "term_normalized": "ring road",
+      "translation_ar": "طريق دائري",
+      "explanation_ar": "طريق يدور حول وسط بلدة أو مدينة، صُمم لتخفيف الازدحام في الوسط.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2375"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_road-hump",
+      "term_en": "Road hump",
+      "term_normalized": "road hump",
+      "translation_ar": "مطب",
+      "explanation_ar": "شريط مرتفع عبر الطريق، وُضع لإبطاء المركبات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2064",
+        "AB2212",
+        "AB2296",
+        "AB2353",
+        "AB2400",
+        "AB2524",
+        "AB2640",
+        "AB2723",
+        "BB1076",
+        "BB1558",
+        "BB4429"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_roadworks",
+      "term_en": "Roadworks",
+      "term_normalized": "roadworks",
+      "translation_ar": "أعمال الطريق",
+      "explanation_ar": "مكان يُصلَح فيه الطريق. توقّع انخفاضاً في حد السرعة، وأقماعاً، ومسارات ضيقة، أو سير باتجاه معاكس.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2319",
+        "AB2378",
+        "AB2420",
+        "AB2488",
+        "AB2578",
+        "AB2592",
+        "AB2611",
+        "AB2612",
+        "AB2694",
+        "AB2698",
+        "AB2746",
+        "AB2813",
+        "AB2845",
+        "BB1454"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_roadworks-studs",
+      "term_en": "Roadworks studs",
+      "term_normalized": "roadworks studs",
+      "translation_ar": "مسامير أعمال الطريق",
+      "explanation_ar": "مسامير عاكسة تُستخدم عند أعمال الطريق وأنظمة سير باتجاه معاكس. تسميها قائمة الألوان الرسمية أخضر/أصفر ساطعاً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2612"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_roof-rack",
+      "term_en": "Roof rack",
+      "term_normalized": "roof rack",
+      "translation_ar": "حامل السقف",
+      "explanation_ar": "هيكل أو صندوق يُركَّب على السقف. يزيد مقاومة الرياح واستهلاك الوقود. أزله عندما لا تستخدمه.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1052",
+        "BB1304",
+        "BB1365",
+        "BB1543",
+        "BB1745"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_roundabout",
+      "term_en": "Roundabout",
+      "term_normalized": "roundabout",
+      "translation_ar": "دوار",
+      "explanation_ar": "تقاطع يدور فيه المرور حول جزيرة وسطى.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2009",
+        "AB2143",
+        "AB2168",
+        "AB2222",
+        "AB2256",
+        "AB2275",
+        "AB2276",
+        "AB2344",
+        "AB2403",
+        "AB2561",
+        "AB2564",
+        "AB2602",
+        "AB2665",
+        "AB2764",
+        "AB2849",
+        "AB2884",
+        "BB1642"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_sat-nav",
+      "term_en": "Sat nav",
+      "term_normalized": "sat nav",
+      "translation_ar": "نظام الملاحة",
+      "explanation_ar": "جهاز ملاحة بالأقمار الاصطناعية. يمكن أن يساعد على طريق غير مألوف، لكن النظر إليه أو تغييره أثناء القيادة قد يشتت انتباهك. اضبطه قبل أن تبدأ، أو قف في مكان آمن أولاً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1726"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_school-crossing-patrol",
+      "term_en": "School crossing patrol",
+      "term_normalized": "school crossing patrol",
+      "translation_ar": "دورية عبور المدارس",
+      "explanation_ar": "شخص مخوّل بإيقاف المرور ليعبر الناس قرب مدرسة. يجب أن تطيع إشارته بالتوقف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2128",
+        "AB2284",
+        "BB1794"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_school-zigzag-lines",
+      "term_en": "School zigzag lines",
+      "term_normalized": "school zigzag lines",
+      "translation_ar": "خطوط متعرجة أمام المدرسة",
+      "explanation_ar": "خطوط متعرجة لونها أصفر خارج المدرسة. يقول السؤال الرسمي إنه ينبغي ألا تنتظر أو تقف هناك، لأنها تحجب رؤية مدخل المدرسة وتعرّض الأطفال للخطر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1577"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_seat-belt",
+      "term_en": "Seat belt",
+      "term_normalized": "seat belt",
+      "translation_ar": "حزام الأمان",
+      "explanation_ar": "الحزام الذي يثبتك في مقعدك. يجوز لك فكه أثناء الرجوع للخلف، لكن أعد ربطه قبل أن تتابع القيادة. السائق مسؤول عن أحزمة الأمان التي يرتديها الركاب دون 14.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1229",
+        "BB1280",
+        "BB1347",
+        "BB1640",
+        "BB1752",
+        "BB1755",
+        "BB1763",
+        "BB1765"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_secondary-coupling",
+      "term_en": "Secondary coupling",
+      "term_normalized": "secondary coupling",
+      "translation_ar": "وصلة الأمان الإضافية",
+      "explanation_ar": "سلسلة أمان أو وصلة إضافية مماثلة. تُبقي مقطورة بلا مكابح متصلة إذا تعطلت وصلة القطر الرئيسية.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB4422"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_security-coded-radio",
+      "term_en": "Security-coded radio",
+      "term_normalized": "security-coded radio",
+      "translation_ar": "راديو برمز أمان",
+      "explanation_ar": "راديو قليل الفائدة بعد نزعه من المركبة، لذلك يكون أقل جذباً للسارق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1648"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_separation-distance",
+      "term_en": "Separation distance",
+      "term_normalized": "separation distance",
+      "translation_ar": "مسافة الفاصل",
+      "explanation_ar": "الفجوة التي تتركها خلف المركبة التي أمامك. في الظروف الجافة تستخدم الأسئلة نحو ثانيتين. على طريق مبلل تستخدم فجوة أطول، وُصفت في أحد الأسئلة بأربع ثوانٍ.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2025",
+        "AB2193",
+        "AB2201",
+        "AB2568",
+        "AB2944",
+        "BB1013",
+        "BB1455",
+        "BB1666"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_seriously-reduced-visibility",
+      "term_en": "Seriously reduced visibility",
+      "term_normalized": "seriously reduced visibility",
+      "translation_ar": "انخفاض شديد في الرؤية",
+      "explanation_ar": "رؤية ضعيفة إلى حد أن الآخرين لا يستطيعون رؤيتك كما ينبغي، كما في الضباب الكثيف. تصف أسئلة أضواء الضباب ذلك بنحو 100 متر أو أقل. استخدم الأضواء الأمامية المنخفضة، وأضواء الضباب فقط ما دام ذلك مستمراً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2942",
+        "BB1325",
+        "BB1597",
+        "BB1749"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_service-area",
+      "term_en": "Service area",
+      "term_normalized": "service area",
+      "translation_ar": "منطقة الخدمات",
+      "explanation_ar": "مكان خارج طريق سريع يمكنك أن تتوقف وتستريح وتزوّد فيه بالوقود. غادر طريق سريع واستخدم واحدة إذا شعرت بالنعاس. لا تسترح على الكتف الصلب.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2747",
+        "AB2882",
+        "BB1005",
+        "BB1779"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_shared-route",
+      "term_en": "Shared route",
+      "term_normalized": "shared route",
+      "translation_ar": "مسار مشترك",
+      "explanation_ar": "مسار مُشار إليه للمشاة وراكبي الدراجات معاً. عندما ينتهي مسار مشترك، يُرجَّح أن يقوم راكبو الدراجات بالعودة إلى الطريق الرئيسي.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2134"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_sheep",
+      "term_en": "Sheep",
+      "term_normalized": "sheep",
+      "translation_ar": "أغنام",
+      "explanation_ar": "حيوانات مزرعة قد تكون على الطريق أو بجانبه. أبطئ وكن مستعداً للتوقف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2908",
+        "BB1026"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_shock",
+      "term_en": "Shock",
+      "term_normalized": "shock",
+      "translation_ar": "الصدمة",
+      "explanation_ar": "رد فعل طبي بعد إصابة. تذكر الأسئلة نبضاً سريعاً، وتعرقاً، وجلداً شاحباً، وتنفساً سريعاً سطحياً. أبقِ الشخص دافئاً ومرتاحاً، ولا تعطه أي شيء ليأكله أو يشربه، وطمئنه، وحاول ألا تتركه وحده.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2867",
+        "AB2915",
+        "AB2924",
+        "AB2947"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_shock-absorbers",
+      "term_en": "Shock absorbers",
+      "term_normalized": "shock absorbers",
+      "translation_ar": "ماصات الصدمات",
+      "explanation_ar": "أجزاء تمنع السيارة من مواصلة الارتداد بعد مطب. إذا استمرت في الارتداد عندما تضغط إلى الأسفل فوق عجلة ثم تترك، فقد تكون متآكلة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1048"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_side-road",
+      "term_en": "Side road",
+      "term_normalized": "side road",
+      "translation_ar": "طريق جانبي",
+      "explanation_ar": "طريق أصغر يلتقي بطريق أكبر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2041",
+        "AB2114",
+        "AB2119",
+        "AB2122",
+        "AB2123",
+        "AB2151",
+        "AB2396",
+        "AB2952",
+        "AB2955",
+        "BB1131",
+        "BB1132",
+        "BB1136",
+        "BB1145",
+        "BB1228",
+        "BB1230",
+        "BB1233",
+        "BB1381",
+        "BB1692"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_side-wind",
+      "term_en": "Side wind",
+      "term_normalized": "side wind",
+      "translation_ar": "ريح جانبية",
+      "explanation_ar": "ريح تهب عبر الطريق. قد تدفعك وأنت تمر بمركبة كبيرة، أو تعبر فجوة في أسيجة أو مبانٍ، أو تقطع امتداداً مكشوفاً أو جسراً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2147",
+        "AB2360",
+        "AB2713",
+        "AB2735",
+        "BB1209",
+        "BB1706"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_sidelights",
+      "term_en": "Sidelights",
+      "term_normalized": "sidelights",
+      "translation_ar": "أضواء الجانب",
+      "explanation_ar": "أضواء صغيرة تُظهر حدود المركبة. ليلاً في منطقة مبنية جيدة الإضاءة، تجعلك الأضواء الأمامية المنخفضة أسهل رؤية من أضواء الجانب وحدها.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2754"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_single-carriageway",
+      "term_en": "Single carriageway",
+      "term_normalized": "single carriageway",
+      "translation_ar": "طريق مفرد",
+      "explanation_ar": "طريق لا يوجد فيه الفاصل الأوسط بين اتجاهي المرور.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2184",
+        "AB2430",
+        "AB2824",
+        "BB1207"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_single-track-road",
+      "term_en": "Single-track road",
+      "term_normalized": "single-track road",
+      "translation_ar": "طريق بمسار واحد",
+      "explanation_ar": "طريق ضيق، كثيراً ما يتسع لمركبة واحدة فقط، وفيه أماكن للتلاقي حتى يستطيع السائقون القادمون من الاتجاه المقابل المرور بعضهم ببعض.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2742",
+        "AB2956"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_skid",
+      "term_en": "Skid",
+      "term_normalized": "skid",
+      "translation_ar": "انزلاق",
+      "explanation_ar": "عندما تفقد الإطارات تماسكها وتنزلق المركبة. الكبح بقوة وأنت تنعطف بحدة يجعل وقوع انزلاق أرجح. أبطئ قبل المنعطف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2045",
+        "AB2098",
+        "BB1060",
+        "BB1062",
+        "BB1069",
+        "BB1400"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_slip-road",
+      "term_en": "Slip road",
+      "term_normalized": "slip road",
+      "translation_ar": "طريق الانضمام أو الخروج",
+      "explanation_ar": "طريق قصير للانضمام إلى طريق سريع أو مغادرته. أفسح الطريق للمرور الموجود أصلاً على طريق سريع، ووائم سرعته، ثم ادخل في فجوة آمنة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2219",
+        "AB2222",
+        "AB2241",
+        "AB2244",
+        "AB2570",
+        "AB2573",
+        "AB2576",
+        "AB2750"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_slippery-road",
+      "term_en": "Slippery road",
+      "term_normalized": "slippery road",
+      "translation_ar": "طريق زلق",
+      "explanation_ar": "سطح طريق قليل التماسك، مثل قضبان الترام، أو الديزل المسكوب، أو الجليد، أو طريق مبلل بعد فترة جفاف. أبطئ قبل أن تصل إليه.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2037",
+        "AB2671",
+        "AB2820",
+        "AB2942",
+        "BB1059",
+        "BB1062",
+        "BB1070",
+        "BB1177",
+        "BB1317",
+        "BB1642"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_smell-of-fuel",
+      "term_en": "Smell of fuel",
+      "term_normalized": "smell of fuel",
+      "translation_ar": "رائحة الوقود",
+      "explanation_ar": "تحذير بأن الوقود قد يكون متسرباً. الوقود قد يشعل حريقاً. تبيّن مصدر الرائحة. لا تستخدم لهباً مكشوفاً قرب المركبة إذا شممت الوقود، ولا تدخن عند التزوّد بالوقود.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1623"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_snaking",
+      "term_en": "Snaking",
+      "term_normalized": "snaking",
+      "translation_ar": "التأرجح",
+      "explanation_ar": "مقطورة تتمايل من جانب إلى جانب. وزّع الحمولة بالتساوي وضع الأغراض الثقيلة فوق المحاور لتقليل الخطر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB4427"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_snow",
+      "term_en": "Snow",
+      "term_normalized": "snow",
+      "translation_ar": "الثلج",
+      "explanation_ar": "الثلج على الطريق. غيار أعلى من المعتاد قد يساعدك على الانطلاق، لأن الغيار المنخفض يمرّر قوة دوران أكبر عبر العجلات ويجعل دوران العجل في المكان أرجح. لا تكبح بحدة. سلاسل العجلات قد تساعد في الظروف الثلجية. لا تسافر إلا إذا كانت الرحلة ضرورية.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1068",
+        "BB1069",
+        "BB1400",
+        "BB1470",
+        "BB1621"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_soft-road-surface",
+      "term_en": "Soft road surface",
+      "term_normalized": "soft road surface",
+      "translation_ar": "سطح طريق لين",
+      "explanation_ar": "سطح طريق يلين في الطقس الشديد الحرارة. لا تستطيع الإطارات التماسك عليه كما على سطح صلب جاف. توخَّ الحذر عند الانعطاف والكبح.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2712"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_solid-white-line",
+      "term_en": "Solid white line",
+      "term_normalized": "solid white line",
+      "translation_ar": "خط أبيض متصل",
+      "explanation_ar": "خط أبيض متصل. على جانب الطريق يبيّن حافة مسار المركبات. قد يساعد عندما يحل الظلام أو يسوء الطقس.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2396",
+        "AB2681",
+        "BB1081",
+        "BB1220"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_sorn",
+      "term_en": "SORN",
+      "term_normalized": "sorn",
+      "translation_ar": "إقرار عدم الاستخدام (SORN)",
+      "explanation_ar": "إشعار قانوني بعدم الاستخدام على الطريق يُقدَّم إلى وكالة ترخيص السائقين والمركبات (DVLA). يخبرهم أن مركبة لا تُستخدم على الطريق العام، فيجوز أن تبقى من غير ضريبة. يستمر إلى أن تُفرَض الضريبة على المركبة أو تُباع أو تُكهَّن.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2782",
+        "AB2783",
+        "BB1533"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_speed-limit",
+      "term_en": "Speed limit",
+      "term_normalized": "speed limit",
+      "translation_ar": "حد السرعة",
+      "explanation_ar": "أعلى سرعة مسموح بها على امتداد من الطريق. قد يعني سوء الطقس أو المرور أو وجود خطر أنه ينبغي القيادة بسرعة أبطأ من ذلك الحد الأقصى.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2246",
+        "AB2248",
+        "AB2249",
+        "AB2250",
+        "AB2254",
+        "AB2296",
+        "AB2379",
+        "AB2418",
+        "AB2428",
+        "AB2429",
+        "AB2430",
+        "AB2578",
+        "AB2611",
+        "AB2620",
+        "AB2640",
+        "AB2689",
+        "AB2694",
+        "AB2698",
+        "AB2790",
+        "AB2824",
+        "AB2825",
+        "AB2839",
+        "AB2845",
+        "AB2856",
+        "AB2954",
+        "BB1016",
+        "BB1193",
+        "BB1207",
+        "BB1209",
+        "BB1690"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_spray",
+      "term_en": "Spray",
+      "term_normalized": "spray",
+      "translation_ar": "رذاذ الماء",
+      "explanation_ar": "ماء تقذفه الإطارات على طريق مبلل، ولا سيما من المركبات الكبيرة. يحجب الطريق أمامك. ابقَ أبعد إلى الخلف حتى ترى.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2193",
+        "AB2201",
+        "BB1664",
+        "BB1680",
+        "BB1681"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_stabiliser",
+      "term_en": "Stabiliser",
+      "term_normalized": "stabiliser",
+      "translation_ar": "مثبت المقطورة",
+      "explanation_ar": "جهاز يُركَّب على قضيب القطر ليمنح السيارة والكرفان أماناً إضافياً في الرياح الجانبية وعندما تمر مركبات كبيرة. لا يعالج التأرجح في مقطورة حُمّلت بشكل سيئ.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1706"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_staggered-junction",
+      "term_en": "Staggered junction",
+      "term_normalized": "staggered junction",
+      "translation_ar": "تقاطع متدرج",
+      "explanation_ar": "تقاطع لا تكون فيه الطرق الجانبية متقابلة مباشرة. قد ينعطف المرور أو يخرج من أي الجانبين.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1096"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_steep-hill",
+      "term_en": "Steep hill",
+      "term_normalized": "steep hill",
+      "translation_ar": "منحدر شديد",
+      "explanation_ar": "منحدر حاد. قد يُوفَّر مسار المركبات البطيئة في الصعود للمركبات البطيئة. عند النزول، يساعد غيار أدنى على التحكم في السرعة من دون إفراط في تسخين المكابح.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2237",
+        "AB2365",
+        "AB2381",
+        "BB1073",
+        "BB1166"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_stop-at-the-scene-of-the-incident",
+      "term_en": "Stop at the scene of the incident",
+      "term_normalized": "stop at the scene of the incident",
+      "translation_ar": "التوقف في مكان الحادث",
+      "explanation_ar": "إذا سبّب اصطدام ضرراً أو إصابة لشخص أو مركبة أو حيوان أو ممتلكات، فيجب أن تتوقف. أعطِ اسمك واسم مالك المركبة وعنوانه ورقم التسجيل لأي شخص لديه سبب معقول للطلب. إذا تضررت مركبة أخرى، فأبلغ باسمك وعنوانك ورقم التسجيل قبل أن تغادر. إذا ألحقت ضرراً بممتلكات ولم يكن المالك موجوداً، فأبلغ الشرطة في أقرب وقت ممكن، وخلال 24 ساعة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1788",
+        "BB1790",
+        "BB1792"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_stop-line",
+      "term_en": "Stop line",
+      "term_normalized": "stop line",
+      "translation_ar": "خط التوقف",
+      "explanation_ar": "خط أبيض متصل عند إشارات المرور أو إشارة قف أو خط التوقف المتقدم، حيث يجب أن تنتظر عندما تأمر الإشارة بالتوقف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2384",
+        "AB2385",
+        "AB2402",
+        "AB2407",
+        "AB2860"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_stopping-distance",
+      "term_en": "Stopping distance",
+      "term_normalized": "stopping distance",
+      "translation_ar": "مسافة التوقف",
+      "explanation_ar": "المسافة التي تقطعها المركبة من لحظة ملاحظتك الخطر إلى أن تتوقف. تطول مع ارتفاع السرعة. تقول الأسئلة إنها قد تتضاعف في المطر وقد تصل إلى 10 أضعاف على الجليد. الإطارات القليلة الهواء أو المتآكلة تطيلها أيضاً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2045",
+        "AB2076",
+        "AB2201",
+        "AB2740",
+        "AB2942",
+        "BB1448",
+        "BB1470",
+        "BB1518"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_street-lights",
+      "term_en": "Street lights",
+      "term_normalized": "street lights",
+      "translation_ar": "أضواء الشارع",
+      "explanation_ar": "حيث توجد أضواء الشارع ولا توجد إشارة لحد السرعة، تذكر الأسئلة حداً قدره 30 ميلاً في الساعة في إنجلترا واسكتلندا وأيرلندا الشمالية. في ويلز، تذكر الأسئلة نفسها 20 ميلاً في الساعة، إلا إذا أظهرت الإشارات حداً آخر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2249",
+        "AB2250"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_suitable-shoes",
+      "term_en": "Suitable shoes",
+      "term_normalized": "suitable shoes",
+      "translation_ar": "حذاء مناسب",
+      "explanation_ar": "حذاء يتيح لك الإحساس بالدواسات والتحكم فيها. ارتده كلما قُدت.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1043"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_t-junction",
+      "term_en": "T-junction",
+      "term_normalized": "t-junction",
+      "translation_ar": "تقاطع على شكل T",
+      "explanation_ar": "تقاطع يلتقي فيه طريق جانبي بطريق نافذ وينتهي، مكوّناً شكل الحرف T.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2341",
+        "BB1239"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_temporary-speed-limit",
+      "term_en": "Temporary speed limit",
+      "term_normalized": "temporary speed limit",
+      "translation_ar": "حد سرعة مؤقت",
+      "explanation_ar": "حد السرعة أقل، يُستخدم لمدة قصيرة، غالباً عند أعمال الطريق. وهو إلزامي. أبطئ قبل الوصول بوقت كافٍ.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2698",
+        "AB2944"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_third-party-insurance",
+      "term_en": "Third-party insurance",
+      "term_normalized": "third-party insurance",
+      "translation_ar": "تأمين ضد الغير",
+      "explanation_ar": "التأمين يغطي الإصابة والضرر الذي تسببه لأشخاص آخرين. هو الحد الأدنى القانوني. لا يغطي الضرر الذي يلحق بمركبتك نفسها، والتغطية الأساسية ضد الغير لا تشمل الحريق والسرقة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1506",
+        "BB1713",
+        "BB1714"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_tiredness",
+      "term_en": "Tiredness",
+      "term_normalized": "tiredness",
+      "translation_ar": "التعب",
+      "explanation_ar": "أن تكون أشد تعباً من أن تقود بأمان. يبطئ ردود فعلك. على طريق سريع، اخرج عند المخرج التالي أو في منطقة الخدمات واسترح. لا تتوقف على الكتف الصلب للنوم.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2882",
+        "BB1005",
+        "BB1121",
+        "BB1123",
+        "BB1127",
+        "BB4436"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_toucan-crossing",
+      "term_en": "Toucan crossing",
+      "term_normalized": "toucan crossing",
+      "translation_ar": "معبر توكان",
+      "explanation_ar": "معبر يجوز فيه للمشاة وراكبي الدراجات العبور في الوقت نفسه. قد يقترب راكبو الدراجات من المعبر بسرعة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2124",
+        "AB2290",
+        "AB2503",
+        "AB2854"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_tourist-directions",
+      "term_en": "Tourist directions",
+      "term_normalized": "tourist directions",
+      "translation_ar": "اتجاهات سياحية",
+      "explanation_ar": "إشارات توجهك إلى أماكن ذات أهمية، غالباً عبر أسهل طريق. تُستخدم خلفية بنية لهذه الإشارات. تفيد عندما لا تعرف المنطقة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2338",
+        "AB2339"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_tow-bar",
+      "term_en": "Tow bar",
+      "term_normalized": "tow bar",
+      "translation_ar": "قضيب القطر",
+      "explanation_ar": "القطعة المثبتة في مؤخرة السيارة والتي تتصل بمقطورة. يمكن تركيب مثبت المقطورة عليها. الحد الأقصى لوزن مقدمة المقطورة للوصلة مذكور في دليل المركبة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1706",
+        "BB1735",
+        "BB4422"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_towing",
+      "term_en": "Towing",
+      "term_normalized": "towing",
+      "translation_ar": "القطر",
+      "explanation_ar": "سحب مقطورة أو كرفان. المجموعة أبطأ وأقل ثباتاً من السيارة وحدها. تذكر الأسئلة 60 ميلاً في الساعة لسيارة أثناء القطر لمقطورة أو كرفان على طريق مزدوج أو طريق سريع، وتُبقيها خارج المسار الأيمن في طريق سريع ذي ثلاثة مسارات إلا عندما تُغلق المسارات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2225",
+        "AB2488",
+        "AB2713",
+        "AB2824",
+        "AB2845",
+        "BB1193",
+        "BB1207",
+        "BB1209",
+        "BB1271",
+        "BB1543",
+        "BB1679",
+        "BB1689",
+        "BB1706",
+        "BB1708",
+        "BB4418",
+        "BB4420",
+        "BB4422",
+        "BB4424"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_tractor",
+      "term_en": "Tractor",
+      "term_normalized": "tractor",
+      "translation_ar": "جرار",
+      "explanation_ar": "مركبة مزرعة بطيئة. كن صبوراً خلفها، وتجاوز فقط عندما ترى أن الطريق خالٍ.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2255",
+        "AB2844"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_traffic-calming",
+      "term_en": "Traffic calming",
+      "term_normalized": "traffic calming",
+      "translation_ar": "تهدئة المرور",
+      "explanation_ar": "وسائل مثل مطب ومنعطف التهدئة والتضييق، تُستخدم لإبطاء المرور وحماية الناس.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2064",
+        "AB2296",
+        "AB2524",
+        "AB2640",
+        "AB2723",
+        "BB1076",
+        "BB4429"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_traffic-lights",
+      "term_en": "Traffic lights",
+      "term_normalized": "traffic lights",
+      "translation_ar": "إشارات المرور",
+      "explanation_ar": "إشارات تتحكم في تقاطع. أحمر، وكهرماني وحده، وأحمر مع كهرماني، كلها تعني التوقف خلف الخط. أخضر يعني أنه يجوز لك السير إذا كان الطريق خالياً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2384",
+        "AB2385",
+        "AB2388",
+        "AB2389",
+        "AB2390",
+        "AB2392",
+        "AB2407",
+        "AB2501",
+        "AB2579",
+        "AB2651",
+        "AB2758",
+        "AB2771",
+        "AB2847",
+        "AB2860",
+        "AB2909",
+        "BB1087",
+        "BB1095",
+        "BB1355",
+        "BB1794"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_traffic-officer",
+      "term_en": "Traffic officer",
+      "term_normalized": "traffic officer",
+      "translation_ar": "ضابط المرور",
+      "explanation_ar": "ضابط يرتدي سترة لونها برتقالي وأصفر ويعمل على الطرق السريعة وبعض الطرق الأساسية في إنجلترا وويلز. يستطيع إيقاف الناس وتوجيههم، لكن ليست لديه صلاحيات الضبط الشرطي.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2284",
+        "AB2788",
+        "AB2832",
+        "AB2882",
+        "BB1794"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_trailer",
+      "term_en": "Trailer",
+      "term_normalized": "trailer",
+      "translation_ar": "مقطورة",
+      "explanation_ar": "مركبة لا محرك لها، تجرها مركبة أخرى. تغيّر طريقة تحكم مركبة القطر. على طريق سريع ذي ثلاثة مسارات تُبقى خارج المسار الأيمن إلا عندما تُغلق المسارات، وتذكر الأسئلة قيداً قدره 60 ميلاً في الساعة أثناء القطر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2180",
+        "AB2713",
+        "AB2845",
+        "BB1193",
+        "BB1207",
+        "BB1209",
+        "BB1271",
+        "BB1679",
+        "BB1689",
+        "BB1706",
+        "BB1707",
+        "BB1708",
+        "BB1735",
+        "BB1737",
+        "BB4418",
+        "BB4419",
+        "BB4420",
+        "BB4422",
+        "BB4423",
+        "BB4424",
+        "BB4425",
+        "BB4426",
+        "BB4427"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_tram",
+      "term_en": "Tram",
+      "term_normalized": "tram",
+      "translation_ar": "ترام",
+      "explanation_ar": "مركبة ركاب تسير على قضبان مثبتة في الطريق. القضبان ضيقة وزلقة. يتعرض راكبو الدراجات بصفة خاصة لخطر أن تنحشر عجلة أو تنزلق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2036",
+        "AB2037",
+        "AB2060",
+        "AB2305",
+        "AB2332",
+        "AB2352",
+        "AB2364",
+        "AB2738",
+        "BB1578"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_triangular-traffic-sign",
+      "term_en": "Triangular traffic sign",
+      "term_normalized": "triangular traffic sign",
+      "translation_ar": "إشارة مرور مثلثة",
+      "explanation_ar": "إشارة ذات شكل مثلث. في إشارات المملكة المتحدة يحذّر هذا الشكل عادة من خطر أمامك. الأشكال المثلثة فوق قياس وتحته قد تُظهر أيضاً قيد ارتفاع.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2117",
+        "AB2293",
+        "AB2306",
+        "AB2340",
+        "AB2345",
+        "AB2351"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_tunnel",
+      "term_en": "Tunnel",
+      "term_normalized": "tunnel",
+      "translation_ar": "نفق",
+      "explanation_ar": "امتداد مغلق من الطريق. حافظ على فجوة آمنة حتى في المرور البطيء، ليبقى لديك متسع إذا توقفت المركبة التي أمامك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2327",
+        "AB2690",
+        "AB2841",
+        "AB2900",
+        "AB2912",
+        "BB1611",
+        "BB1612",
+        "BB1704",
+        "BB1721"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_two-second-rule",
+      "term_en": "Two-second rule",
+      "term_normalized": "two-second rule",
+      "translation_ar": "قاعدة الثانيتين",
+      "explanation_ar": "طريقة للتحقق من الفجوة أمامك في الظروف الجيدة الجافة. عندما تجتاز المركبة التي أمامك نقطة ثابتة، ينبغي أن تستطيع قول «الأحمق وحده يخالف قاعدة الثانيتين» قبل أن تصل إلى تلك النقطة. اترك فجوة أطول في البلل أو على الجليد.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2699",
+        "BB1636",
+        "BB1657",
+        "BB1664"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_tyre-burst",
+      "term_en": "Tyre burst",
+      "term_normalized": "tyre burst",
+      "translation_ar": "انفجار الإطار",
+      "explanation_ar": "إطار يتعطل فجأة وأنت تقود. قد يفقدك التحكم، ولا سيما عند السرعة العالية. الجواب الرسمي هو التوقف ببطء على جانب الطريق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1256"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_tyre-pressure",
+      "term_en": "Tyre pressure",
+      "term_normalized": "tyre pressure",
+      "translation_ar": "ضغط الإطارات",
+      "explanation_ar": "كمية الهواء في الإطار. استخدم الضغط الموصى به لتلك المركبة. الضغط غير الصحيح يؤثر في التماسك واستهلاك الوقود ومسافة التوقف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2045",
+        "AB2550",
+        "AB2637",
+        "BB1364"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_tyre-tread",
+      "term_en": "Tyre tread",
+      "term_normalized": "tyre tread",
+      "translation_ar": "نقش الإطار",
+      "explanation_ar": "السطح المحزّز للإطار الذي يتماسك مع الطريق. الحد الأدنى القانوني في الأسئلة الرسمية هو 1.6 مم لإطارات السيارات ولإطارات المقطورة أو الكرفان، عبر ثلاثة الأرباع الوسطى من عرض الإطار وعلى كامل محيطه. الجروح العميقة أو الانتفاخات تجعل الإطار غير قانوني أيضاً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2045",
+        "AB2708",
+        "BB1278",
+        "BB1279",
+        "BB1737",
+        "BB4423"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_u-turn",
+      "term_en": "U-turn",
+      "term_normalized": "u-turn",
+      "translation_ar": "انعطاف للخلف",
+      "explanation_ar": "انعطاف يعيدك من حيث أتيت. أبطئ، وتأكد من أن الطريق خالٍ في الاتجاهين وعريض بما يكفي، وانظر فوق كتفك قبل أن تنعطف عبر الطريق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2001"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_unbalanced-wheels",
+      "term_en": "Unbalanced wheels",
+      "term_normalized": "unbalanced wheels",
+      "translation_ar": "عجلات غير متوازنة",
+      "explanation_ar": "عجلات يكون وزنها غير متساوٍ حول الإطار المعدني. تجعل المقود يهتز عند بعض السرعات وتحتاج إلى إعادة موازنتها.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1392"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_unbraked-trailer",
+      "term_en": "Unbraked trailer",
+      "term_normalized": "unbraked trailer",
+      "translation_ar": "مقطورة بلا مكابح",
+      "explanation_ar": "مقطورة لا مكابح لها من تلقاء نفسها. ركّب وصلة الأمان الإضافية، مثل سلسلة أمان، حتى تبقى متصلة إذا تعطلت وصلة القطر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB4422"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_unconscious",
+      "term_en": "Unconscious",
+      "term_normalized": "unconscious",
+      "translation_ar": "فاقد الوعي",
+      "explanation_ar": "ليس مستيقظاً ولا يستجيب. إذا كان الشخص يتنفس، فإن وضع الإفاقة يساعد على إبقاء مجرى الهواء مفتوحاً. لا تنزع خوذة سائق دراجة نارية مصاب إلا إذا كان ذلك ضرورياً، لأن الحركة قد تزيد الإصابة سوءاً.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2862",
+        "AB2870",
+        "AB2879",
+        "AB2917",
+        "AB2920",
+        "AB2926",
+        "AB2932",
+        "AB2937",
+        "AB2949"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_under-inflated-tyres",
+      "term_en": "Under-inflated tyres",
+      "term_normalized": "under-inflated tyres",
+      "translation_ar": "إطارات ناقصة الهواء",
+      "explanation_ar": "إطارات فيها هواء أقل مما ينبغي. تهدر الوقود، وتزيد مسافة التوقف، وتُضعف التوجيه والكبح.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2045",
+        "AB2637",
+        "BB1304"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_unmarked-junction",
+      "term_en": "Unmarked junction",
+      "term_normalized": "unmarked junction",
+      "translation_ar": "تقاطع بلا علامات",
+      "explanation_ar": "تقاطع أو تقاطع رباعي لا توجد فيه إشارات أو خطوط تبيّن من يمضي أولاً. أبطئ وانظر في الاتجاهين. قد تحجب الأسيجة أو الجدران أو المركبات المتوقفة الرؤية.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2392",
+        "AB2579",
+        "AB2617",
+        "AB2644",
+        "AB2651"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_urban-clearway",
+      "term_en": "Urban clearway",
+      "term_normalized": "urban clearway",
+      "translation_ar": "طريق حضري ممنوع التوقف",
+      "explanation_ar": "طريق ممنوع التوقف يسري في الأيام والأوقات المذكورة على الإشارة. يجوز لك التوقف لبرهة فقط لإنزال الركاب أو اصطحابهم.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1527"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_v5c",
+      "term_en": "V5C",
+      "term_normalized": "v5c",
+      "translation_ar": "شهادة التسجيل (V5C)",
+      "explanation_ar": "شهادة تسجيل المركبة. يجب على الحائز المسجّل أن يُبقي الاسم والعنوان وتفاصيل المركبة فيها محدَّثة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2838",
+        "AB2948",
+        "BB1418",
+        "BB1537"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_valuables",
+      "term_en": "Valuables",
+      "term_normalized": "valuables",
+      "translation_ar": "الأشياء الثمينة",
+      "explanation_ar": "أغراض تجذب السارق، مثل حقيبة أو هاتف أو أدوات. إذا اضطررت إلى تركها في السيارة، فأقفل عليها بعيداً عن النظر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1414",
+        "BB1647",
+        "BB1777"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_variable-speed-limit",
+      "term_en": "Variable speed limit",
+      "term_normalized": "variable speed limit",
+      "translation_ar": "حد سرعة متغير",
+      "explanation_ar": "حد السرعة يمكن أن يتغير ويظهر على لوحات علوية. على الطرق السريعة يُستخدم لإبقاء المرور متحركاً ولتقليل التكدس.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2792",
+        "AB2839",
+        "AB2845"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_vehicle-battery",
+      "term_en": "Vehicle battery",
+      "term_normalized": "vehicle battery",
+      "translation_ar": "بطارية المركبة",
+      "explanation_ar": "بطارية تحتوي على حمض. هي خطرة ويجب التخلص منها بأمان في موقع مناسب، مثل موقع التخلص التابع للسلطة المحلية.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2638"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_vehicle-handbook",
+      "term_en": "Vehicle handbook",
+      "term_normalized": "vehicle handbook",
+      "translation_ar": "دليل المركبة",
+      "explanation_ar": "كتاب الشركة المصنّعة للمركبة. يشرح أدوات التحكم وأضواء التحذير وحدوداً مثل الحد الأقصى لوزن مقدمة المقطورة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1036",
+        "BB1364",
+        "BB1602",
+        "BB1735",
+        "BB4437"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_vehicle-tax",
+      "term_en": "Vehicle tax",
+      "term_normalized": "vehicle tax",
+      "translation_ar": "ضريبة المركبة",
+      "explanation_ar": "الضريبة اللازمة لاستخدام مركبة على الطريق العام. الحائز المسجّل مسؤول عن دفعها. عند تجديدها تحتاج إلى التأمين سارٍ، وإلى شهادة فحص الصلاحية (MOT) سارية حيث تنطبق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2878",
+        "BB1533"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_verge",
+      "term_en": "Verge",
+      "term_normalized": "verge",
+      "translation_ar": "جانب الطريق العشبي",
+      "explanation_ar": "شريط الأرض بجانب مسار المركبات. لا تقد عليه لتفسح المجال لمركبة أخرى؛ قد يكون هناك خطر خفي.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2318",
+        "AB2956",
+        "BB1252"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_vulnerable-road-users",
+      "term_en": "Vulnerable road users",
+      "term_normalized": "vulnerable road users",
+      "translation_ar": "مستخدمو الطريق المعرّضون للخطر",
+      "explanation_ar": "أشخاص يُصابون بسهولة أكبر لأن حمايتهم قليلة، ومنهم المشاة وراكبو الدراجات وسائقو الدراجات النارية ومن يركب حصاناً وكبار السن. هؤلاء هم مستخدمو الطريق المعرّضون للخطر. قد يحتاج كبار السن إلى وقت أطول للعبور. لا تقترب منهم ولا ترفع دوران المحرك. تُستخدم تهدئة المرور لإبطاء المركبات قربهم.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2138",
+        "AB2139",
+        "AB2161",
+        "AB2491",
+        "AB2524",
+        "AB2723",
+        "AB2926",
+        "BB1139",
+        "BB1440",
+        "BB1558",
+        "BB1720",
+        "BB2894",
+        "BB4429"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_waiting-restrictions",
+      "term_en": "Waiting restrictions",
+      "term_normalized": "waiting restrictions",
+      "translation_ar": "قيود الانتظار",
+      "explanation_ar": "قواعد تحدد متى يجب ألا تنتظر أو تقف. لوحة أو إشارة أخرى تخبرك متى تسري.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2264",
+        "AB2311"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_warning-light",
+      "term_en": "Warning light",
+      "term_normalized": "warning light",
+      "translation_ar": "ضوء التحذير",
+      "explanation_ar": "رمز على لوحة العدادات. تعلّم معنى كل رمز قبل أن تقود مركبة غير مألوفة. إذا بقي تحذير مثل ضوء ABS مضاءً، فافحصه قبل أن تواصل.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1036",
+        "BB1226",
+        "BB1591",
+        "BB1700"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_warning-triangle",
+      "term_en": "Warning triangle",
+      "term_normalized": "warning triangle",
+      "translation_ar": "مثلث التحذير",
+      "explanation_ar": "مثلث عاكس يُوضع إلى الخلف على امتداد الطريق لتحذير السائقين من مركبة متوقفة أو حادث. يقول أحد الأسئلة على مسافة لا تقل عن 45 متراً (147 قدماً) خلفك على طريق باتجاهين. لا تستخدمه على طريق سريع.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2945",
+        "BB1252"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_water-across-the-road",
+      "term_en": "Water across the road",
+      "term_normalized": "water across the road",
+      "translation_ar": "مياه عبر الطريق",
+      "explanation_ar": "تحذير حيث يعبر مجرى ضحل الطريق. المطر الغزير قد يجعل الماء أعمق أو أعرض. إذا بدا عميقاً جداً، أو امتد المجرى مسافة طويلة، فتوقف وابحث عن طريق آخر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2367"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_wheelchair",
+      "term_en": "Wheelchair",
+      "term_normalized": "wheelchair",
+      "translation_ar": "كرسي متحرك",
+      "explanation_ar": "كرسي ذو عجلات يستخدمه شخص لا يستطيع المشي. امنحه الوقت والمساحة. قد يكون أصعب رؤية من سيارة.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2743",
+        "BB1678"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_wheelspin",
+      "term_en": "Wheelspin",
+      "term_normalized": "wheelspin",
+      "translation_ar": "دوران العجل في المكان",
+      "explanation_ar": "عندما تدور عجلة دافعة بدلاً من أن تتماسك. على الجليد، تقلل السرعة البطيئة وأعلى غيار تستطيع استخدامه من هذا الخطر.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1059",
+        "BB1400"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_white-reflective-studs",
+      "term_en": "White reflective studs",
+      "term_normalized": "white reflective studs",
+      "translation_ar": "المسامير العاكسة البيضاء",
+      "explanation_ar": "مسامير على طريق سريع بين المسارات.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2243"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_white-stick",
+      "term_en": "White stick",
+      "term_normalized": "white stick",
+      "translation_ar": "عصا بيضاء",
+      "explanation_ar": "عصا يحملها شخص كفيف. عصا بيضاء عليها شريط أحمر تعني أن الشخص أصم وكفيف معاً، لذلك قد لا يسمع البوق.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2136"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_windscreen-pillar",
+      "term_en": "Windscreen pillar",
+      "term_normalized": "windscreen pillar",
+      "translation_ar": "عمود الزجاج الأمامي",
+      "explanation_ar": "العمود على جانب الزجاج الأمامي. قد يخفي راكب دراجة أو سائق دراجة نارية أو شخصاً من المشاة، ولا سيما عند اقترابك من منعطف أو تقاطع.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "BB1573",
+        "BB1633"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_with-flow-lane",
+      "term_en": "With-flow lane",
+      "term_normalized": "with-flow lane",
+      "translation_ar": "مسار مع اتجاه السير",
+      "explanation_ar": "مسار يسير في الاتجاه نفسه للمرور بجانبه. قد يكون للدراجات، أو للحافلات والدراجات. قد يمرون عن يسارك.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2726",
+        "AB2886"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_yellow-bar-markings",
+      "term_en": "Yellow bar markings",
+      "term_normalized": "yellow bar markings",
+      "translation_ar": "علامات الخطوط الصفراء",
+      "explanation_ar": "خطوط لونها أصفر تُدهن عبر الطريق عند الاقتراب من خطر مثل دوار أو تقاطع خطير. تحذرك لتعدل سرعتك قبل الوصول بوقت كافٍ.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2009",
+        "AB2665"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_zebra-crossing",
+      "term_en": "Zebra crossing",
+      "term_normalized": "zebra crossing",
+      "translation_ar": "معبر زيبرا",
+      "explanation_ar": "معبر مشاة مُعلَّم بأشرطة لونها أسود وأبيض. إذا كان الناس ينتظرون العبور، فأبطئ وكن مستعداً للتوقف.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2288",
+        "AB2887",
+        "AB2889",
+        "BB1440",
+        "BB1603",
+        "BB1678"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    },
+    {
+      "draft_id": "kw_zigzag-lines",
+      "term_en": "Zigzag lines",
+      "term_normalized": "zigzag lines",
+      "translation_ar": "خطوط متعرجة",
+      "explanation_ar": "علامات متعرجة لونها أبيض على الاقتراب من معبر مشاة وعند الخروج منه. يجب ألا تقف عليها. تسمي الأسئلة الرسمية ذلك غير قانوني ومخالفة. يجب أيضاً ألا تتجاوز المركبة الأمامية عند الاقتراب من المعبر. الوقوف هناك يحجب الرؤية عن العابرين وعن السائقين المقتربين.",
+      "image_url": null,
+      "image_alt": null,
+      "question_ids": [
+        "AB2088",
+        "AB2394",
+        "BB1603"
+      ],
+      "review_status": "draft",
+      "human_reviewed": false,
+      "published": false
+    }
+  ]
+}

@@ -308,7 +308,7 @@ async function main() {
     assert.ok(aids.includes('<PracticeKeywordText'));
     assert.ok(aids.includes('<PracticeExplanationHint') || aids.includes('export function PracticeExplanationHint'));
     assert.ok(aids.includes('PracticeHintDialog'));
-    assert.equal((aids.match(/setOpen\(true\)/g) || []).length, 1);
+    assert.equal((aids.match(/setOpen\(true\)/g) || []).length, 2);
     assert.ok(route.includes('listPublishedForQuestion'));
     assert.ok(route.includes('approvedAliasesForTerm'));
     assert.equal(route.includes("from('questions')"), false);
@@ -331,6 +331,7 @@ async function main() {
     assert.equal(mock.includes('keywordQuestionId'), false);
     assert.ok(practice.includes('<PracticeKeywordControl'));
     assert.ok(practice.includes('<PracticeExplanationHint'));
+    assert.ok(!practice.includes('<PracticeOfficialExplanation'));
     assert.equal(practice.includes('PracticeKeywordDialog'), false);
     assert.equal(mock.includes('PracticeKeyword'), false);
     assert.equal(mock.includes('PracticeLearningAids'), false);

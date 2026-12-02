@@ -30,7 +30,13 @@ export interface HintDialogCopy {
   saveLabel: string;
   savedLabel: string;
   loginToSave: string;
+  /** Labels the official explanation text. */
+  officialLabel: string;
+  /** Labels a translation of that official text. */
+  arabicTranslationLabel: string;
   disclaimer: string;
+  /** Shown only beside LingoTheory images or videos, never as the explanation credit. */
+  mediaDisclaimer: string;
 }
 
 export interface PageScrollStyle {
@@ -84,8 +90,11 @@ export function hintDialogCopy(language: string | null | undefined): HintDialogC
       saveLabel: 'حفظ البطاقة',
       savedLabel: 'محفوظة',
       loginToSave: 'سجّل الدخول لحفظ البطاقات.',
-      disclaimer:
-        'أُعدّ تلميح التعلم هذا من قِبل LingoTheory وهو منفصل عن مادة المراجعة الخاصة بـ DVSA.',
+      officialLabel: 'الشرح الرسمي من DVSA',
+      arabicTranslationLabel: 'ترجمة عربية',
+      disclaimer: 'هذا هو الشرح الرسمي من DVSA.',
+      mediaDisclaimer:
+        'أُضيفت الصور والفيديو من قِبل LingoTheory وهي منفصلة عن الشرح الرسمي من DVSA.',
     };
   }
   const lang = String(language || '').trim().toLowerCase();
@@ -103,8 +112,11 @@ export function hintDialogCopy(language: string | null | undefined): HintDialogC
     saveLabel: 'Save card',
     savedLabel: 'Saved',
     loginToSave: 'Log in to save cards.',
-    disclaimer:
-      'This learning hint has been created by LingoTheory and is separate from the DVSA revision material.',
+    officialLabel: 'Official DVSA explanation',
+    arabicTranslationLabel: 'Arabic translation',
+    disclaimer: 'This is the official DVSA explanation.',
+    mediaDisclaimer:
+      'Images and videos were added by LingoTheory and are separate from the official DVSA explanation.',
   };
 }
 

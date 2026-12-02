@@ -56,6 +56,12 @@ export default async function AdminLayout({
                 Keyword Cards
               </Link>
               <Link
+                href="/admin/highway-code"
+                className="inline-flex min-h-11 items-center whitespace-nowrap rounded-xl px-3 text-white/75 hover:bg-white/10 hover:text-white"
+              >
+                Highway Code
+              </Link>
+              <Link
                 href="/admin/content-production"
                 className="inline-flex min-h-11 items-center whitespace-nowrap rounded-xl px-3 text-white/75 hover:bg-white/10 hover:text-white"
               >

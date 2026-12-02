@@ -154,6 +154,8 @@ run('Practice shows Hint only for complete active hints; Mock Test stays clean',
   const chrome = readFileSync(path.join(root, 'components/DashboardChrome.tsx'), 'utf8');
   const header = readFileSync(path.join(root, 'components/HeaderClient.tsx'), 'utf8');
   assert.ok(practice.includes('PracticeExplanationHint'));
+  assert.equal(practice.includes('revealed={selectedAnswerIndex !== null}'), false);
+  assert.ok(!practice.includes('PracticeOfficialExplanation'));
   assert.ok(chrome.includes('Saved Cards'));
   assert.ok(header.includes("pathname.startsWith('/practice')"));
   assert.ok(aids.includes('PracticeHintDialog'));
@@ -166,6 +168,7 @@ run('Practice shows Hint only for complete active hints; Mock Test stays clean',
   assert.ok(panel.includes('video_url'));
   assert.ok(panel.includes('SaveCardButton'));
   assert.ok(!mock.includes('PracticeExplanationHint'));
+  assert.ok(!mock.includes('PracticeOfficialExplanation'));
   assert.ok(!mock.includes('PracticeLearningAids'));
   assert.ok(mock.includes('no hints, vocab cards, or tappable keywords'));
   assert.equal(mockExamAllowsLearningAids(), false);

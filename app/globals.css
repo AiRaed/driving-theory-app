@@ -1067,6 +1067,137 @@
     box-shadow: 0 0 0 3px var(--focus-ring);
   }
 
+  .lt-highway-trigger {
+    border-color: #102d4e;
+    background: #e7eef6;
+    color: #102d4e;
+  }
+
+  @media (hover: hover) {
+    .lt-highway-trigger:hover {
+      background: #d5e0ea;
+      border-color: #102d4e;
+    }
+  }
+
+  .lt-highway-trigger:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--focus-ring);
+  }
+
+  .lt-highway-dialog-panel {
+    border: 1px solid #102d4e;
+  }
+
+  .lt-highway-dialog-header {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.9rem 0.95rem 0.9rem 1.05rem;
+    background: #102d4e;
+    color: #fff;
+  }
+
+  .lt-highway-rule {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .lt-highway-rule-title {
+    margin: 0;
+    color: #102d4e;
+    font-size: 1rem;
+    font-weight: 800;
+    line-height: 1.4;
+  }
+
+  .lt-highway-rule-body {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .lt-highway-rule-body[lang="ar"] {
+    font-family: var(--font-arabic), var(--font-sans), system-ui, sans-serif;
+    text-align: right;
+  }
+
+  .lt-highway-rule-body[lang="en"] {
+    text-align: left;
+  }
+
+  .lt-highway-attribution {
+    unicode-bidi: isolate;
+  }
+
+  .lt-highway-dialog-title {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0;
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 800;
+    line-height: 1.35;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .lt-highway-dialog-icon {
+    width: 1.15rem;
+    height: 1.15rem;
+    flex: none;
+  }
+
+  .lt-highway-dialog-close {
+    display: inline-flex;
+    width: 2.5rem;
+    height: 2.5rem;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: #fff;
+    font-size: 1.55rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .lt-highway-dialog-close:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+  }
+
+  .lt-highway-source {
+    display: inline-flex;
+    max-width: 100%;
+    color: #102d4e;
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    text-decoration: underline;
+  }
+
+  .lt-highway-dialog-done {
+    background: #102d4e;
+    border-color: #102d4e;
+    color: #fff;
+  }
+
+  .lt-highway-dialog-done:hover {
+    background: #0c2340;
+    border-color: #0c2340;
+  }
+
   .lt-card thead th {
     background: var(--surface-secondary);
   }

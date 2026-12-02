@@ -78,7 +78,12 @@ run('caption copy stays English or Arabic and does not replace authorship text',
 
   const hints = readFileSync(path.join(root, 'lib/learning-cards/hintDialog.ts'), 'utf8');
   const keywords = readFileSync(path.join(root, 'lib/keyword-cards/dialog.ts'), 'utf8');
-  assert.ok(hints.includes('separate from the DVSA revision material'));
+  assert.ok(hints.includes('Official DVSA explanation'));
+  assert.ok(
+    hints.includes(
+      'Images and videos were added by LingoTheory and are separate from the official DVSA explanation.'
+    )
+  );
   assert.ok(keywords.includes('not part of the DVSA revision material'));
 });
 
@@ -99,6 +104,7 @@ run('learner surfaces caption illustrations and leave official question images a
   assert.ok(review.includes('<PracticeKeywordControl'));
   assert.equal(mock.includes('AiIllustrationCaption'), false);
   assert.equal(mock.includes('PracticeExplanationHint'), false);
+  assert.equal(mock.includes('PracticeOfficialExplanation'), false);
 
   const captionStart = css.indexOf('.lt-ai-illustration-caption {');
   const caption = css.slice(captionStart, css.indexOf('}', captionStart));

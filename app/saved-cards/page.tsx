@@ -412,11 +412,11 @@ export default function SavedCardsPage() {
                       <div className="min-w-0 flex-1">
                         <p dir="ltr" lang="en" className="flex items-center gap-1.5 text-[0.68rem] font-extrabold uppercase tracking-[0.08em] text-[#D71920]">
                           <ExplanationIcon />
-                          Explanation Hint
+                          Official DVSA explanation
                         </p>
                         {arabicUi ? (
                           <p dir="rtl" lang="ar" className="mt-1 text-base font-bold leading-snug text-[#102D4E]">
-                            تلميح الشرح
+                            الشرح الرسمي من DVSA
                           </p>
                         ) : null}
                         <h2 dir="ltr" lang="en" className="mt-1 break-words text-[1.15rem] font-extrabold leading-tight tracking-tight text-[#102D4E]">

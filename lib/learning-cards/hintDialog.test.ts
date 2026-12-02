@@ -247,7 +247,8 @@ run('Dialog semantics, focus trap, Escape, and no backdrop dismissal', () => {
 
   assert.ok(aids.includes('useState(false)'));
   assert.equal((aids.match(/setOpen\(true\)/g) || []).length, 1);
-  assert.ok(aids.slice(aids.indexOf('setOpen(true)') - 40, aids.indexOf('setOpen(true)')).includes('onClick'));
+  assert.ok(aids.includes('onClick={() => setOpen(true)}'));
+  assert.equal(aids.includes('if (revealed && card) setOpen(true)'), false);
   assert.ok(aids.includes('setOpen(false)'));
   assert.ok(aids.includes('aria-haspopup="dialog"'));
   assert.ok(aids.includes('aria-expanded={open}'));
@@ -262,10 +263,14 @@ run('Dialog semantics, focus trap, Escape, and no backdrop dismissal', () => {
   assert.ok(panel.includes('SaveCardButton'));
   assert.ok(
     readFileSync(path.join(root, 'lib/learning-cards/hintDialog.ts'), 'utf8').includes(
-      'This learning hint has been created by LingoTheory and is separate from the DVSA revision material.'
+      'This is the official DVSA explanation.'
     )
   );
+  assert.ok(panel.includes('{copy.officialLabel}'));
   assert.ok(panel.includes('{copy.disclaimer}'));
+  assert.ok(panel.includes('{copy.mediaDisclaimer}'));
+  assert.ok(panel.includes('AiIllustrationCaption'));
+  assert.ok(panel.includes('data-testid="lingo-media-note"'));
   assert.ok(panel.includes('dir="ltr" lang="en"'));
   assert.ok(panel.includes('isArabicHintLanguage'));
   assert.ok(panel.includes('tone="explanation"'));
@@ -280,9 +285,12 @@ run('Dialog semantics, focus trap, Escape, and no backdrop dismissal', () => {
   assert.ok(headerAt > 0 && headerAt < panelAt && panelAt < gotItAt);
 
   assert.ok(practice.includes('<PracticeExplanationHint'));
+  assert.equal(practice.includes('revealed={selectedAnswerIndex !== null}'), false);
+  assert.ok(!practice.includes('PracticeOfficialExplanation'));
   assert.ok(!practice.includes('PracticeHintDialog'));
   assert.ok(!mock.includes('PracticeHintDialog'));
   assert.ok(!mock.includes('PracticeExplanationHint'));
+  assert.ok(!mock.includes('PracticeOfficialExplanation'));
   assert.ok(!mock.includes('ExplanationCardPanel'));
   assert.ok(!mock.includes('practice-hint-dialog'));
 });

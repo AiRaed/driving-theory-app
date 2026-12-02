@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { chooseExplanationArabic } from '@/lib/i18n/arabic/preview';
+import { loadOfficialExplanationArabic } from '@/lib/learning-cards/officialExplanationAr';
 import { getCurrentUser } from '@/lib/supabase/auth';
 import { getLearningCardsRepository } from '@/lib/learning-cards/store';
 import { savedCardOwner, SavedCardOwnerError } from '@/lib/saved-cards/ownership';
@@ -13,20 +13,19 @@ export async function GET() {
     const owner = savedCardOwner(user.id);
     const repo = await getLearningCardsRepository({ mode: 'learner' });
     const library = await repo.listSavedForUser(owner);
-    const explanations = await Promise.all(
-      library.explanations.map(async (card) => {
-        if (card.language === 'ar') return card;
-        const published = await repo.getPublishedForQuestion(card.question_id, 'ar');
-        const arabic = chooseExplanationArabic({
-          publishedArabic: published.explanation?.explanation,
-          publishedLanguage: published.explanation?.language,
-          fallback: published.explanation_fallback === true,
-          questionId: card.question_id,
-        });
-        if (!arabic.explanation_ar) return card;
-        return { ...card, ...arabic };
-      })
-    );
+    const englishCards = library.explanations.filter((card) => card.language !== 'ar');
+    let arabicByQuestion = new Map<string, string>();
+    try {
+      arabicByQuestion = await loadOfficialExplanationArabic(englishCards.map((card) => card.question_id));
+    } catch {
+      arabicByQuestion = new Map();
+    }
+    const explanations = library.explanations.map((card) => {
+      if (card.language === 'ar') return card;
+      const explanationAr = arabicByQuestion.get(card.question_id);
+      if (!explanationAr) return card;
+      return { ...card, explanation_ar: explanationAr, arabic_review: null };
+    });
     return NextResponse.json({
       ...library,
       saved: library.saved.filter((row) => row.user_id === owner),

@@ -22,6 +22,7 @@ import { readLocalKeywordImage, resolveLocalKeywordImage, saveLocalKeywordImage 
 import { KeywordCardsStoreCorruptError, readKeywordCards } from './localStore';
 import type { KeywordDraft, KeywordDraftFile } from './draftTypes';
 import { loadOfficialQuestionIds } from './importDrafts';
+import { keywordCardsBackendFor } from './learnerBackend';
 import { clampKeywordIndex, keywordImageIsReferencedByAnother, normalizeKeywordTerm, showsKeywordImage } from './rules';
 import { createSupabaseKeywordCardsRepository, type KeywordDb } from './supabaseStore';
 
@@ -549,6 +550,7 @@ async function main() {
     assert.ok(mock.includes('no hints, vocab cards, or tappable keywords'));
     assert.ok(practice.includes('<PracticeKeywordControl'));
     assert.ok(practice.includes('<PracticeExplanationHint'));
+    assert.ok(!practice.includes('<PracticeOfficialExplanation'));
     assert.ok(!practice.includes('PracticeKeywordDialog'));
     assert.ok(saved.includes('Keyword Card'));
     assert.ok(saved.includes('Explanation Card'));
@@ -781,6 +783,49 @@ async function main() {
     assert.equal(bytes?.bytes[0], 0x89);
     assert.equal(resolveLocalKeywordImage(card.id, '../store.json'), null);
     assert.equal(resolveLocalKeywordImage('not-an-id', saved.fileName), null);
+  });
+
+  await run('Practice reads published keywords from Supabase when it is configured', () => {
+    const previous = {
+      NODE_ENV: process.env.NODE_ENV,
+      RENDER: process.env.RENDER,
+      LEARNING_CARDS_USE_SUPABASE: process.env.LEARNING_CARDS_USE_SUPABASE,
+      LEARNING_CARDS_ALLOW_LOCAL: process.env.LEARNING_CARDS_ALLOW_LOCAL,
+      NEXT_PUBLIC_SUPABASE_URL: process.env.NEXT_PUBLIC_SUPABASE_URL,
+      SUPABASE_URL: process.env.SUPABASE_URL,
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY,
+    };
+    const restore = () => {
+      for (const [key, value] of Object.entries(previous)) {
+        if (value === undefined) delete process.env[key];
+        else process.env[key] = value;
+      }
+    };
+    try {
+      process.env.NODE_ENV = 'development';
+      delete process.env.RENDER;
+      delete process.env.LEARNING_CARDS_USE_SUPABASE;
+      delete process.env.LEARNING_CARDS_ALLOW_LOCAL;
+      delete process.env.NEXT_PUBLIC_SUPABASE_URL;
+      delete process.env.SUPABASE_URL;
+      delete process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+      assert.equal(keywordCardsBackendFor('learner'), 'local');
+      assert.equal(keywordCardsBackendFor('admin'), 'local');
+      process.env.NEXT_PUBLIC_SUPABASE_URL = 'https://example.supabase.co';
+      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY = 'anon-test';
+      assert.equal(keywordCardsBackendFor('learner'), 'supabase');
+      assert.equal(keywordCardsBackendFor('admin'), 'local');
+      const store = readFileSync(path.join(root, 'lib/keyword-cards/store.ts'), 'utf8');
+      const hints = readFileSync(path.join(root, 'lib/learning-cards/store.ts'), 'utf8');
+      const practice = readFileSync(path.join(root, 'components/PracticeKeywordControl.tsx'), 'utf8');
+      assert.ok(store.includes('keywordCardsBackendFor(mode)'));
+      assert.ok(store.includes("mode === 'admin' ? createServiceClient() : await createUserClient()"));
+      assert.ok(!hints.includes('keywordCardsBackendFor'));
+      assert.ok(practice.includes('lt-keyword-trigger'));
+      assert.ok(practice.includes('PracticeKeywordDialog'));
+    } finally {
+      restore();
+    }
   });
 }
 

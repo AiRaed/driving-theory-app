@@ -133,6 +133,9 @@ export default function AdminDashboardPage() {
           <Link href="/admin/keyword-cards" className="lt-btn-secondary px-4 py-2.5 text-sm">
             Keyword Cards
           </Link>
+          <Link href="/admin/highway-code" className="lt-btn-secondary px-4 py-2.5 text-sm">
+            Highway Code
+          </Link>
           <Link href="/admin/content-production" className="lt-btn-secondary px-4 py-2.5 text-sm">
             Content production
           </Link>

@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { chooseExplanationArabic } from '@/lib/i18n/arabic/preview';
+import { loadOfficialExplanationArabic } from '@/lib/learning-cards/officialExplanationAr';
 import { getLearningCardsRepository } from '@/lib/learning-cards/store';
 
 export const dynamic = 'force-dynamic';
@@ -22,19 +22,22 @@ export async function GET(request: NextRequest) {
         dvsa_approved: false,
       });
     }
-    const english = await repo.getPublishedForQuestion(questionId, 'en');
-    const arabic = chooseExplanationArabic({
-      publishedArabic: payload.explanation?.explanation,
-      publishedLanguage: payload.explanation?.language,
-      fallback: payload.explanation_fallback === true,
-      questionId,
-    });
-    const hasEnglish = Boolean(String(english.explanation?.explanation || '').trim());
-    const attachArabic = hasEnglish || arabic.arabic_review === 'approved';
+    const english =
+      payload.explanation?.language === 'en'
+        ? payload.explanation
+        : (await repo.getPublishedForQuestion(questionId, 'en')).explanation;
+    let explanationAr: string | null = null;
+    try {
+      explanationAr = (await loadOfficialExplanationArabic([questionId])).get(questionId) || null;
+    } catch {
+      explanationAr = null;
+    }
     return NextResponse.json({
-      ...english,
-      explanation_ar: attachArabic ? arabic.explanation_ar : null,
-      arabic_review: attachArabic ? arabic.arabic_review : null,
+      ...payload,
+      explanation: english,
+      explanation_fallback: english != null && english.language !== language,
+      explanation_ar: explanationAr,
+      arabic_review: null,
       backend: repo.backend,
       dvsa_approved: false,
     });
