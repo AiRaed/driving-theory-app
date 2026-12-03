@@ -261,11 +261,9 @@ run('Dialog semantics, focus trap, Escape, and no backdrop dismissal', () => {
   assert.ok(panel.includes('video_url'));
   assert.ok(panel.includes('hintMediaVisibility'));
   assert.ok(panel.includes('SaveCardButton'));
-  assert.ok(
-    readFileSync(path.join(root, 'lib/learning-cards/hintDialog.ts'), 'utf8').includes(
-      'This is the official DVSA explanation.'
-    )
-  );
+  const hintCopy = readFileSync(path.join(root, 'lib/learning-cards/hintDialog.ts'), 'utf8');
+  assert.ok(hintCopy.includes('DVSA Revision Explanation'));
+  assert.equal(hintCopy.includes('This is the official DVSA explanation.'), false);
   assert.ok(panel.includes('{copy.officialLabel}'));
   assert.ok(panel.includes('{copy.disclaimer}'));
   assert.ok(panel.includes('{copy.mediaDisclaimer}'));

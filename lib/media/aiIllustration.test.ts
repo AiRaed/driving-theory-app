@@ -78,10 +78,10 @@ run('caption copy stays English or Arabic and does not replace authorship text',
 
   const hints = readFileSync(path.join(root, 'lib/learning-cards/hintDialog.ts'), 'utf8');
   const keywords = readFileSync(path.join(root, 'lib/keyword-cards/dialog.ts'), 'utf8');
-  assert.ok(hints.includes('Official DVSA explanation'));
+  assert.ok(hints.includes('DVSA Revision Explanation'));
   assert.ok(
     hints.includes(
-      'Images and videos were added by LingoTheory and are separate from the official DVSA explanation.'
+      'Images and videos are provided by LingoTheory and are separate from the DVSA revision material.'
     )
   );
   assert.ok(keywords.includes('not part of the DVSA revision material'));

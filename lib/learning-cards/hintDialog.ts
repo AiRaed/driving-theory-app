@@ -90,11 +90,11 @@ export function hintDialogCopy(language: string | null | undefined): HintDialogC
       saveLabel: 'حفظ البطاقة',
       savedLabel: 'محفوظة',
       loginToSave: 'سجّل الدخول لحفظ البطاقات.',
-      officialLabel: 'الشرح الرسمي من DVSA',
+      officialLabel: 'شرح مراجعة DVSA',
       arabicTranslationLabel: 'ترجمة عربية',
-      disclaimer: 'هذا هو الشرح الرسمي من DVSA.',
+      disclaimer: '',
       mediaDisclaimer:
-        'أُضيفت الصور والفيديو من قِبل LingoTheory وهي منفصلة عن الشرح الرسمي من DVSA.',
+        'الصور ومقاطع الفيديو مقدَّمة من LingoTheory وهي منفصلة عن مادة المراجعة الخاصة بـ DVSA.',
     };
   }
   const lang = String(language || '').trim().toLowerCase();
@@ -112,11 +112,11 @@ export function hintDialogCopy(language: string | null | undefined): HintDialogC
     saveLabel: 'Save card',
     savedLabel: 'Saved',
     loginToSave: 'Log in to save cards.',
-    officialLabel: 'Official DVSA explanation',
+    officialLabel: 'DVSA Revision Explanation',
     arabicTranslationLabel: 'Arabic translation',
-    disclaimer: 'This is the official DVSA explanation.',
+    disclaimer: '',
     mediaDisclaimer:
-      'Images and videos were added by LingoTheory and are separate from the official DVSA explanation.',
+      'Images and videos are provided by LingoTheory and are separate from the DVSA revision material.',
   };
 }
 

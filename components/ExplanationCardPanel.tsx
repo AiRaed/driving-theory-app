@@ -116,14 +116,16 @@ export default function ExplanationCardPanel({
         savedLabel={copy.savedLabel}
         loginLabel={copy.loginToSave}
       />
-      <p
-        id={!describedByEnglish && !showArabic ? descriptionId : undefined}
-        dir={copy.dir}
-        lang={copy.lang}
-        className="lt-hint-dialog-note"
-      >
-        {copy.disclaimer}
-      </p>
+      {copy.disclaimer ? (
+        <p
+          id={!describedByEnglish && !showArabic ? descriptionId : undefined}
+          dir={copy.dir}
+          lang={copy.lang}
+          className="lt-hint-dialog-note"
+        >
+          {copy.disclaimer}
+        </p>
+      ) : null}
       {imageUrl || videoUrl ? (
         <p
           dir={copy.dir}
