@@ -1,7 +1,9 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { useKeywordMatchScope } from '@/components/QuestionKeywordScope';
 import type { LearnerKeywordCard } from './types';
+import { keywordsVisibleForQuestion } from './visibleKeywords';
 
 const cache = new Map<string, LearnerKeywordCard[]>();
 const inflight = new Map<string, Promise<LearnerKeywordCard[]>>();
@@ -64,6 +66,8 @@ export function usePublishedQuestionKeywords(questionId: string): LearnerKeyword
       setLoadedFor(questionId);
       return;
     }
+    setKeywords([]);
+    setLoadedFor(null);
     loadPublishedQuestionKeywords(questionId).then((rows) => {
       if (cancelled) return;
       setKeywords(rows);
@@ -74,6 +78,9 @@ export function usePublishedQuestionKeywords(questionId: string): LearnerKeyword
     };
   }, [questionId]);
 
+  const scope = useKeywordMatchScope();
   if (loadedFor !== questionId) return [];
-  return keywords;
+  if (scope && scope.questionId !== questionId) return [];
+  if (!scope) return keywords;
+  return keywordsVisibleForQuestion(keywords, scope.promptEn, scope.optionText);
 }

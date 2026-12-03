@@ -2,7 +2,7 @@ import { createServiceClient } from '@/lib/admin/supabaseAdmin';
 
 /** Stored Arabic translation of the official explanation. Does not write or publish. */
 export async function loadOfficialExplanationArabic(questionIds: string[]): Promise<Map<string, string>> {
-  const ids = [...new Set(questionIds.map((id) => String(id || '').trim()).filter(Boolean))];
+  const ids = Array.from(new Set(questionIds.map((id) => String(id || '').trim()).filter(Boolean)));
   const found = new Map<string, string>();
   if (!ids.length) return found;
   const supabase = createServiceClient();

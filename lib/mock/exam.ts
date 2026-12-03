@@ -69,6 +69,8 @@ export type MockReviewQuestion = {
   explanationEn: string;
   explanationAr: string;
   explanationExtra?: Record<string, string>;
+  /** English answer options, used only to decide which Keyword Cards belong. */
+  optionEn?: string[];
 };
 
 export type MockTestResult = {

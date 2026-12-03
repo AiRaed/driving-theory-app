@@ -171,6 +171,9 @@ export function buildMockResult(input: {
         explanationEn: clean(row.explanation_en),
         explanationAr: publishedExplanationAr(row),
         explanationExtra: publishedExplanationExtra(row),
+        optionEn: ([1, 2, 3, 4] as const).map((slot) =>
+          clean(row[`answer_${slot}_en` as 'answer_1_en'])
+        ),
       };
     });
 

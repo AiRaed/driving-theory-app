@@ -9,6 +9,7 @@ import PracticeLearningAids, {
   PracticeExplanationHint,
 } from '@/components/PracticeLearningAids';
 import PracticeKeywordControl from '@/components/PracticeKeywordControl';
+import QuestionKeywordScope from '@/components/QuestionKeywordScope';
 import PracticeHighwayCodeControl from '@/components/PracticeHighwayCodeControl';
 import { shouldSelectAnswer } from '@/lib/keyword-cards/keywordActivation';
 import AnswerOptionContent from '@/components/AnswerOptionContent';
@@ -1051,6 +1052,11 @@ export default function PracticePage() {
               )
             ) : null}
 
+            <QuestionKeywordScope
+              questionId={currentQuestion.id}
+              promptEn={currentQuestion.promptEn}
+              optionText={currentQuestion.options.map((option) => option.en || '')}
+            >
             {/* English Prompt — Practice-only keyword cards (never in Mock Test) */}
             <PracticeLearningAids
               questionId={currentQuestion.id}
@@ -1384,6 +1390,7 @@ export default function PracticePage() {
                 );
               })}
             </div>
+            </QuestionKeywordScope>
 
             {(() => {
               // Filter hints by active language requirements

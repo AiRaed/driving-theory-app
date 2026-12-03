@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { PracticeExplanationHint } from '@/components/PracticeLearningAids';
 import PracticeKeywordControl from '@/components/PracticeKeywordControl';
+import QuestionKeywordScope from '@/components/QuestionKeywordScope';
 import { isLtrTranslationLang, type TranslationLang } from '@/lib/i18n/languages';
 import { mockCopy, mockDir } from '@/lib/mock/copy';
 import { mockOptionTranslation, mockPromptTranslation } from '@/lib/mock/display';
@@ -193,11 +194,19 @@ export default function MockCompletedReview({
             <div className="mt-4 flex flex-wrap items-start justify-between gap-3">
               <PracticeExplanationHint questionId={item.questionId} language={aidLanguage} />
             </div>
-            <PracticeKeywordControl
+            <QuestionKeywordScope
               questionId={item.questionId}
-              language={aidLanguage}
-              sectionLabel={mockCopy(lang, 'keywordSection')}
-            />
+              promptEn={item.promptEn}
+              optionText={
+                item.optionEn || [item.selected?.en || '', item.correct.en || '']
+              }
+            >
+              <PracticeKeywordControl
+                questionId={item.questionId}
+                language={aidLanguage}
+                sectionLabel={mockCopy(lang, 'keywordSection')}
+              />
+            </QuestionKeywordScope>
           </section>
 
           <div className="mt-6 flex flex-col gap-2 sm:flex-row sm:flex-wrap" dir={dir}>
