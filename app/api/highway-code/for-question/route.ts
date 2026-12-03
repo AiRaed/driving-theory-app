@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { isHighwayCodeEnabled } from '@/lib/highway-code/featureFlag';
 import { publishedHighwayRulesForQuestion } from '@/lib/highway-code/learner';
 import { getHighwayCodeRepository } from '@/lib/highway-code/repository';
 
@@ -14,14 +15,21 @@ export async function GET(request: NextRequest) {
   if (!questionId) {
     return NextResponse.json({ error: 'question_id required' }, { status: 400 });
   }
+  // Default off. No repository read, so stored rules, translations, and links stay put.
+  if (!isHighwayCodeEnabled()) {
+    return NextResponse.json({ enabled: false, rules: [] }, { status: 403 });
+  }
   // Local preview reads the gitignored overlay. Production keeps the shared
   // database, where these rules stay draft and live learners cannot see them.
   if (localPreview()) {
-    return NextResponse.json({ rules: publishedHighwayRulesForQuestion(questionId) });
+    return NextResponse.json({ enabled: true, rules: publishedHighwayRulesForQuestion(questionId) });
   }
   try {
     const repository = await getHighwayCodeRepository({ mode: 'learner' });
-    return NextResponse.json({ rules: await repository.publishedForQuestion(questionId) });
+    return NextResponse.json({
+      enabled: true,
+      rules: await repository.publishedForQuestion(questionId),
+    });
   } catch (error) {
     console.error('[highway-code/for-question]', error instanceof Error ? error.message : error);
     return NextResponse.json({ rules: [] });

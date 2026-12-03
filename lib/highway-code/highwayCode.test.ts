@@ -16,6 +16,7 @@ import { buildHighwayCodeSeed, mergeHighwaySeedRule } from './seedPlan';
 import { createSupabaseHighwayCodeRepository, type HighwayDb } from './supabaseStore';
 import { readHighwayOverlay } from './store';
 import { highwayRuleDisplay, highwayRuleHeading } from './dialog';
+import { isHighwayCodeEnabled } from './featureFlag';
 import { HIGHWAY_CODE_ATTRIBUTION, type HighwayCatalogue, type HighwayXrefFile } from './types';
 
 const root = process.cwd();
@@ -203,6 +204,24 @@ test('the fetched GOV.UK catalogue only contains cited rules', () => {
   assert.deepEqual(learnerHighwayRules(citedQuestion.question_id, catalogue, xrefs, { rules: {} }), []);
 });
 
+test('learner Highway Code stays off unless the server flag is explicitly on', () => {
+  assert.equal(isHighwayCodeEnabled({}), false);
+  assert.equal(isHighwayCodeEnabled({ HIGHWAY_CODE_ENABLED: '' }), false);
+  assert.equal(isHighwayCodeEnabled({ HIGHWAY_CODE_ENABLED: 'false' }), false);
+  assert.equal(isHighwayCodeEnabled({ HIGHWAY_CODE_ENABLED: 'true' }), true);
+  assert.equal(isHighwayCodeEnabled({ HIGHWAY_CODE_ENABLED: '1' }), true);
+  assert.equal(isHighwayCodeEnabled({ HIGHWAY_CODE_ENABLED: 'on' }), true);
+  const practiceRoute = readFileSync(path.join(root, 'app/api/highway-code/for-question/route.ts'), 'utf8');
+  const adminRoute = readFileSync(path.join(root, 'app/api/admin/highway-code/route.ts'), 'utf8');
+  const yaml = readFileSync(path.join(root, 'render.yaml'), 'utf8');
+  const hook = readFileSync(path.join(root, 'lib/highway-code/useHighwayRules.ts'), 'utf8');
+  assert.ok(practiceRoute.indexOf('isHighwayCodeEnabled') < practiceRoute.indexOf('publishedForQuestion'));
+  assert.ok(practiceRoute.includes('{ enabled: false, rules: [] }'));
+  assert.equal(adminRoute.includes('isHighwayCodeEnabled'), false);
+  assert.match(yaml, /HIGHWAY_CODE_ENABLED\s+value: "false"/);
+  assert.ok(hook.includes('body.enabled !== false'));
+});
+
 test('Practice gains a Highway Code button without changing Hint, Keyword, or Mock Test', () => {
   const practice = readFileSync(path.join(root, 'app/practice/page.tsx'), 'utf8');
   const mock = readFileSync(path.join(root, 'app/mock-test/page.tsx'), 'utf8');
@@ -295,6 +314,8 @@ test('the Highway Code migration stores drafts, Arabic, and question links', () 
   const manager = readFileSync(path.join(root, 'components/admin/HighwayCodeManager.tsx'), 'utf8');
   assert.ok(adminRoute.includes('getHighwayCodeRepository'));
   assert.ok(practiceRoute.includes('publishedForQuestion'));
+  assert.ok(practiceRoute.includes('isHighwayCodeEnabled'));
+  assert.equal(adminRoute.includes('isHighwayCodeEnabled'), false);
   assert.equal(adminRoute.includes('keyword-cards'), false);
   assert.equal(practiceRoute.includes('learning-cards'), false);
   assert.ok(manager.includes('Publish'));

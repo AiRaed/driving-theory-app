@@ -14,10 +14,14 @@ export function usePublishedHighwayRules(questionId: string): LearnerHighwayRule
     fetch(`/api/highway-code/for-question?question_id=${encodeURIComponent(id)}`, {
       cache: 'no-store',
     })
-      .then((response) => response.json())
-      .then((body) => {
+      .then(async (response) => {
+        const body = await response.json().catch(() => ({}));
+        return { ok: response.ok, body };
+      })
+      .then(({ ok, body }) => {
         if (cancelled) return;
-        setRules(Array.isArray(body.rules) ? body.rules : []);
+        const rules = ok && body.enabled !== false && Array.isArray(body.rules) ? body.rules : [];
+        setRules(rules);
         setLoadedFor(id);
       })
       .catch(() => {

@@ -35,4 +35,9 @@ services:
       # Production never uses gitignored local JSON for cards.
       - key: LEARNING_CARDS_USE_SUPABASE
         value: "false"
+      # Learner Highway Code. Unset or "false" hides the Practice button and
+      # closes /api/highway-code/for-question. Set "true" to turn it back on.
+      # Stored rules, translations, links, and admin screens stay unchanged.
+      - key: HIGHWAY_CODE_ENABLED
+        value: "false"
 
