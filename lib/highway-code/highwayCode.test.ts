@@ -218,7 +218,7 @@ test('learner Highway Code stays off unless the server flag is explicitly on', (
   assert.ok(practiceRoute.indexOf('isHighwayCodeEnabled') < practiceRoute.indexOf('publishedForQuestion'));
   assert.ok(practiceRoute.includes('{ enabled: false, rules: [] }'));
   assert.equal(adminRoute.includes('isHighwayCodeEnabled'), false);
-  assert.match(yaml, /HIGHWAY_CODE_ENABLED\s+value: "false"/);
+  assert.match(yaml, /HIGHWAY_CODE_ENABLED\s+value: "true"/);
   assert.ok(hook.includes('body.enabled !== false'));
 });
 
