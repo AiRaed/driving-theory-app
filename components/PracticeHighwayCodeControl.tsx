@@ -42,7 +42,14 @@ export default function PracticeHighwayCodeControl({
           <path d="M4 19a2 2 0 0 0 2 2h12" />
           <path d="M8 8h8M8 12h8M8 16h5" />
         </svg>
-        {copy.triggerLabel}
+        {copy.lang === 'bn' ? (
+          <span className="inline-flex min-w-0 flex-col items-start text-left leading-tight">
+            <span dir="ltr" lang="en">Highway Code</span>
+            <span dir="ltr" lang="bn">{copy.triggerLabel}</span>
+          </span>
+        ) : (
+          copy.triggerLabel
+        )}
       </button>
       <PracticeHighwayCodeDialog
         open={open}

@@ -159,7 +159,11 @@ run('english and arabic progress labels are both present', () => {
   assert.ok(ar.correct);
   assert.ok(ar.incorrect);
   assert.ok(ar.remaining);
-  assert.equal(progressCopy('ur').title, en.title);
+  const ur = progressCopy('ur');
+  assert.notEqual(ur.title, en.title);
+  assert.ok(ur.practiseAgain.includes('{topic}'));
+  assert.ok(ur.retryIncorrect.includes('{n}'));
+  assert.equal(progressDir('ur'), 'rtl');
   assert.equal(en.restartTitle, 'Restart Practice');
   assert.equal(en.practiseAgain, 'Practise {topic} Again');
   assert.equal(en.totalQuestions, 'Total questions');

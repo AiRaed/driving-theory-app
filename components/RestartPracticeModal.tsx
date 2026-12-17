@@ -3,7 +3,7 @@
 import { useEffect, useRef } from 'react';
 import { LearningProgressBar } from '@/components/LearningProgressPanel';
 import { formatCompletionPercent } from '@/lib/progress/calculate';
-import { fillProgress, progressCopy, progressDir } from '@/lib/progress/copy';
+import { fillProgress, progressCopy, progressDir, progressDocumentLang } from '@/lib/progress/copy';
 import type { TopicProgress } from '@/lib/progress/types';
 
 function RefreshIcon() {
@@ -87,7 +87,7 @@ export default function RestartPracticeModal({
         aria-labelledby="restart-practice-title"
         tabIndex={-1}
         dir={dir}
-        lang={lang === 'ar' ? 'ar' : 'en'}
+        lang={progressDocumentLang(lang)}
         data-testid={finished ? 'completed-topic-modal' : 'restart-practice-modal'}
         className="max-h-[92vh] w-full max-w-md overflow-y-auto rounded-t-2xl bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-[0_18px_40px_rgba(16,45,78,0.18)] outline-none sm:rounded-2xl"
         onClick={(event) => event.stopPropagation()}

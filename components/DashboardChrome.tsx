@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 import type { User } from '@supabase/supabase-js';
 import BrandLogo from '@/components/BrandLogo';
 import { enLabel } from '@/lib/i18n/ui-strings';
-import { getLanguageMeta, type TranslationLang } from '@/lib/i18n/languages';
+import { ENABLED_LANGUAGES, getLanguageMeta, type TranslationLang } from '@/lib/i18n/languages';
 import { cn } from '@/lib/utils';
 
 function Icon({ d, className = 'h-5 w-5' }: { d: string; className?: string }) {
@@ -27,11 +27,6 @@ const ICONS = {
   chevron: 'M6 9l6 6 6-6',
   admin: 'M12 3.5 19 7v5.2c0 4.2-2.8 7-7 8.3-4.2-1.3-7-4.1-7-8.3V7l7-3.5Z',
 };
-
-const DASHBOARD_LANGUAGES: Array<{ code: TranslationLang; label: string }> = [
-  { code: 'off', label: 'English' },
-  { code: 'ar', label: 'العربية' },
-];
 
 const NAV = [
   { href: '/dashboard', label: 'Dashboard', icon: ICONS.home, match: (path: string) => path === '/dashboard' },
@@ -59,8 +54,7 @@ export default function DashboardChrome({
   const [accountOpen, setAccountOpen] = useState(false);
   const [languageOpen, setLanguageOpen] = useState(false);
   const rootRef = useRef<HTMLElement>(null);
-  const known = DASHBOARD_LANGUAGES.find((item) => item.code === lang);
-  const languageLabel = known?.label || getLanguageMeta(lang).nativeName;
+  const languageLabel = getLanguageMeta(lang).nativeName;
 
   useEffect(() => {
     setAccountOpen(false);
@@ -134,15 +128,15 @@ export default function DashboardChrome({
                 <Icon d={ICONS.chevron} className="h-4 w-4 text-[#4E5D73]" />
               </button>
               {languageOpen ? (
-                <div className="absolute right-0 z-40 mt-2 w-44 rounded-2xl border border-[#E6EDF5] bg-white p-1 shadow-[0_12px_32px_rgba(16,45,78,0.12)]" role="listbox">
-                  {DASHBOARD_LANGUAGES.map((item) => (
+                <div className="absolute right-0 z-40 mt-2 max-h-[min(24rem,70vh)] w-52 overflow-y-auto rounded-2xl border border-[#E6EDF5] bg-white p-1 shadow-[0_12px_32px_rgba(16,45,78,0.12)]" role="listbox">
+                  {ENABLED_LANGUAGES.map((item) => (
                     <button
                       key={item.code}
                       type="button"
                       role="option"
                       aria-selected={item.code === lang}
-                      dir={item.code === 'ar' ? 'rtl' : 'ltr'}
-                      lang={item.code === 'ar' ? 'ar' : 'en'}
+                      dir={item.dir}
+                      lang={item.urlCode}
                       className={cn(
                         'flex min-h-11 w-full items-center rounded-xl px-3 text-sm font-semibold text-[#102D4E]',
                         item.code === lang && 'bg-[#FDECEE] text-[#D71920]'
@@ -152,7 +146,7 @@ export default function DashboardChrome({
                         setLanguageOpen(false);
                       }}
                     >
-                      {item.label}
+                      {item.nativeName}
                     </button>
                   ))}
                 </div>

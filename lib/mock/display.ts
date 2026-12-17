@@ -35,9 +35,9 @@ export function mockPromptTranslation(
 ): string {
   if (lang === 'off') return '';
   if (lang === 'ar') return question.promptAr || '';
-  const extra = question.promptExtra?.[lang];
-  if (extra) return extra;
-  return getQuestionPromptTranslation(question, lang, localeData);
+  const fromLocale = getQuestionPromptTranslation(question, lang, localeData);
+  if (fromLocale) return fromLocale;
+  return question.promptExtra?.[lang] || '';
 }
 
 export function mockOptionTranslation(
@@ -48,9 +48,22 @@ export function mockOptionTranslation(
 ): string {
   if (lang === 'off') return '';
   if (lang === 'ar') return option.ar || '';
-  const extra = option.extra?.[lang];
-  if (extra) return extra;
-  if (!isLocaleFileLang(lang) || !localeData) return '';
-  const stored = localeData[question.topic]?.[question.id]?.options?.[option.sourceIndex - 1];
-  return localeAnswer(stored, lang);
+  if (isLocaleFileLang(lang) && localeData) {
+    const stored = localeData[question.topic]?.[question.id]?.options?.[option.sourceIndex - 1];
+    const fromLocale = localeAnswer(stored, lang);
+    if (fromLocale) return fromLocale;
+  }
+  return option.extra?.[lang] || '';
+}
+
+/** Urdu explanations come only from the review-pack locale, never from stored question columns. */
+export function mockLearnerExplanation(
+  lang: TranslationLang,
+  explanationExtra: Record<string, string> | undefined,
+  reviewPackText: string
+): string {
+  if (lang === 'off' || lang === 'ar') return '';
+  const review = reviewPackText.trim();
+  if (review) return review;
+  return String(explanationExtra?.[lang] || '').trim();
 }

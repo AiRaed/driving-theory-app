@@ -150,20 +150,32 @@ export default function PracticeHighwayCodeDialog({
         aria-labelledby={titleId}
         aria-describedby={descriptionId}
         tabIndex={-1}
-        dir={copy.dir}
-        lang={copy.lang}
+        dir={copy.lang === 'ur' || copy.lang === 'fa' ? 'ltr' : copy.dir}
+        lang={copy.lang === 'ur' || copy.lang === 'fa' ? 'en' : copy.lang}
         data-testid="practice-highway-dialog"
         className="lt-hint-dialog-panel lt-highway-dialog-panel focus:outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#102d4e]"
       >
         <header className="lt-highway-dialog-header">
-          <h2 id={titleId} dir={copy.dir} lang={copy.lang} className="lt-highway-dialog-title">
-            <svg viewBox="0 0 24 24" aria-hidden className="lt-highway-dialog-icon" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M4 19V5.5A1.5 1.5 0 0 1 5.5 4H19" />
-              <path d="M4 19a2 2 0 0 0 2 2h12" />
-              <path d="M8 8h8M8 12h8M8 16h5" />
-            </svg>
-            {copy.cardKicker}
-          </h2>
+          <div className="min-w-0 flex-1">
+            <h2 id={titleId} dir={copy.lang === 'ur' || copy.lang === 'pt' || copy.lang === 'fa' || copy.lang === 'bn' ? 'ltr' : copy.dir} lang={copy.lang === 'ur' || copy.lang === 'pt' || copy.lang === 'fa' || copy.lang === 'bn' ? 'en' : copy.lang} className="lt-highway-dialog-title">
+              <svg viewBox="0 0 24 24" aria-hidden className="lt-highway-dialog-icon" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M4 19V5.5A1.5 1.5 0 0 1 5.5 4H19" />
+                <path d="M4 19a2 2 0 0 0 2 2h12" />
+                <path d="M8 8h8M8 12h8M8 16h5" />
+              </svg>
+              {copy.lang === 'ur' || copy.lang === 'pt' || copy.lang === 'fa' || copy.lang === 'bn' ? 'Highway Code' : copy.cardKicker}
+            </h2>
+            {copy.lang === 'ur' || copy.lang === 'fa' ? (
+              <p dir="rtl" lang={copy.lang} className="mt-1 text-right text-sm font-semibold text-white">
+                {copy.cardKicker}
+              </p>
+            ) : null}
+            {copy.lang === 'pt' || copy.lang === 'bn' ? (
+              <p dir="ltr" lang={copy.lang} className="mt-1 text-sm font-semibold leading-snug text-white">
+                {copy.cardKicker}
+              </p>
+            ) : null}
+          </div>
           <button
             type="button"
             className="lt-highway-dialog-close"
@@ -180,25 +192,49 @@ export default function PracticeHighwayCodeDialog({
             {rules.map((rule) => {
               const body = highwayRuleDisplay(uiLanguage, rule);
               const heading = highwayRuleHeading(uiLanguage, rule);
+              const english = String(rule.text_en || '').trim();
+              const showTranslation = body.lang !== 'en' && body.body.trim().length > 0 && body.body.trim() !== english;
               return (
                 <section
                   key={rule.id}
-                  dir={body.dir}
-                  lang={body.lang}
                   className="lt-highway-rule"
                   data-testid={`practice-highway-rule-${rule.id}`}
                 >
                   <h3 dir={heading.dir} lang={heading.lang} className="lt-highway-rule-title">
                     {heading.text}
                   </h3>
-                  <div
-                    dir={body.dir}
-                    lang={body.lang}
-                    data-highway-body-lang={body.lang}
-                    className="lt-highway-rule-body"
-                  >
-                    {body.body}
-                  </div>
+                  {english ? (
+                    <>
+                      {showTranslation ? (
+                        <p dir={copy.dir} lang={copy.lang} className="lt-hint-dialog-kicker">
+                          {copy.officialLabel}
+                        </p>
+                      ) : null}
+                      <div
+                        dir="ltr"
+                        lang="en"
+                        data-highway-body-lang="en"
+                        className="lt-highway-rule-body"
+                      >
+                        {english}
+                      </div>
+                    </>
+                  ) : null}
+                  {showTranslation ? (
+                    <div className={english ? 'mt-3' : undefined}>
+                      <p dir={copy.dir} lang={copy.lang} className="lt-hint-dialog-kicker">
+                        {copy.arabicLabel}
+                      </p>
+                      <div
+                        dir={body.dir}
+                        lang={body.lang}
+                        data-highway-body-lang={body.lang}
+                        className={`lt-highway-rule-body${body.dir === 'rtl' ? ' text-right' : ''}`}
+                      >
+                        {body.body}
+                      </div>
+                    </div>
+                  ) : null}
                   <a
                     href={rule.source_url}
                     target="_blank"
@@ -220,6 +256,8 @@ export default function PracticeHighwayCodeDialog({
               . {copy.endorsement}
             </p>
           </div>
+        </div>
+        <div className="lt-dialog-actions">
           <div className="lt-hint-dialog-footer">
             <button
               type="button"
@@ -228,7 +266,14 @@ export default function PracticeHighwayCodeDialog({
               onPointerDown={closeFromPointer}
               onClick={closeFromPointer}
             >
-              {copy.gotItLabel}
+              {copy.lang === 'ur' ? (
+                <span className="inline-flex flex-col items-center leading-tight">
+                  <span dir="ltr" lang="en">Got it</span>
+                  <span dir="rtl" lang="ur">{copy.gotItLabel}</span>
+                </span>
+              ) : (
+                copy.gotItLabel
+              )}
             </button>
           </div>
         </div>

@@ -109,7 +109,7 @@ const TOPIC_LABELS: Record<Exclude<TranslationLang, 'off'>, Record<string, strin
     'vehicle-handling': 'کنترل خودرو',
     incidents: 'حوادث و شرایط اضطراری',
     documents: 'مدارک',
-    'motorway-driving': 'رانندگی در موتوروی',
+    'motorway-driving': 'رانندگی در آزادراه',
     'other-vehicles': 'سایر وسایل نقلیه',
     'vehicle-loading': 'بارگیری خودرو',
     attitude: 'رفتار راننده',

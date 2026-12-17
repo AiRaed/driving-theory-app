@@ -11,6 +11,7 @@ import {
   rowToRomanianBucket,
   rowToPolishBucket,
   rowToPortugueseBucket,
+  rowToBengaliBucket,
   rowToPersianBucket,
   type QuestionRow,
 } from '@/lib/questions/types';
@@ -23,6 +24,7 @@ export interface LearnerBank {
   romanianByTopic: TranslationData;
   polishByTopic: TranslationData;
   portugueseByTopic: TranslationData;
+  bengaliByTopic: TranslationData;
   persianByTopic: TranslationData;
   source: BankSource;
   count: number;
@@ -46,6 +48,7 @@ function emptyBank(reasons: string[]): LearnerBank {
     romanianByTopic: {},
     polishByTopic: {},
     portugueseByTopic: {},
+    bengaliByTopic: {},
     persianByTopic: {},
     source: 'unavailable',
     count: 0,
@@ -96,6 +99,7 @@ export async function getPublishedQuestionBank(): Promise<LearnerBank> {
     const romanianByTopic: TranslationData = {};
     const polishByTopic: TranslationData = {};
     const portugueseByTopic: TranslationData = {};
+    const bengaliByTopic: TranslationData = {};
     const persianByTopic: TranslationData = {};
     for (const row of rows) {
       if (!urduByTopic[row.topic_id]) urduByTopic[row.topic_id] = {};
@@ -115,6 +119,11 @@ export async function getPublishedQuestionBank(): Promise<LearnerBank> {
         if (!portugueseByTopic[row.topic_id]) portugueseByTopic[row.topic_id] = {};
         portugueseByTopic[row.topic_id][row.id] = ptBucket;
       }
+      const bnBucket = rowToBengaliBucket(row);
+      if (bnBucket.promptBn) {
+        if (!bengaliByTopic[row.topic_id]) bengaliByTopic[row.topic_id] = {};
+        bengaliByTopic[row.topic_id][row.id] = bnBucket;
+      }
       const faBucket = rowToPersianBucket(row);
       if (faBucket.promptFa) {
         if (!persianByTopic[row.topic_id]) persianByTopic[row.topic_id] = {};
@@ -128,6 +137,7 @@ export async function getPublishedQuestionBank(): Promise<LearnerBank> {
       romanianByTopic,
       polishByTopic,
       portugueseByTopic,
+      bengaliByTopic,
       persianByTopic,
       source: 'database',
       count: questions.length,

@@ -1,4 +1,6 @@
 // Translation loading utility — English (off) + Arabic + Urdu + Romanian + Polish + Portuguese + Bengali + Persian
+import { isBengaliReviewPreview, isPersianReviewPreview, isPolishReviewPreview, isPortugueseReviewPreview, isRomanianReviewPreview, isUrduReviewPreview } from '@/lib/i18n/languages';
+
 export type { TranslationLang } from '@/lib/i18n/languages';
 export {
   TRANSLATION_LANG_KEY,
@@ -12,11 +14,17 @@ export interface TranslationData {
   [topic: string]: {
     [questionId: string]: {
       promptUr?: string;
+      explanationUr?: string;
       promptRo?: string;
+      explanationRo?: string;
       promptPl?: string;
+      explanationPl?: string;
       promptPt?: string;
+      explanationPt?: string;
       promptBn?: string;
+      explanationBn?: string;
       promptFa?: string;
+      explanationFa?: string;
       options?: Array<{ ur?: string; ro?: string; pl?: string; pt?: string; bn?: string; fa?: string }>;
     };
   };
@@ -31,15 +39,6 @@ let ptTranslations: TranslationData | null = null;
 let bnTranslations: TranslationData | null = null;
 let faTranslations: TranslationData | null = null;
 
-function getLocaleCache(lang: LocaleFileLang): TranslationData | null {
-  if (lang === 'ur') return urTranslations;
-  if (lang === 'ro') return roTranslations;
-  if (lang === 'pl') return plTranslations;
-  if (lang === 'pt') return ptTranslations;
-  if (lang === 'bn') return bnTranslations;
-  return faTranslations;
-}
-
 function setLocaleCache(lang: LocaleFileLang, data: TranslationData): void {
   if (lang === 'ur') urTranslations = data;
   else if (lang === 'ro') roTranslations = data;
@@ -49,73 +48,119 @@ function setLocaleCache(lang: LocaleFileLang, data: TranslationData): void {
   else faTranslations = data;
 }
 
-async function loadLocaleJson(
-  lang: LocaleFileLang,
-  forceReload: boolean
+/**
+ * Urdu question prompts, answers, and explanations.
+ * Only the local review pack is allowed. locales/ur.json is the old bank and must not fill V2 questions.
+ * Interface copy stays in the UI string tables and is not loaded here.
+ */
+export async function loadUrduTranslations(
+  _forceReload: boolean = false
 ): Promise<TranslationData | null> {
-  const cache = getLocaleCache(lang);
-  if (cache !== null && !forceReload) {
-    return cache;
-  }
-
+  if (!isUrduReviewPreview() || typeof window === 'undefined') return null;
   try {
-    const url = forceReload
-      ? `/locales/${lang}.json?t=${Date.now()}`
-      : `/locales/${lang}.json`;
-    const response = await fetch(url);
-    if (!response.ok) {
-      console.warn(`Failed to load ${lang} translations:`, response.status);
-      return null;
-    }
+    const response = await fetch('/api/i18n/urdu-drafts', { cache: 'no-store' });
+    if (!response.ok) return null;
     const data = (await response.json()) as TranslationData;
-    setLocaleCache(lang, data);
+    setLocaleCache('ur', data);
     return data;
-  } catch (error) {
-    console.error(`Failed to load ${lang} translations:`, error);
+  } catch {
     return null;
   }
 }
 
-/** Load Urdu translations from JSON file */
-export async function loadUrduTranslations(
-  forceReload: boolean = false
-): Promise<TranslationData | null> {
-  return loadLocaleJson('ur', forceReload);
-}
-
-/** Load Romanian translations from JSON file */
+/** Load Romanian translations. Unpublished drafts are served only in local review. */
 export async function loadRomanianTranslations(
   forceReload: boolean = false
 ): Promise<TranslationData | null> {
-  return loadLocaleJson('ro', forceReload);
+  if (isRomanianReviewPreview() && typeof window !== 'undefined') {
+    try {
+      const response = await fetch('/api/i18n/romanian-drafts', { cache: 'no-store' });
+      if (response.ok) {
+        const data = (await response.json()) as TranslationData;
+        setLocaleCache('ro', data);
+        return data;
+      }
+    } catch {
+      return null;
+    }
+  }
+  return null;
 }
 
-/** Load Polish translations from JSON file */
+/** Load Polish translations. Unpublished drafts are served only in local review. */
 export async function loadPolishTranslations(
   forceReload: boolean = false
 ): Promise<TranslationData | null> {
-  return loadLocaleJson('pl', forceReload);
+  if (isPolishReviewPreview() && typeof window !== 'undefined') {
+    try {
+      const response = await fetch('/api/i18n/polish-drafts', { cache: 'no-store' });
+      if (response.ok) {
+        const data = (await response.json()) as TranslationData;
+        setLocaleCache('pl', data);
+        return data;
+      }
+    } catch {
+      return null;
+    }
+  }
+  return null;
 }
 
-/** Load Portuguese (Portugal) translations from JSON file */
+/** Load Portuguese (Portugal) translations. Unpublished drafts are served only in local review. */
 export async function loadPortugueseTranslations(
   forceReload: boolean = false
 ): Promise<TranslationData | null> {
-  return loadLocaleJson('pt', forceReload);
+  if (isPortugueseReviewPreview() && typeof window !== 'undefined') {
+    try {
+      const response = await fetch('/api/i18n/portuguese-drafts', { cache: 'no-store' });
+      if (response.ok) {
+        const data = (await response.json()) as TranslationData;
+        setLocaleCache('pt', data);
+        return data;
+      }
+    } catch {
+      return null;
+    }
+  }
+  return null;
 }
 
-/** Load Bengali translations from JSON file (public/locales/bn.json). */
+/** Load Bengali translations. Unpublished drafts are served only in local review. */
 export async function loadBengaliTranslations(
   forceReload: boolean = false
 ): Promise<TranslationData | null> {
-  return loadLocaleJson('bn', forceReload);
+  if (isBengaliReviewPreview() && typeof window !== 'undefined') {
+    try {
+      const response = await fetch('/api/i18n/bengali-drafts', { cache: 'no-store' });
+      if (response.ok) {
+        const data = (await response.json()) as TranslationData;
+        setLocaleCache('bn', data);
+        return data;
+      }
+    } catch {
+      return null;
+    }
+  }
+  return null;
 }
 
-/** Load Persian / Farsi translations from JSON file */
+/** Load Persian / Farsi translations. Unpublished drafts are served only in local review. */
 export async function loadPersianTranslations(
   forceReload: boolean = false
 ): Promise<TranslationData | null> {
-  return loadLocaleJson('fa', forceReload);
+  if (isPersianReviewPreview() && typeof window !== 'undefined') {
+    try {
+      const response = await fetch('/api/i18n/persian-drafts', { cache: 'no-store' });
+      if (response.ok) {
+        const data = (await response.json()) as TranslationData;
+        setLocaleCache('fa', data);
+        return data;
+      }
+    } catch {
+      return null;
+    }
+  }
+  return null;
 }
 
 /** @deprecated Prefer loadRomanianTranslations — alias kept for clarity */
@@ -200,17 +245,27 @@ export function getQuestionTranslation(
 /** Option translation for locale-file languages by matching English option order */
 export function getLocaleOptionTranslation(
   optionEn: string,
-  originalOptions: Array<{ en: string }>,
+  originalOptions: Array<{ en: string; sourceIndex?: number }>,
   localeData: TranslationData | null,
   questionId: string,
   topic: string,
-  lang: LocaleFileLang
+  lang: LocaleFileLang,
+  sourceIndex?: number
 ): string | null {
   if (!localeData) return null;
   const topicData = localeData[topic];
   if (!topicData) return null;
   const questionData = topicData[questionId];
   if (!questionData?.options) return null;
+  // Answer slots stay 1–4 after the options are shuffled. Match that slot,
+  // not the first option that happens to have the same English text.
+  const slot =
+    sourceIndex && sourceIndex >= 1 && sourceIndex <= 4
+      ? sourceIndex
+      : originalOptions.find((option) => option.en === optionEn && option.sourceIndex)?.sourceIndex;
+  if (slot && slot >= 1 && slot <= 4) {
+    return getLocaleOption(questionData, slot - 1, lang) || null;
+  }
   const originalIndex = originalOptions.findIndex((opt) => opt.en === optionEn);
   if (originalIndex === -1) return null;
   return getLocaleOption(questionData, originalIndex, lang) || null;
@@ -219,10 +274,11 @@ export function getLocaleOptionTranslation(
 /** Back-compat wrapper for Urdu option lookup */
 export function getUrduOptionTranslation(
   optionEn: string,
-  originalOptions: Array<{ en: string }>,
+  originalOptions: Array<{ en: string; sourceIndex?: number }>,
   urTranslationsData: TranslationData | null,
   questionId: string,
-  topic: string
+  topic: string,
+  sourceIndex?: number
 ): string | null {
   return getLocaleOptionTranslation(
     optionEn,
@@ -230,7 +286,8 @@ export function getUrduOptionTranslation(
     urTranslationsData,
     questionId,
     topic,
-    'ur'
+    'ur',
+    sourceIndex
   );
 }
 
@@ -270,10 +327,11 @@ export function getPolishOptionTranslation(
 
 export function getPortugueseOptionTranslation(
   optionEn: string,
-  originalOptions: Array<{ en: string }>,
+  originalOptions: Array<{ en: string; sourceIndex?: number }>,
   ptTranslationsData: TranslationData | null,
   questionId: string,
-  topic: string
+  topic: string,
+  sourceIndex?: number
 ): string | null {
   return getLocaleOptionTranslation(
     optionEn,
@@ -281,16 +339,18 @@ export function getPortugueseOptionTranslation(
     ptTranslationsData,
     questionId,
     topic,
-    'pt'
+    'pt',
+    sourceIndex
   );
 }
 
 export function getBengaliOptionTranslation(
   optionEn: string,
-  originalOptions: Array<{ en: string }>,
+  originalOptions: Array<{ en: string; sourceIndex?: number }>,
   bnTranslationsData: TranslationData | null,
   questionId: string,
-  topic: string
+  topic: string,
+  sourceIndex?: number
 ): string | null {
   return getLocaleOptionTranslation(
     optionEn,
@@ -298,16 +358,18 @@ export function getBengaliOptionTranslation(
     bnTranslationsData,
     questionId,
     topic,
-    'bn'
+    'bn',
+    sourceIndex
   );
 }
 
 export function getPersianOptionTranslation(
   optionEn: string,
-  originalOptions: Array<{ en: string }>,
+  originalOptions: Array<{ en: string; sourceIndex?: number }>,
   faTranslationsData: TranslationData | null,
   questionId: string,
-  topic: string
+  topic: string,
+  sourceIndex?: number
 ): string | null {
   return getLocaleOptionTranslation(
     optionEn,
@@ -315,7 +377,8 @@ export function getPersianOptionTranslation(
     faTranslationsData,
     questionId,
     topic,
-    'fa'
+    'fa',
+    sourceIndex
   );
 }
 

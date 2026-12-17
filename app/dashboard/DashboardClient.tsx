@@ -14,18 +14,22 @@ import { trackEvent } from '@/lib/analytics/trackEvent';
 import { useLanguage } from '@/lib/i18n/LanguageProvider';
 import ContentMaintenanceNotice from '@/components/ContentMaintenanceNotice';
 import DvsaLicenceNotice from '@/components/DvsaLicenceNotice';
-import { PRACTICE_CARD_SUBTITLE, PRACTICE_CARD_SUBTITLE_AR } from '@/lib/legal/dvsaLicence';
+import {
+  PRACTICE_CARD_SUBTITLE,
+  PRACTICE_CARD_SUBTITLE_AR,
+  PRACTICE_CARD_SUBTITLE_PL,
+  PRACTICE_CARD_SUBTITLE_BN,
+  PRACTICE_CARD_SUBTITLE_FA,
+  PRACTICE_CARD_SUBTITLE_PT,
+  PRACTICE_CARD_SUBTITLE_RO,
+  PRACTICE_CARD_SUBTITLE_UR,
+} from '@/lib/legal/dvsaLicence';
 import { enLabel } from '@/lib/i18n/ui-strings';
 import { useContentMaintenance } from '@/lib/hooks/useContentMaintenance';
-import type { TranslationLang } from '@/lib/i18n/languages';
+import { ENABLED_LANGUAGES } from '@/lib/i18n/languages';
 import LearningProgressPanel from '@/components/LearningProgressPanel';
 import { useLearnerProgress } from '@/lib/progress/useLearnerProgress';
 import { useAccess } from '@/lib/providers/AccessProvider';
-
-const DASHBOARD_LANGUAGES: Array<{ code: TranslationLang; label: string }> = [
-  { code: 'off', label: 'English' },
-  { code: 'ar', label: 'العربية' },
-];
 
 function ArrowButton({ color }: { color: string }) {
   return (
@@ -212,6 +216,24 @@ export default function DashboardClient() {
                       {lang === 'ar' ? (
                         <span className="mt-0.5 block" lang="ar" dir="rtl">{PRACTICE_CARD_SUBTITLE_AR}</span>
                       ) : null}
+                      {lang === 'pl' ? (
+                        <span className="mt-0.5 block" lang="pl" dir="ltr">{PRACTICE_CARD_SUBTITLE_PL}</span>
+                      ) : null}
+                      {lang === 'ur' ? (
+                        <span className="mt-0.5 block" lang="ur" dir="rtl">{PRACTICE_CARD_SUBTITLE_UR}</span>
+                      ) : null}
+                      {lang === 'ro' ? (
+                        <span className="mt-0.5 block" lang="ro" dir="ltr">{PRACTICE_CARD_SUBTITLE_RO}</span>
+                      ) : null}
+                      {lang === 'bn' ? (
+                        <span className="mt-0.5 block" lang="bn" dir="ltr">{PRACTICE_CARD_SUBTITLE_BN}</span>
+                      ) : null}
+                      {lang === 'fa' ? (
+                        <span className="mt-0.5 block" lang="fa" dir="rtl">{PRACTICE_CARD_SUBTITLE_FA}</span>
+                      ) : null}
+                      {lang === 'pt' ? (
+                        <span className="mt-0.5 block" lang="pt" dir="ltr">{PRACTICE_CARD_SUBTITLE_PT}</span>
+                      ) : null}
                     </>
                   ) : (
                     action.subtitle
@@ -248,15 +270,15 @@ export default function DashboardClient() {
           </div>
 
           <div className="mt-4 grid grid-cols-2 gap-2 sm:mt-5 sm:gap-4">
-            {DASHBOARD_LANGUAGES.map((item) => {
+            {ENABLED_LANGUAGES.map((item) => {
               const selected = lang === item.code;
               return (
                 <button
                   key={item.code}
                   type="button"
                   aria-pressed={selected}
-                  dir={item.code === 'ar' ? 'rtl' : 'ltr'}
-                  lang={item.code === 'ar' ? 'ar' : 'en'}
+                  dir={item.dir}
+                  lang={item.urlCode}
                   onClick={() => setLang(item.code)}
                   className={cn(
                     'relative min-h-[58px] rounded-2xl border-2 px-2 text-base font-bold text-[#102D4E] sm:min-h-[72px] sm:text-lg',
@@ -265,7 +287,7 @@ export default function DashboardClient() {
                       : 'border-[#D7E1EC] bg-white'
                   )}
                 >
-                  {item.label}
+                  {item.nativeName}
                   {selected ? (
                     <span className="absolute -right-1.5 -top-1.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#D71920] text-white shadow-[0_4px_10px_rgba(215,25,32,0.35)]">
                       <svg viewBox="0 0 24 24" aria-hidden className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">

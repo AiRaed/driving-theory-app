@@ -206,6 +206,18 @@ export default function PracticeKeywordDialog({
     explanation_en: keyword.explanation_en,
     explanation_ar: keyword.explanation_ar,
     arabic_review: keyword.arabic_review,
+    translation_pl: keyword.translation_pl,
+    explanation_pl: keyword.explanation_pl,
+    translation_ur: keyword.translation_ur,
+    explanation_ur: keyword.explanation_ur,
+    translation_ro: keyword.translation_ro,
+    explanation_ro: keyword.explanation_ro,
+    translation_bn: keyword.translation_bn,
+    explanation_bn: keyword.explanation_bn,
+    translation_fa: keyword.translation_fa,
+    explanation_fa: keyword.explanation_fa,
+    translation_pt: keyword.translation_pt,
+    explanation_pt: keyword.explanation_pt,
   });
   const saved = savedIds.includes(keyword.id);
   const showImage = showsKeywordImage(keyword);
@@ -259,7 +271,12 @@ export default function PracticeKeywordDialog({
       >
         <header className="lt-keyword-card-header">
           <div className="min-w-0 flex-1">
-            <p className="lt-keyword-card-kicker" dir={copy.dir} lang={copy.lang}>
+            {copy.lang === 'ur' || copy.lang === 'pt' || copy.lang === 'fa' || copy.lang === 'bn' ? (
+              <p className="lt-keyword-card-kicker" dir="ltr" lang="en">
+                Keyword Card
+              </p>
+            ) : null}
+            <p className={`lt-keyword-card-kicker${copy.lang === 'bn' ? ' is-subtitle' : ''}${copy.lang === 'ur' || copy.lang === 'fa' ? ' text-right' : ''}`} dir={copy.dir} lang={copy.lang}>
               <svg className="lt-keyword-card-book" viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   d="M5 5.2A2.2 2.2 0 0 1 7.2 3H19v15.2H7.2A2.2 2.2 0 0 0 5 20.4V5.2Z"
@@ -286,6 +303,36 @@ export default function PracticeKeywordDialog({
             {keywordView.showArabic && keywordView.arabicTerm ? (
               <p dir="rtl" lang="ar" className="lt-keyword-card-translation">
                 {keywordView.arabicTerm}
+              </p>
+            ) : null}
+            {keywordView.showPolish && keywordView.polishTerm ? (
+              <p dir="ltr" lang="pl" className="lt-keyword-card-translation">
+                {keywordView.polishTerm}
+              </p>
+            ) : null}
+            {keywordView.showUrdu && keywordView.urduTerm ? (
+              <p dir="rtl" lang="ur" className="lt-keyword-card-translation text-right">
+                {keywordView.urduTerm}
+              </p>
+            ) : null}
+            {keywordView.showRomanian && keywordView.romanianTerm ? (
+              <p dir="ltr" lang="ro" className="lt-keyword-card-translation">
+                {keywordView.romanianTerm}
+              </p>
+            ) : null}
+            {keywordView.showBengali && keywordView.bengaliTerm ? (
+              <p dir="ltr" lang="bn" className="lt-keyword-card-translation">
+                {keywordView.bengaliTerm}
+              </p>
+            ) : null}
+            {keywordView.showPersian && keywordView.persianTerm ? (
+              <p dir="rtl" lang="fa" className="lt-keyword-card-translation text-right">
+                {keywordView.persianTerm}
+              </p>
+            ) : null}
+            {keywordView.showPortuguese && keywordView.portugueseTerm ? (
+              <p dir="ltr" lang="pt" className="lt-keyword-card-translation">
+                {keywordView.portugueseTerm}
               </p>
             ) : null}
             {keywords.length > 1 ? (
@@ -377,11 +424,43 @@ export default function PracticeKeywordDialog({
               ) : null}
             </div>
           ) : null}
+          {keywordView.showPolish && keywordView.polishDefinition ? (
+            <p dir="ltr" lang="pl" className="lt-keyword-card-copy mt-3">
+              {keywordView.polishDefinition}
+            </p>
+          ) : null}
+          {keywordView.showUrdu && keywordView.urduDefinition ? (
+            <p dir="rtl" lang="ur" className="lt-keyword-card-copy mt-3 text-right">
+              {keywordView.urduDefinition}
+            </p>
+          ) : null}
+          {keywordView.showRomanian && keywordView.romanianDefinition ? (
+            <p dir="ltr" lang="ro" className="lt-keyword-card-copy mt-3">
+              {keywordView.romanianDefinition}
+            </p>
+          ) : null}
+          {keywordView.showBengali && keywordView.bengaliDefinition ? (
+            <p dir="ltr" lang="bn" className="lt-keyword-card-copy mt-3">
+              {keywordView.bengaliDefinition}
+            </p>
+          ) : null}
+          {keywordView.showPersian && keywordView.persianDefinition ? (
+            <p dir="rtl" lang="fa" className="lt-keyword-card-copy mt-3 text-right">
+              {keywordView.persianDefinition}
+            </p>
+          ) : null}
+          {keywordView.showPortuguese && keywordView.portugueseDefinition ? (
+            <p dir="ltr" lang="pt" className="lt-keyword-card-copy mt-3">
+              {keywordView.portugueseDefinition}
+            </p>
+          ) : null}
           {keywordView.fallback ? (
             <p dir="ltr" lang="en" className="mt-2 text-[11px] text-[var(--text-secondary)]">
               Arabic definition is not on this card yet. Showing the English definition.
             </p>
           ) : null}
+        </div>
+        <div className="lt-dialog-actions">
           <button
             type="button"
             className={saved ? 'lt-keyword-save is-saved' : 'lt-keyword-save'}
@@ -416,7 +495,14 @@ export default function PracticeKeywordDialog({
               closeDialog();
             }}
           >
-            {copy.gotItLabel}
+            {copy.lang === 'ur' ? (
+              <span className="inline-flex flex-col items-center leading-tight">
+                <span dir="ltr" lang="en">Got it</span>
+                <span dir="rtl" lang="ur">{copy.gotItLabel}</span>
+              </span>
+            ) : (
+              copy.gotItLabel
+            )}
           </button>
         </div>
       </div>

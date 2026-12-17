@@ -69,6 +69,18 @@ export interface LearnerHighwayRule {
   title: string;
   text_en: string;
   translation_ar: string;
+  /** Unpublished Polish draft. Omitted in production. */
+  translation_pl?: string;
+  /** Unpublished Urdu draft. Omitted in production. */
+  translation_ur?: string;
+  /** Unpublished Romanian draft. Omitted in production. */
+  translation_ro?: string;
+  /** Unpublished Bengali draft. Omitted in production. */
+  translation_bn?: string;
+  /** Unpublished Persian draft. Omitted in production. */
+  translation_fa?: string;
+  /** Unpublished Portuguese draft. Omitted in production. */
+  translation_pt?: string;
   source_url: string;
 }
 

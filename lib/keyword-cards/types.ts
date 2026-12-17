@@ -60,6 +60,30 @@ export interface LearnerKeywordCard {
   aliases?: string[];
   /** Present when Arabic on this response came from the development draft preview. */
   arabic_review?: 'approved' | 'draft';
+  /** Unpublished Polish draft. Absent in production. */
+  translation_pl?: string;
+  explanation_pl?: string;
+  polish_review?: 'draft';
+  /** Unpublished Urdu draft. Absent in production. */
+  translation_ur?: string;
+  explanation_ur?: string;
+  urdu_review?: 'draft';
+  /** Unpublished Romanian draft. Absent in production. */
+  translation_ro?: string;
+  explanation_ro?: string;
+  romanian_review?: 'draft';
+  /** Unpublished Bengali draft. Absent in production. */
+  translation_bn?: string;
+  explanation_bn?: string;
+  bengali_review?: 'draft';
+  /** Unpublished Persian draft. Absent in production. */
+  translation_fa?: string;
+  explanation_fa?: string;
+  persian_review?: 'draft';
+  /** Unpublished Portuguese draft. Absent in production. */
+  translation_pt?: string;
+  explanation_pt?: string;
+  portuguese_review?: 'draft';
 }
 
 export interface KeywordInput {

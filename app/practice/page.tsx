@@ -19,7 +19,7 @@ import DvsaLicenceNotice from '@/components/DvsaLicenceNotice';
 import TopicGlyph from '@/components/TopicGlyph';
 import BilingualLabel from '@/components/BilingualLabel';
 import { enLabel } from '@/lib/i18n/ui-strings';
-import { isRtlLang } from '@/lib/i18n/languages';
+import { isRtlLang, learningAidLanguage } from '@/lib/i18n/languages';
 import PaywallOverlay from '@/components/PaywallOverlay';
 import ContentMaintenanceNotice from '@/components/ContentMaintenanceNotice';
 import { useAccess } from '@/lib/providers/AccessProvider';
@@ -117,14 +117,15 @@ export default function PracticePage() {
   const [accountUserId, setAccountUserId] = useState<string | null>(null);
   const {
     questions,
-    urTranslations: bankUrdu,
+    urTranslations: bankUr,
     roTranslations: bankRo,
     plTranslations: bankPl,
     ptTranslations: bankPt,
+    bnTranslations: bankBn,
     faTranslations: bankFa,
     source: bankSource,
   } = useQuestionBank();
-  const { lang: translationLang } = useLanguage();
+  const { lang: translationLang, t } = useLanguage();
   const [selectedTopic, setSelectedTopic] = useState<string>('');
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState<number>(0);
   const [selectedAnswerIndex, setSelectedAnswerIndex] = useState<number | null>(null);
@@ -199,20 +200,23 @@ export default function PracticePage() {
   const [showTopicsGrid, setShowTopicsGrid] = useState<boolean>(true);
   const [showHints, setShowHints] = useState<boolean>(false); // Collapsed by default on mobile
 
-  // Prefer DB Urdu when bank is from database; otherwise load locale file
   useEffect(() => {
-    if (bankSource === 'database' && bankUrdu && Object.keys(bankUrdu).length > 0) {
-      setUrTranslations(bankUrdu);
+    if (bankSource === 'database' && bankUr && Object.keys(bankUr).length > 0) {
+      setUrTranslations(bankUr);
       return;
     }
-    if (translationLang === 'ur') {
-      loadUrduTranslations(true).then((data) => {
-        if (data) setUrTranslations(data);
-      });
-    } else if (bankSource !== 'database') {
-      setUrTranslations(null);
+    if (translationLang !== 'ur') {
+      if (bankSource !== 'database') setUrTranslations(null);
+      return;
     }
-  }, [translationLang, bankSource, bankUrdu]);
+    let cancelled = false;
+    loadUrduTranslations(true).then((data) => {
+      if (!cancelled) setUrTranslations(data);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [translationLang, bankSource, bankUr]);
 
   // Prefer DB Romanian when bank is from database; otherwise load locale file
   useEffect(() => {
@@ -260,12 +264,18 @@ export default function PracticePage() {
   }, [translationLang, bankSource, bankPt]);
 
   useEffect(() => {
+    if (bankSource === 'database' && bankBn && Object.keys(bankBn).length > 0) {
+      setBnTranslations(bankBn);
+      return;
+    }
     if (translationLang === 'bn') {
       loadBengaliTranslations(true).then((data) => {
         if (data) setBnTranslations(data);
       });
+    } else if (bankSource !== 'database') {
+      setBnTranslations(null);
     }
-  }, [translationLang]);
+  }, [translationLang, bankSource, bankBn]);
 
   useEffect(() => {
     if (bankSource === 'database' && bankFa && Object.keys(bankFa).length > 0) {
@@ -280,16 +290,6 @@ export default function PracticePage() {
       setFaTranslations(null);
     }
   }, [translationLang, bankSource, bankFa]);
-
-  // Load Urdu translations automatically for topics that have Urdu translations
-  useEffect(() => {
-    if (bankSource === 'database') return;
-    if (translationLang === 'ur' && selectedTopic) {
-      loadUrduTranslations(true).then((data) => {
-        if (data) setUrTranslations(data);
-      });
-    }
-  }, [selectedTopic, translationLang, bankSource]);
 
   // Load Romanian translations automatically for topics
   useEffect(() => {
@@ -372,9 +372,7 @@ export default function PracticePage() {
   useEffect(() => {
     if (translationLang === 'ur' && currentQuestion && !urTranslations) {
       loadUrduTranslations(true).then((data) => {
-        if (data) {
-          setUrTranslations(data);
-        }
+        setUrTranslations(data);
       });
     }
     if (translationLang === 'ro' && currentQuestion && !roTranslations) {
@@ -850,7 +848,9 @@ export default function PracticePage() {
                 <span className="shrink-0 rounded-full bg-white/15 px-2.5 py-1.5 text-center text-[11px] font-semibold leading-tight sm:px-3 sm:text-xs">
                   {translationLang === 'ar'
                     ? `${questions.length} سؤال مراجعة · ${topics.length} مواضيع`
-                    : `${questions.length} revision questions · ${topics.length} topics`}
+                    : translationLang === 'ro'
+                      ? t('questionsTopicsCount', { n: questions.length, t: topics.length })
+                      : `${questions.length} revision questions · ${topics.length} topics`}
                 </span>
               </div>
             </section>
@@ -887,7 +887,9 @@ export default function PracticePage() {
                         </span>
                       ) : null}
                       <span className="mt-1 hidden text-xs font-medium text-[#4E5D73] md:block">
-                        {count} {count === 1 ? 'question' : 'questions'}
+                        {translationLang === 'off'
+                          ? `${count} ${count === 1 ? 'question' : 'questions'}`
+                          : t('questionsCount', { n: count })}
                       </span>
                       {accountUserId && learningProgress.status === 'ready' ? (
                         <TopicProgressBlock
@@ -945,7 +947,7 @@ export default function PracticePage() {
                   </h2>
                   {showRetrySummary ? null : (
                     <p className="shrink-0 text-right text-xs font-semibold text-white/90 sm:text-sm">
-                      {enLabel('questionOf', { current: currentQuestionIndex + 1, total: activeQuestions.length })}
+                      {t('questionOf', { current: currentQuestionIndex + 1, total: activeQuestions.length })}
                     </p>
                   )}
                 </div>
@@ -953,7 +955,7 @@ export default function PracticePage() {
                   <p
                     className="relative z-[1] mt-2 text-xs font-semibold text-white/90 sm:text-sm"
                     dir={progressDir(translationLang)}
-                    lang={translationLang === 'ar' ? 'ar' : 'en'}
+                    lang={learningAidLanguage(translationLang)}
                     data-testid="retry-session-label"
                   >
                     {progressCopy(translationLang).retrySessionLabel}
@@ -1002,7 +1004,7 @@ export default function PracticePage() {
                     <div className="h-full rounded-full bg-[#168CBA]" style={{ width: `${progressPercent}%` }} />
                   </div>
                   <span className="shrink-0 text-xs font-semibold text-[#168CBA] sm:text-sm">
-                    {enLabel('percentComplete', { percent: progressPercent })}
+                    {t('percentComplete', { percent: progressPercent })}
                   </span>
                 </div>
 
@@ -1060,7 +1062,7 @@ export default function PracticePage() {
             {/* English Prompt — Practice-only keyword cards (never in Mock Test) */}
             <PracticeLearningAids
               questionId={currentQuestion.id}
-              language={translationLang === 'ar' ? 'ar' : 'en'}
+              language={learningAidLanguage(translationLang)}
               prompt={currentQuestion.promptEn}
             />
 
@@ -1081,7 +1083,7 @@ export default function PracticePage() {
               const translation = getQuestionTranslation(currentQuestion.id, currentQuestion.topic, 'ur', urTranslations);
               if (translation?.prompt) {
                 return (
-                  <h3 className="text-[16px] sm:text-[17px] text-[var(--text-primary)] font-semibold mb-3 leading-[1.8] tracking-wide" dir="rtl">
+                  <h3 className="text-[16px] sm:text-[17px] text-[var(--text-primary)] font-semibold mb-3 leading-[1.8] tracking-wide" dir="rtl" lang="ur">
                     {translation.prompt}
                   </h3>
                 );
@@ -1177,15 +1179,15 @@ export default function PracticePage() {
             >
               <PracticeExplanationHint
                 questionId={currentQuestion.id}
-                language={translationLang === 'ar' ? 'ar' : 'en'}
+                language={learningAidLanguage(translationLang)}
               />
               <PracticeKeywordControl
                 questionId={currentQuestion.id}
-                language={translationLang === 'ar' ? 'ar' : 'en'}
+                language={learningAidLanguage(translationLang)}
               />
               <PracticeHighwayCodeControl
                 questionId={currentQuestion.id}
-                language={translationLang === 'ar' ? 'ar' : 'en'}
+                language={learningAidLanguage(translationLang)}
               />
               <span className="practice-voice ms-auto">
                 <TTSButton
@@ -1248,7 +1250,7 @@ export default function PracticePage() {
                       <AnswerOptionContent
                         option={option}
                         keywordQuestionId={currentQuestion.id}
-                        keywordLanguage={translationLang === 'ar' ? 'ar' : 'en'}
+                        keywordLanguage={learningAidLanguage(translationLang)}
                         enClassName={cn(
                           "font-bold text-[17px] sm:text-[18px] leading-relaxed",
                           isSelected && !showAsCorrect && !showAsWrong ? "text-[var(--lingo-red-dark)]" : 
@@ -1270,16 +1272,17 @@ export default function PracticePage() {
                             currentQuestion.options,
                             urTranslations,
                             currentQuestion.id,
-                            currentQuestion.topic
+                            currentQuestion.topic,
+                            option.sourceIndex
                           );
                           if (urOption) {
                             return (
                               <div className={cn(
-                                "text-[15px] sm:text-[16px] mt-2 leading-[1.8] tracking-wide font-medium",
+                                "text-right text-[15px] sm:text-[16px] mt-2 leading-[1.8] tracking-wide font-medium",
                                 isSelected && !showAsCorrect && !showAsWrong ? "text-[var(--lingo-red-dark)]/90" : 
                                 showAsCorrect ? "text-[var(--correct)]/90" :
                                 showAsWrong ? "text-[var(--wrong)]/90" : "text-[var(--text-secondary)]"
-                              )} dir="rtl">{urOption}</div>
+                              )} dir="rtl" lang="ur">{urOption}</div>
                             );
                           }
                           return null;
@@ -1330,7 +1333,8 @@ export default function PracticePage() {
                             currentQuestion.options,
                             ptTranslations,
                             currentQuestion.id,
-                            currentQuestion.topic
+                            currentQuestion.topic,
+                            option.sourceIndex
                           );
                           if (ptOption) {
                             return (
@@ -1350,7 +1354,8 @@ export default function PracticePage() {
                             currentQuestion.options,
                             bnTranslations,
                             currentQuestion.id,
-                            currentQuestion.topic
+                            currentQuestion.topic,
+                            option.sourceIndex
                           );
                           if (bnOption) {
                             return (
@@ -1359,7 +1364,7 @@ export default function PracticePage() {
                                 isSelected && !showAsCorrect && !showAsWrong ? "text-[var(--lingo-red-dark)]/90" : 
                                 showAsCorrect ? "text-[var(--correct)]/90" :
                                 showAsWrong ? "text-[var(--wrong)]/90" : "text-[var(--text-secondary)]"
-                              )} dir="ltr">{bnOption}</div>
+                              )} dir="ltr" lang="bn">{bnOption}</div>
                             );
                           }
                           return null;
@@ -1370,12 +1375,13 @@ export default function PracticePage() {
                             currentQuestion.options,
                             faTranslations,
                             currentQuestion.id,
-                            currentQuestion.topic
+                            currentQuestion.topic,
+                            option.sourceIndex
                           );
                           if (faOption) {
                             return (
                               <div className={cn(
-                                "text-[15px] sm:text-[16px] mt-2 leading-[1.8] tracking-wide font-medium",
+                                "text-right text-[15px] sm:text-[16px] mt-2 leading-[1.8] tracking-wide font-medium",
                                 isSelected && !showAsCorrect && !showAsWrong ? "text-[var(--lingo-red-dark)]/90" : 
                                 showAsCorrect ? "text-[var(--correct)]/90" :
                                 showAsWrong ? "text-[var(--wrong)]/90" : "text-[var(--text-secondary)]"
@@ -1514,7 +1520,7 @@ export default function PracticePage() {
                                   <span className="text-[var(--muted-text)]/70 text-sm" dir="rtl" style={{ fontFeatureSettings: '"liga" 1, "kern" 1', lineHeight: '1.8' }}>{keyword.ar}</span>
                                 )}
                                 {translationLang === 'ur' && urduTranslation && (
-                                  <span className="text-[var(--muted-text)]/70 text-sm" dir="rtl" style={{ lineHeight: '1.8' }}>{urduTranslation.ur}</span>
+                                  <span className="text-[var(--muted-text)]/70 text-sm" dir="rtl" lang="ur" style={{ lineHeight: '1.8' }}>{urduTranslation.ur}</span>
                                 )}
                                 {translationLang === 'ro' && romanianTranslation && (
                                   <span className="text-[var(--muted-text)]/70 text-sm" dir="ltr" style={{ lineHeight: '1.8' }}>{romanianTranslation.ro}</span>
@@ -1540,7 +1546,7 @@ export default function PracticePage() {
                                 </p>
                               )}
                               {translationLang === 'ur' && urduTranslation && (
-                                <p className="text-sm text-[var(--navy)] leading-relaxed" dir="rtl" style={{ lineHeight: '1.8' }}>
+                                <p className="text-sm text-[var(--navy)] leading-relaxed" dir="rtl" lang="ur" style={{ lineHeight: '1.8' }}>
                                   {urduTranslation.explainUr}
                                 </p>
                               )}
@@ -1587,14 +1593,14 @@ export default function PracticePage() {
                 <svg viewBox="0 0 24 24" aria-hidden className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M15 6 9 12l6 6" />
                 </svg>
-                {enLabel('previous')}
+                {t('previous')}
               </button>
               <button
                 type="button"
                 onClick={() => setRestartOpen(true)}
                 className="inline-flex min-h-12 items-center rounded-xl border border-[#D5DEE8] bg-white px-3 text-sm font-semibold text-[#102D4E] sm:px-4"
               >
-                {enLabel('restart')}
+                {t('restart')}
               </button>
               <button
                 type="button"
@@ -1605,7 +1611,7 @@ export default function PracticePage() {
                   nextDisabled && 'cursor-not-allowed'
                 )}
               >
-                {enLabel('next')}
+                {t('next')}
                 <svg viewBox="0 0 24 24" aria-hidden className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M9 6l6 6-6 6" />
                 </svg>

@@ -456,12 +456,14 @@ export function rowToLearnerQuestion(row: QuestionRow): Question {
 /** Attach Urdu option strings for client translation helpers when loading from DB. */
 export function rowToUrduBucket(row: QuestionRow): {
   promptUr?: string;
+  explanationUr?: string;
   options?: Array<{ ur: string }>;
 } {
   const map = rowToTranslationsMap(row);
   const ur = getTranslation(map, 'ur');
   return {
     promptUr: row.question_ur || ur?.question || undefined,
+    explanationUr: row.explanation_ur || ur?.explanation || undefined,
     options: [
       { ur: row.answer_1_ur || ur?.answers[0] || '' },
       { ur: row.answer_2_ur || ur?.answers[1] || '' },
@@ -474,15 +476,17 @@ export function rowToUrduBucket(row: QuestionRow): {
 /** Attach Romanian from translations JSONB (no flat question_ro columns). */
 export function rowToRomanianBucket(row: QuestionRow): {
   promptRo?: string;
+  explanationRo?: string;
   options?: Array<{ ro: string }>;
 } {
   const map = rowToTranslationsMap(row);
   const ro = getTranslation(map, 'ro');
   if (!ro || !translationHasContent(ro)) {
-    return { promptRo: undefined, options: undefined };
+    return { promptRo: undefined, explanationRo: undefined, options: undefined };
   }
   return {
     promptRo: ro.question || undefined,
+    explanationRo: ro.explanation || undefined,
     options: [
       { ro: ro.answers[0] || '' },
       { ro: ro.answers[1] || '' },
@@ -495,15 +499,17 @@ export function rowToRomanianBucket(row: QuestionRow): {
 /** Attach Polish from translations JSONB (no flat question_pl columns). */
 export function rowToPolishBucket(row: QuestionRow): {
   promptPl?: string;
+  explanationPl?: string;
   options?: Array<{ pl: string }>;
 } {
   const map = rowToTranslationsMap(row);
   const pl = getTranslation(map, 'pl');
   if (!pl || !translationHasContent(pl)) {
-    return { promptPl: undefined, options: undefined };
+    return { promptPl: undefined, explanationPl: undefined, options: undefined };
   }
   return {
     promptPl: pl.question || undefined,
+    explanationPl: pl.explanation || undefined,
     options: [
       { pl: pl.answers[0] || '' },
       { pl: pl.answers[1] || '' },
@@ -516,15 +522,17 @@ export function rowToPolishBucket(row: QuestionRow): {
 /** Attach Portuguese from translations JSONB (no flat question_pt columns). */
 export function rowToPortugueseBucket(row: QuestionRow): {
   promptPt?: string;
+  explanationPt?: string;
   options?: Array<{ pt: string }>;
 } {
   const map = rowToTranslationsMap(row);
   const pt = getTranslation(map, 'pt');
   if (!pt || !translationHasContent(pt)) {
-    return { promptPt: undefined, options: undefined };
+    return { promptPt: undefined, explanationPt: undefined, options: undefined };
   }
   return {
     promptPt: pt.question || undefined,
+    explanationPt: pt.explanation || undefined,
     options: [
       { pt: pt.answers[0] || '' },
       { pt: pt.answers[1] || '' },
@@ -534,18 +542,43 @@ export function rowToPortugueseBucket(row: QuestionRow): {
   };
 }
 
+/** Attach Bengali from translations JSONB (no flat question_bn columns). */
+export function rowToBengaliBucket(row: QuestionRow): {
+  promptBn?: string;
+  explanationBn?: string;
+  options?: Array<{ bn: string }>;
+} {
+  const map = rowToTranslationsMap(row);
+  const bn = getTranslation(map, 'bn');
+  if (!bn || !translationHasContent(bn)) {
+    return { promptBn: undefined, explanationBn: undefined, options: undefined };
+  }
+  return {
+    promptBn: bn.question || undefined,
+    explanationBn: bn.explanation || undefined,
+    options: [
+      { bn: bn.answers[0] || '' },
+      { bn: bn.answers[1] || '' },
+      { bn: bn.answers[2] || '' },
+      { bn: bn.answers[3] || '' },
+    ],
+  };
+}
+
 /** Attach Persian from translations JSONB (no flat question_fa columns). */
 export function rowToPersianBucket(row: QuestionRow): {
   promptFa?: string;
+  explanationFa?: string;
   options?: Array<{ fa: string }>;
 } {
   const map = rowToTranslationsMap(row);
   const fa = getTranslation(map, 'fa');
   if (!fa || !translationHasContent(fa)) {
-    return { promptFa: undefined, options: undefined };
+    return { promptFa: undefined, explanationFa: undefined, options: undefined };
   }
   return {
     promptFa: fa.question || undefined,
+    explanationFa: fa.explanation || undefined,
     options: [
       { fa: fa.answers[0] || '' },
       { fa: fa.answers[1] || '' },
@@ -735,7 +768,7 @@ export const TOPIC_META: Array<{
   { id: 'road-signs', label_en: 'Road Signs', label_ar: 'إشارات الطريق', label_ur: 'سڑک کے اشارے', sort_order: 8 },
   { id: 'rules-of-the-road', label_en: 'Rules of the Road', label_ar: 'قوانين الطريق', label_ur: 'سڑک کے قواعد', sort_order: 9 },
   { id: 'safety-margins', label_en: 'Safety Margins', label_ar: 'مسافات الأمان', label_ur: 'محفوظ فاصلے', sort_order: 10 },
-  { id: 'safety-vehicle', label_en: 'Safety Vehicle', label_ar: 'سلامة المركبة', label_ur: 'گاڑی کی حفاظت', sort_order: 11 },
+  { id: 'safety-vehicle', label_en: 'Vehicle Safety', label_ar: 'سلامة المركبة', label_ur: 'گاڑی کی حفاظت', sort_order: 11 },
   { id: 'vehicle-handling', label_en: 'Vehicle Handling', label_ar: 'التحكم بالمركبة', label_ur: 'گاڑی پر کنٹرول', sort_order: 12 },
   { id: 'vehicle-loading', label_en: 'Vehicle Loading', label_ar: 'تحميل المركبة', label_ur: 'گاڑی کی لوڈنگ', sort_order: 13 },
   { id: 'vulnerable-road-users', label_en: 'Vulnerable Road Users', label_ar: 'مستخدمي الطريق', label_ur: 'کمزور سڑک استعمال کرنے والے', sort_order: 14 },

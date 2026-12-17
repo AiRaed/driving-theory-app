@@ -251,7 +251,7 @@ test('Practice gains a Highway Code button without changing Hint, Keyword, or Mo
   assert.ok(css.includes('#102d4e'));
 });
 
-test('Highway Code card shows one language and keeps its navy header off Hint and Keyword cards', () => {
+test('Highway Code card shows English then the selected translation and keeps its navy header', () => {
   const dialog = readFileSync(path.join(root, 'components/PracticeHighwayCodeDialog.tsx'), 'utf8');
   const hint = readFileSync(path.join(root, 'components/PracticeLearningAids.tsx'), 'utf8');
   const keyword = readFileSync(path.join(root, 'components/PracticeKeywordDialog.tsx'), 'utf8');
@@ -290,7 +290,8 @@ test('Highway Code card shows one language and keeps its navy header off Hint an
   assert.equal(highwayRuleHeading('en', { id: '159', title: 'Rule 159' }).text, 'Rule 159');
   assert.equal(highwayRuleHeading('ar', { id: '159', title: 'Rule 159' }).text, 'القاعدة 159');
   assert.equal(highwayRuleHeading('ar', { id: '159', title: 'Rule 159' }).dir, 'rtl');
-  assert.equal(dialog.includes('rule.text_en'), false);
+  assert.ok(dialog.includes('rule.text_en'));
+  assert.ok(dialog.indexOf('rule.text_en') < dialog.indexOf('{body.body}'));
   assert.equal(dialog.includes('rule.translation_ar'), false);
   assert.ok(dialog.includes('practice-highway-attribution'));
   assert.ok(dialog.includes('copy.sourceLabel'));

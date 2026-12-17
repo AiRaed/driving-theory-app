@@ -13,6 +13,18 @@ export interface KeywordDisplayInput {
   explanation_en?: string | null;
   explanation_ar?: string | null;
   arabic_review?: 'approved' | 'draft' | null;
+  translation_pl?: string | null;
+  explanation_pl?: string | null;
+  translation_ur?: string | null;
+  explanation_ur?: string | null;
+  translation_ro?: string | null;
+  explanation_ro?: string | null;
+  translation_bn?: string | null;
+  explanation_bn?: string | null;
+  translation_fa?: string | null;
+  explanation_fa?: string | null;
+  translation_pt?: string | null;
+  explanation_pt?: string | null;
 }
 
 export interface KeywordDisplay {
@@ -27,6 +39,24 @@ export interface KeywordDisplay {
   draft: boolean;
   /** True when Arabic was requested and no Arabic term or definition exists. */
   fallback: boolean;
+  polishTerm: string;
+  polishDefinition: string;
+  showPolish: boolean;
+  urduTerm: string;
+  urduDefinition: string;
+  showUrdu: boolean;
+  romanianTerm: string;
+  romanianDefinition: string;
+  showRomanian: boolean;
+  bengaliTerm: string;
+  bengaliDefinition: string;
+  showBengali: boolean;
+  persianTerm: string;
+  persianDefinition: string;
+  showPersian: boolean;
+  portugueseTerm: string;
+  portugueseDefinition: string;
+  showPortuguese: boolean;
 }
 
 export function isArabicLanguage(language: string | null | undefined): boolean {
@@ -45,6 +75,30 @@ export function keywordDisplay(input: KeywordDisplayInput): KeywordDisplay {
   const english = String(input.explanation_en || '').trim();
   const arabicDefinition = String(input.explanation_ar || '').trim();
   const showArabic = arabic && (arabicTerm.length > 0 || arabicDefinition.length > 0);
+  const polish = String(input.language || '').trim().toLowerCase() === 'pl';
+  const polishTerm = String(input.translation_pl || '').trim();
+  const polishDefinition = String(input.explanation_pl || '').trim();
+  const showPolish = polish && (polishTerm.length > 0 || polishDefinition.length > 0);
+  const urdu = String(input.language || '').trim().toLowerCase() === 'ur';
+  const urduTerm = String(input.translation_ur || '').trim();
+  const urduDefinition = String(input.explanation_ur || '').trim();
+  const showUrdu = urdu && (urduTerm.length > 0 || urduDefinition.length > 0);
+  const romanian = String(input.language || '').trim().toLowerCase() === 'ro';
+  const romanianTerm = String(input.translation_ro || '').trim();
+  const romanianDefinition = String(input.explanation_ro || '').trim();
+  const showRomanian = romanian && (romanianTerm.length > 0 || romanianDefinition.length > 0);
+  const bengali = String(input.language || '').trim().toLowerCase() === 'bn';
+  const bengaliTerm = String(input.translation_bn || '').trim();
+  const bengaliDefinition = String(input.explanation_bn || '').trim();
+  const showBengali = bengali && (bengaliTerm.length > 0 || bengaliDefinition.length > 0);
+  const persian = String(input.language || '').trim().toLowerCase() === 'fa';
+  const persianTerm = String(input.translation_fa || '').trim();
+  const persianDefinition = String(input.explanation_fa || '').trim();
+  const showPersian = persian && (persianTerm.length > 0 || persianDefinition.length > 0);
+  const portuguese = String(input.language || '').trim().toLowerCase() === 'pt';
+  const portugueseTerm = String(input.translation_pt || '').trim();
+  const portugueseDefinition = String(input.explanation_pt || '').trim();
+  const showPortuguese = portuguese && (portugueseTerm.length > 0 || portugueseDefinition.length > 0);
   return {
     term: input.term_en,
     termLang: 'en',
@@ -55,6 +109,24 @@ export function keywordDisplay(input: KeywordDisplayInput): KeywordDisplay {
     showArabic,
     draft: showArabic && input.arabic_review === 'draft',
     fallback: arabic && !showArabic,
+    polishTerm,
+    polishDefinition,
+    showPolish,
+    urduTerm,
+    urduDefinition,
+    showUrdu,
+    romanianTerm,
+    romanianDefinition,
+    showRomanian,
+    bengaliTerm,
+    bengaliDefinition,
+    showBengali,
+    persianTerm,
+    persianDefinition,
+    showPersian,
+    portugueseTerm,
+    portugueseDefinition,
+    showPortuguese,
   };
 }
 

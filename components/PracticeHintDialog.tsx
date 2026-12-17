@@ -6,6 +6,7 @@ import ExplanationCardPanel from '@/components/ExplanationCardPanel';
 import { suppressAnswerActivation } from '@/lib/keyword-cards/keywordActivation';
 import {
   HINT_DIALOG_FOCUSABLE_SELECTOR,
+  hintCardHasCopy,
   hintDialogCopy,
   isArabicHintLanguage,
   lockPageScroll,
@@ -130,11 +131,7 @@ export default function PracticeHintDialog({
     };
   }, [open, returnFocusRef]);
 
-  if (
-    !open ||
-    !card ||
-    (!String(card.explanation || '').trim() && !String(card.explanation_ar || '').trim())
-  ) {
+  if (!open || !card || !hintCardHasCopy(card)) {
     return null;
   }
   if (typeof document === 'undefined') return null;
@@ -142,6 +139,12 @@ export default function PracticeHintDialog({
   const language = uiLanguage || card.language;
   const copy = hintDialogCopy(language);
   const arabicHeader = isArabicHintLanguage(language);
+  const romanianHeader = copy.lang === 'ro';
+  const polishHeader = copy.lang === 'pl';
+  const urduHeader = copy.lang === 'ur';
+  const portugueseHeader = copy.lang === 'pt';
+  const persianHeader = copy.lang === 'fa';
+  const bengaliHeader = copy.lang === 'bn';
 
   const closeDialog = () => {
     suppressAnswerActivation();
@@ -183,8 +186,8 @@ export default function PracticeHintDialog({
               </svg>
               Explanation Hint
             </h2>
-            {arabicHeader ? (
-              <p dir={copy.dir} lang={copy.lang} className="lt-hint-dialog-kicker-ar">
+            {arabicHeader || romanianHeader || polishHeader || urduHeader || portugueseHeader || persianHeader || bengaliHeader ? (
+              <p dir={copy.dir} lang={copy.lang} className={`lt-hint-dialog-kicker-ar${copy.dir === 'rtl' ? ' text-right' : ''}`}>
                 {copy.cardKicker}
               </p>
             ) : null}
@@ -208,6 +211,8 @@ export default function PracticeHintDialog({
             requestSave={requestSave}
             onSavedChange={onSavedChange}
           />
+        </div>
+        <div className="lt-dialog-actions">
           <div className="lt-hint-dialog-footer">
             <button
               type="button"
@@ -216,7 +221,14 @@ export default function PracticeHintDialog({
               onPointerDown={closeFromPointer}
               onClick={closeFromPointer}
             >
-              {copy.gotItLabel}
+              {copy.lang === 'ur' ? (
+                <span className="inline-flex flex-col items-center leading-tight">
+                  <span dir="ltr" lang="en">Got it</span>
+                  <span dir="rtl" lang="ur">{copy.gotItLabel}</span>
+                </span>
+              ) : (
+                copy.gotItLabel
+              )}
             </button>
           </div>
         </div>

@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { cn } from '@/lib/utils';
 import { formatCompletionPercent, formatDashboardPercent } from '@/lib/progress/calculate';
-import { fillProgress, progressCopy, progressDir, progressMotivation } from '@/lib/progress/copy';
+import { fillProgress, progressCopy, progressDir, progressDocumentLang, progressMotivation } from '@/lib/progress/copy';
 import type { TopicProgress } from '@/lib/progress/types';
 
 export function LearningProgressBar({
@@ -109,7 +109,7 @@ export function LearningProgressPanel({
   return (
     <section
       dir={dir}
-      lang={lang === 'ar' ? 'ar' : 'en'}
+      lang={progressDocumentLang(lang)}
       className={cn(
         bare
           ? 'bg-transparent'
@@ -217,7 +217,7 @@ function DashboardProgressCard({
   return (
     <section
       dir={dir}
-      lang={lang === 'ar' ? 'ar' : 'en'}
+      lang={progressDocumentLang(lang)}
       className="relative overflow-hidden rounded-[24px] bg-[#102D4E] px-4 py-4 text-white shadow-[0_16px_40px_rgba(16,45,78,0.22)] sm:px-6 sm:py-5"
       aria-label={title || copy.title}
       data-progress-variant="dashboard"
@@ -405,7 +405,7 @@ export function TopicProgressBlock({
   const copy = progressCopy(lang);
   const label = `${copy.completion} ${formatCompletionPercent(progress.completionPercent)}%`;
   return (
-    <div className="mt-1.5 w-full min-w-0" dir={progressDir(lang)} lang={lang === 'ar' ? 'ar' : 'en'}>
+    <div className="mt-1.5 w-full min-w-0" dir={progressDir(lang)} lang={progressDocumentLang(lang)}>
       <span className="mb-1 flex items-center justify-between gap-2 text-[11px] font-bold leading-tight">
         <span className="text-[#168CBA]">{label}</span>
         <span className="text-[#102D4E]">

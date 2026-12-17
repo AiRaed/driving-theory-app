@@ -1,5 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { applyDevelopmentKeywordArabic } from '@/lib/i18n/arabic/preview';
+import { applyDevelopmentKeywordBengali } from '@/lib/i18n/bengali/preview';
+import { applyDevelopmentKeywordPersian } from '@/lib/i18n/persian/preview';
+import { applyDevelopmentKeywordPortuguese } from '@/lib/i18n/portuguese/preview';
+import { applyDevelopmentKeywordPolish } from '@/lib/i18n/polish/preview';
+import { applyDevelopmentKeywordRomanian } from '@/lib/i18n/romanian/preview';
+import { applyDevelopmentKeywordUrdu } from '@/lib/i18n/urdu/preview';
 import { getCurrentUser } from '@/lib/supabase/auth';
 import { isKeywordCardsNotMigratedError } from '@/lib/keyword-cards/errors';
 import { keywordCardsError } from '@/lib/keyword-cards/http';
@@ -15,7 +21,15 @@ export async function GET() {
     const owner = savedCardOwner(user.id);
     const repo = await getKeywordCardsRepository({ mode: 'learner' });
     const keywords = (await repo.listSaved(owner)).map((card) =>
-      applyDevelopmentKeywordArabic(card)
+      applyDevelopmentKeywordPortuguese(
+      applyDevelopmentKeywordPersian(
+      applyDevelopmentKeywordBengali(
+        applyDevelopmentKeywordRomanian(
+          applyDevelopmentKeywordUrdu(applyDevelopmentKeywordPolish(applyDevelopmentKeywordArabic(card)))
+        )
+      )
+      )
+      )
     );
     return NextResponse.json({ keywords, backend: repo.backend, user_id: user.id });
   } catch (error) {

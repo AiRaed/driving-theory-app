@@ -12,6 +12,12 @@ export interface PracticeHintCard {
   image_alt?: string | null;
   video_url?: string | null;
   explanation_ar?: string | null;
+  explanation_pl?: string | null;
+  explanation_ur?: string | null;
+  explanation_ro?: string | null;
+  explanation_bn?: string | null;
+  explanation_fa?: string | null;
+  explanation_pt?: string | null;
   arabic_review?: 'approved' | 'draft' | null;
 }
 
@@ -70,6 +76,20 @@ export const HINT_DIALOG_FOCUSABLE_SELECTOR = [
   '[tabindex]:not([tabindex="-1"])',
 ].join(', ');
 
+export function hintCardHasCopy(card: PracticeHintCard | null | undefined): boolean {
+  if (!card) return false;
+  return [
+    card.explanation,
+    card.explanation_ar,
+    card.explanation_pl,
+    card.explanation_ur,
+    card.explanation_ro,
+    card.explanation_bn,
+    card.explanation_fa,
+    card.explanation_pt,
+  ].some((value) => String(value || '').trim());
+}
+
 export function isArabicHintLanguage(language: string | null | undefined): boolean {
   return String(language || '').trim().toLowerCase() === 'ar';
 }
@@ -95,6 +115,138 @@ export function hintDialogCopy(language: string | null | undefined): HintDialogC
       disclaimer: '',
       mediaDisclaimer:
         'الصور ومقاطع الفيديو مقدَّمة من LingoTheory وهي منفصلة عن مادة المراجعة الخاصة بـ DVSA.',
+    };
+  }
+  if (String(language || '').trim().toLowerCase() === 'ro') {
+    return {
+      dir: 'ltr',
+      lang: 'ro',
+      languageLabel: 'Română',
+      title: 'Ajutor',
+      cardKicker: 'Indiciu de explicație',
+      closeLabel: 'Închide',
+      gotItLabel: 'Am înțeles',
+      triggerLabel: 'Ajutor',
+      videoTitle: 'Videoclip explicativ',
+      imageAltFallback: 'Imaginea explicației',
+      saveLabel: 'Salvează cardul',
+      savedLabel: 'Salvat',
+      loginToSave: 'Autentifică-te ca să salvezi carduri.',
+      officialLabel: 'Explicație de revizuire DVSA',
+      arabicTranslationLabel: 'Traducere',
+      disclaimer: '',
+      mediaDisclaimer:
+        'Imaginile și videoclipurile sunt furnizate de LingoTheory și sunt separate de materialul de revizuire DVSA.',
+    };
+  }
+  if (String(language || '').trim().toLowerCase() === 'pl') {
+    return {
+      dir: 'ltr',
+      lang: 'pl',
+      languageLabel: 'Polski',
+      title: 'Wskazówka',
+      cardKicker: 'Wskazówka',
+      closeLabel: 'Zamknij',
+      gotItLabel: 'Rozumiem',
+      triggerLabel: 'Wskazówka',
+      videoTitle: 'Wideo ze wskazówką',
+      imageAltFallback: 'Obraz wskazówki',
+      saveLabel: 'Zapisz kartę',
+      savedLabel: 'Zapisano',
+      loginToSave: 'Zaloguj się, aby zapisywać karty.',
+      officialLabel: 'Wyjaśnienie do pytania DVSA',
+      arabicTranslationLabel: 'Tłumaczenie',
+      disclaimer: '',
+      mediaDisclaimer:
+        'Obrazy i filmy pochodzą od LingoTheory i są niezależne od materiałów powtórkowych DVSA.',
+    };
+  }
+  if (String(language || '').trim().toLowerCase() === 'bn') {
+    return {
+      dir: 'ltr',
+      lang: 'bn',
+      languageLabel: 'বাংলা',
+      title: 'সাহায্য',
+      cardKicker: 'ব্যাখ্যামূলক সহায়তা',
+      closeLabel: 'বন্ধ করুন',
+      gotItLabel: 'বুঝেছি',
+      triggerLabel: 'সাহায্য',
+      videoTitle: 'ব্যাখ্যার ভিডিও',
+      imageAltFallback: 'ব্যাখ্যার ছবি',
+      saveLabel: 'কার্ড সংরক্ষণ করুন',
+      savedLabel: 'সংরক্ষিত',
+      loginToSave: 'কার্ড সংরক্ষণ করতে লগ ইন করুন।',
+      officialLabel: 'DVSA রিভিশন ব্যাখ্যা',
+      arabicTranslationLabel: 'অনুবাদ',
+      disclaimer: '',
+      mediaDisclaimer:
+        'ছবি ও ভিডিও LingoTheory দিয়েছে, এবং এগুলো DVSA-এর রিভিশন উপকরণ থেকে আলাদা।',
+    };
+  }
+  if (String(language || '').trim().toLowerCase() === 'pt') {
+    return {
+      dir: 'ltr',
+      lang: 'pt',
+      languageLabel: 'Português',
+      title: 'Ajuda',
+      cardKicker: 'Dica explicativa',
+      closeLabel: 'Fechar',
+      gotItLabel: 'Percebi',
+      triggerLabel: 'Ajuda',
+      videoTitle: 'Vídeo da explicação',
+      imageAltFallback: 'Imagem da explicação',
+      saveLabel: 'Guardar cartão',
+      savedLabel: 'Guardado',
+      loginToSave: 'Inicie sessão para guardar cartões.',
+      officialLabel: 'Explicação de revisão da DVSA',
+      arabicTranslationLabel: 'Tradução',
+      disclaimer: '',
+      mediaDisclaimer:
+        'As imagens e os vídeos são da LingoTheory e são independentes do material de revisão da DVSA.',
+    };
+  }
+  if (String(language || '').trim().toLowerCase() === 'fa') {
+    return {
+      dir: 'rtl',
+      lang: 'fa',
+      languageLabel: 'فارسی',
+      title: 'راهنما',
+      cardKicker: 'راهنمای توضیحی',
+      closeLabel: 'بستن',
+      gotItLabel: 'متوجه شدم',
+      triggerLabel: 'راهنما',
+      videoTitle: 'ویدیوی توضیح',
+      imageAltFallback: 'تصویر توضیح',
+      saveLabel: 'ذخیره کارت',
+      savedLabel: 'ذخیره‌شده',
+      loginToSave: 'برای ذخیره کارت‌ها وارد شوید.',
+      officialLabel: 'توضیح بازبینی DVSA',
+      arabicTranslationLabel: 'ترجمه فارسی',
+      disclaimer: '',
+      mediaDisclaimer:
+        'تصاویر و ویدیوها را LingoTheory ارائه می‌کند و از مطالب بازبینی DVSA جدا هستند.',
+    };
+  }
+  if (String(language || '').trim().toLowerCase() === 'ur') {
+    return {
+      dir: 'rtl',
+      lang: 'ur',
+      languageLabel: 'اردو',
+      title: 'اشارہ',
+      cardKicker: 'وضاحتی اشارہ',
+      closeLabel: 'بند کریں',
+      gotItLabel: 'سمجھ گیا',
+      triggerLabel: 'اشارہ',
+      videoTitle: 'اشارے کی ویڈیو',
+      imageAltFallback: 'اشارے کی تصویر',
+      saveLabel: 'کارڈ محفوظ کریں',
+      savedLabel: 'محفوظ',
+      loginToSave: 'کارڈ محفوظ کرنے کے لیے لاگ ان کریں۔',
+      officialLabel: 'DVSA کی نظرثانی وضاحت',
+      arabicTranslationLabel: 'اردو ترجمہ',
+      disclaimer: '',
+      mediaDisclaimer:
+        'تصاویر اور ویڈیوز LingoTheory فراہم کرتا ہے، اور یہ DVSA کے نظرثانی مواد سے الگ ہیں۔',
     };
   }
   const lang = String(language || '').trim().toLowerCase();

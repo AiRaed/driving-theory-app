@@ -636,7 +636,10 @@ export default function MockTestPage() {
                         <span
                           dir={isLtrTranslationLang(translationLang) ? "ltr" : "rtl"}
                           lang={translationLang === "off" ? undefined : translationLang}
-                          className="mt-1 block text-sm text-[var(--text-secondary)]"
+                          className={cn(
+                            "mt-1 block text-sm text-[var(--text-secondary)]",
+                            !isLtrTranslationLang(translationLang) && "text-right"
+                          )}
                         >
                           {optionTranslation}
                         </span>

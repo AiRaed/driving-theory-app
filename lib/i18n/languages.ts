@@ -34,7 +34,86 @@ export const SUPPORTED_LANGUAGES: readonly SupportedLanguage[] = [
   { code: 'fa', urlCode: 'fa', nativeName: 'فارسی', englishName: 'Persian', dir: 'rtl', enabled: true, flag: '🇮🇷' },
 ] as const;
 
-export const ENABLED_LANGUAGES = SUPPORTED_LANGUAGES.filter((l) => l.enabled);
+/** Local review of unpublished Romanian. Production and Render stay on the published list. */
+export function isRomanianReviewPreview(): boolean {
+  return (
+    process.env.NODE_ENV === 'development' &&
+    process.env.RENDER !== 'true' &&
+    process.env.ROMANIAN_DRAFT_PREVIEW !== '0'
+  );
+}
+
+/** Local review of unpublished Polish. Production and Render stay on the published list. */
+export function isPolishReviewPreview(): boolean {
+  return (
+    process.env.NODE_ENV === 'development' &&
+    process.env.RENDER !== 'true' &&
+    process.env.POLISH_DRAFT_PREVIEW !== '0'
+  );
+}
+
+/** Local review of unpublished Bengali. Production and Render stay on the published list. */
+export function isBengaliReviewPreview(): boolean {
+  return (
+    process.env.NODE_ENV === 'development' &&
+    process.env.RENDER !== 'true' &&
+    process.env.BENGALI_DRAFT_PREVIEW !== '0'
+  );
+}
+
+/** Local review of unpublished Urdu. Production and Render stay on the published list. */
+export function isUrduReviewPreview(): boolean {
+  return (
+    process.env.NODE_ENV === 'development' &&
+    process.env.RENDER !== 'true' &&
+    process.env.URDU_DRAFT_PREVIEW !== '0'
+  );
+}
+
+/** Local review of unpublished Portuguese. Production and Render stay on the published list. */
+export function isPortugueseReviewPreview(): boolean {
+  return (
+    process.env.NODE_ENV === 'development' &&
+    process.env.RENDER !== 'true' &&
+    process.env.PORTUGUESE_DRAFT_PREVIEW !== '0'
+  );
+}
+
+/** Local review of unpublished Persian. Production and Render stay on the published list. */
+export function isPersianReviewPreview(): boolean {
+  return (
+    process.env.NODE_ENV === 'development' &&
+    process.env.RENDER !== 'true' &&
+    process.env.PERSIAN_DRAFT_PREVIEW !== '0'
+  );
+}
+
+export const ENABLED_LANGUAGES = SUPPORTED_LANGUAGES.filter(
+  (language) =>
+    language.enabled ||
+    (language.code === 'ro' && isRomanianReviewPreview()) ||
+    (language.code === 'pl' && isPolishReviewPreview()) ||
+    (language.code === 'ur' && isUrduReviewPreview()) ||
+    (language.code === 'bn' && isBengaliReviewPreview()) ||
+    (language.code === 'pt' && isPortugueseReviewPreview()) ||
+    (language.code === 'fa' && isPersianReviewPreview())
+);
+
+export function isOfferedLearnerLanguage(code: TranslationLang): boolean {
+  return ENABLED_LANGUAGES.some((language) => language.code === code);
+}
+
+/** Keyword, hint, and Highway Code chrome. Other languages keep the English aids. */
+export function learningAidLanguage(lang: TranslationLang | string | null | undefined): 'en' | 'ar' | 'pl' | 'ur' | 'ro' | 'bn' | 'pt' | 'fa' {
+  if (lang === 'ar') return 'ar';
+  if (lang === 'pl' && isOfferedLearnerLanguage('pl')) return 'pl';
+  if (lang === 'ur' && isOfferedLearnerLanguage('ur')) return 'ur';
+  if (lang === 'ro' && isOfferedLearnerLanguage('ro')) return 'ro';
+  if (lang === 'bn' && isOfferedLearnerLanguage('bn')) return 'bn';
+  if (lang === 'pt' && isOfferedLearnerLanguage('pt')) return 'pt';
+  if (lang === 'fa' && isOfferedLearnerLanguage('fa')) return 'fa';
+  return 'en';
+}
 
 export const TRANSLATION_LANG_KEY = 'translationLang';
 export const LANGUAGE_CHOSEN_KEY = 'ltLanguageChosen';
@@ -66,7 +145,7 @@ export function toAnalyticsLanguage(lang: TranslationLang | string | null | unde
 
 export function fromAnalyticsLanguage(value: string | null | undefined): TranslationLang {
   if (value === 'en' || value === 'off') return 'off';
-  if (isTranslationLang(value) && value !== 'off') return value;
+  if (isTranslationLang(value) && value !== 'off' && isOfferedLearnerLanguage(value)) return value;
   return 'off';
 }
 
@@ -82,7 +161,7 @@ export function getTranslationLang(): TranslationLang {
   if (typeof window === 'undefined') return 'off';
   try {
     const stored = localStorage.getItem(TRANSLATION_LANG_KEY);
-    if (isTranslationLang(stored)) return stored;
+    if (isTranslationLang(stored) && isOfferedLearnerLanguage(stored)) return stored;
   } catch {
     // ignore
   }

@@ -4,6 +4,7 @@ import AiIllustrationCaption from '@/components/AiIllustrationCaption';
 import ArabicDraftNote from '@/components/ArabicDraftNote';
 import SaveCardButton from '@/components/SaveCardButton';
 import {
+  hintCardHasCopy,
   hintDialogCopy,
   hintMediaVisibility,
   isArabicHintLanguage,
@@ -27,10 +28,7 @@ export default function ExplanationCardPanel({
   onSavedChange?: (saved: boolean) => void;
   uiLanguage?: string;
 }) {
-  if (
-    !card ||
-    (!String(card.explanation || '').trim() && !String(card.explanation_ar || '').trim())
-  ) {
+  if (!card || !hintCardHasCopy(card)) {
     return null;
   }
   const language = uiLanguage || 'en';
@@ -40,6 +38,18 @@ export default function ExplanationCardPanel({
   const english = storedArabic ? '' : String(card.explanation || '');
   const arabic = String(card.explanation_ar || (storedArabic ? card.explanation : '') || '');
   const showArabic = isArabicHintLanguage(language) && arabic.trim().length > 0;
+  const polish = String(card.explanation_pl || '').trim();
+  const showPolish = String(language || '').trim().toLowerCase() === 'pl' && polish.length > 0;
+  const romanian = String(card.explanation_ro || '').trim();
+  const showRomanian = String(language || '').trim().toLowerCase() === 'ro' && romanian.length > 0;
+  const bengali = String(card.explanation_bn || '').trim();
+  const showBengali = String(language || '').trim().toLowerCase() === 'bn' && bengali.length > 0;
+  const persian = String(card.explanation_fa || '').trim();
+  const showPersian = String(language || '').trim().toLowerCase() === 'fa' && persian.length > 0;
+  const portuguese = String(card.explanation_pt || '').trim();
+  const showPortuguese = String(language || '').trim().toLowerCase() === 'pt' && portuguese.length > 0;
+  const urdu = String(card.explanation_ur || '').trim();
+  const showUrdu = String(language || '').trim().toLowerCase() === 'ur' && urdu.length > 0;
   const imageUrl = media.image && card.image_url ? card.image_url : '';
   const videoUrl = media.video && card.video_url ? card.video_url : '';
   const describedByEnglish = Boolean(english);
@@ -89,6 +99,66 @@ export default function ExplanationCardPanel({
         >
           {card.explanation}
         </p>
+      ) : null}
+      {showPolish ? (
+        <div className={english.trim() ? 'mt-3' : undefined}>
+          <p dir="ltr" lang="pl" className="lt-hint-dialog-kicker">
+            {copy.arabicTranslationLabel}
+          </p>
+          <p dir="ltr" lang="pl" className="lt-hint-dialog-copy text-start">
+            {polish}
+          </p>
+        </div>
+      ) : null}
+      {showRomanian ? (
+        <div className={english.trim() ? 'mt-3' : undefined}>
+          <p dir="ltr" lang="ro" className="lt-hint-dialog-kicker">
+            {copy.arabicTranslationLabel}
+          </p>
+          <p dir="ltr" lang="ro" className="lt-hint-dialog-copy text-start">
+            {romanian}
+          </p>
+        </div>
+      ) : null}
+      {showBengali ? (
+        <div className={english.trim() ? 'mt-3' : undefined}>
+          <p dir="ltr" lang="bn" className="lt-hint-dialog-kicker">
+            {copy.arabicTranslationLabel}
+          </p>
+          <p dir="ltr" lang="bn" className="lt-hint-dialog-copy text-start">
+            {bengali}
+          </p>
+        </div>
+      ) : null}
+      {showPortuguese ? (
+        <div className={english.trim() ? 'mt-3' : undefined}>
+          <p dir="ltr" lang="pt" className="lt-hint-dialog-kicker">
+            {copy.arabicTranslationLabel}
+          </p>
+          <p dir="ltr" lang="pt" className="lt-hint-dialog-copy text-start">
+            {portuguese}
+          </p>
+        </div>
+      ) : null}
+      {showUrdu ? (
+        <div className={english.trim() ? 'mt-3' : undefined}>
+          <p dir="rtl" lang="ur" className="lt-hint-dialog-kicker text-right">
+            {copy.arabicTranslationLabel}
+          </p>
+          <p dir="rtl" lang="ur" className="lt-hint-dialog-copy text-right">
+            {urdu}
+          </p>
+        </div>
+      ) : null}
+      {showPersian ? (
+        <div className={english.trim() ? 'mt-3' : undefined}>
+          <p dir="rtl" lang="fa" className="lt-hint-dialog-kicker text-right">
+            {copy.arabicTranslationLabel}
+          </p>
+          <p dir="rtl" lang="fa" className="lt-hint-dialog-copy text-start">
+            {persian}
+          </p>
+        </div>
       ) : null}
       {showArabic ? (
         <div className={english.trim() ? 'mt-3' : undefined}>

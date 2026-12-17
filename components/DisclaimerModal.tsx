@@ -24,9 +24,8 @@ function resolveLang(props: DisclaimerModalProps): TranslationLang {
 
 export default function DisclaimerModal(props: DisclaimerModalProps) {
   const lang = resolveLang(props);
-  // Urdu, Romanian, Polish, Portuguese, Bengali and Persian still say the
-  // questions are not DVSA questions. Show English until those strings are updated.
-  const copyLang = lang === 'ar' ? 'ar' : 'off';
+  // Portuguese disclaimer strings are still the older wording.
+  const copyLang = lang === 'ar' || lang === 'ur' || lang === 'ro' || lang === 'pl' || lang === 'bn' || lang === 'pt' || lang === 'fa' ? lang : 'off';
   const [isOpen, setIsOpen] = useState(false);
   const dir = isRtlLang(copyLang) ? 'rtl' : 'ltr';
 

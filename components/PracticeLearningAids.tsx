@@ -21,7 +21,18 @@ export function usePublishedExplanation(questionId: string, language: string) {
         const explanation = body.explanation || null;
         const text = typeof explanation?.explanation === 'string' ? explanation.explanation : '';
         const explanationAr = typeof body.explanation_ar === 'string' ? body.explanation_ar : '';
-        if (!text.trim() && !explanationAr.trim()) {
+        const explanationPl = typeof body.explanation_pl === 'string' ? body.explanation_pl : '';
+        const explanationUr = typeof body.explanation_ur === 'string' ? body.explanation_ur : '';
+        const explanationRo = typeof body.explanation_ro === 'string' ? body.explanation_ro : '';
+        const explanationBn = typeof body.explanation_bn === 'string' ? body.explanation_bn : '';
+        const explanationFa = typeof body.explanation_fa === 'string' ? body.explanation_fa : '';
+        const explanationPt = typeof body.explanation_pt === 'string' ? body.explanation_pt : '';
+        if (
+          !text.trim() &&
+          ![explanationAr, explanationPl, explanationUr, explanationRo, explanationBn, explanationFa, explanationPt].some(
+            (value) => value.trim()
+          )
+        ) {
           setCard(null);
           return;
         }
@@ -38,6 +49,12 @@ export function usePublishedExplanation(questionId: string, language: string) {
           image_alt: explanation?.image_alt,
           video_url: explanation?.video_url,
           explanation_ar: explanationAr || undefined,
+          explanation_pl: explanationPl || undefined,
+          explanation_ur: explanationUr || undefined,
+          explanation_ro: explanationRo || undefined,
+          explanation_bn: explanationBn || undefined,
+          explanation_fa: explanationFa || undefined,
+          explanation_pt: explanationPt || undefined,
           arabic_review: review,
         });
       })

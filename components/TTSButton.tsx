@@ -12,7 +12,7 @@ interface TTSButtonProps {
 }
 
 export default function TTSButton({ text, options, className }: TTSButtonProps) {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [isAvailable, setIsAvailable] = useState(false);
   const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
@@ -291,7 +291,19 @@ export default function TTSButton({ text, options, className }: TTSButtonProps) 
           "hidden sm:inline"
         )}
       >
-        {t('playVoice')}
+        {lang === 'ur' || lang === 'fa' ? (
+          <span className="inline-flex flex-col items-end leading-tight">
+            <span dir="ltr" lang="en">Read aloud</span>
+            <span dir="rtl" lang={lang}>{lang === 'fa' ? 'خواندن با صدای بلند' : 'بلند آواز میں پڑھیں'}</span>
+          </span>
+        ) : lang === 'pt' || lang === 'bn' ? (
+          <span className="inline-flex flex-col items-start leading-tight">
+            <span dir="ltr" lang="en">Read aloud</span>
+            <span dir="ltr" lang={lang}>{lang === 'bn' ? 'জোরে পড়ে শোনান' : 'Ler em voz alta'}</span>
+          </span>
+        ) : (
+          t('playVoice')
+        )}
       </span>
     </button>
   );

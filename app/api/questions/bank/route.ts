@@ -33,6 +33,7 @@ export async function GET() {
     romanianByTopic: bank.romanianByTopic,
     polishByTopic: bank.polishByTopic,
     portugueseByTopic: bank.portugueseByTopic,
+    bengaliByTopic: bank.bengaliByTopic,
     persianByTopic: bank.persianByTopic,
     source: bank.source,
     count: bank.count,

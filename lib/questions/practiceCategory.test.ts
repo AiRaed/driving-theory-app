@@ -21,6 +21,7 @@ function run(name: string, fn: () => void) {
 }
 
 run('Practice category names are the title-case labels Practice shows', () => {
+  assert.equal(practiceCategoryName('safety-vehicle'), 'Vehicle Safety');
   assert.equal(practiceCategoryName('rules-of-the-road'), 'Rules of the Road');
   assert.equal(practiceCategoryName('hazard-awareness'), 'Hazard Awareness');
   assert.equal(practiceCategoryName('vulnerable-road-users'), 'Vulnerable Road Users');

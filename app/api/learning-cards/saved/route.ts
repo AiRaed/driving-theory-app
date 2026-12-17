@@ -1,4 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { developmentBengaliExplanation } from '@/lib/i18n/bengali/preview';
+import { isBengaliReviewPreview, isPersianReviewPreview, isPolishReviewPreview, isPortugueseReviewPreview, isRomanianReviewPreview, isUrduReviewPreview } from '@/lib/i18n/languages';
+import { developmentPersianExplanation } from '@/lib/i18n/persian/preview';
+import { developmentPolishExplanation } from '@/lib/i18n/polish/preview';
+import { developmentPortugueseExplanation } from '@/lib/i18n/portuguese/preview';
+import { developmentUrduExplanation } from '@/lib/i18n/urdu/preview';
+import { developmentRomanianExplanation } from '@/lib/i18n/romanian/preview';
 import { loadOfficialExplanationArabic } from '@/lib/learning-cards/officialExplanationAr';
 import { getCurrentUser } from '@/lib/supabase/auth';
 import { getLearningCardsRepository } from '@/lib/learning-cards/store';
@@ -21,10 +28,43 @@ export async function GET() {
       arabicByQuestion = new Map();
     }
     const explanations = library.explanations.map((card) => {
+      const explanationPl =
+        isPolishReviewPreview() && card.language !== 'ar'
+          ? developmentPolishExplanation(card.question_id)
+          : '';
+      const explanationRo =
+        isRomanianReviewPreview() && card.language !== 'ar'
+          ? developmentRomanianExplanation(card.question_id)
+          : '';
+      const explanationBn =
+        isBengaliReviewPreview() && card.language !== 'ar'
+          ? developmentBengaliExplanation(card.question_id)
+          : '';
+      const explanationFa =
+        isPersianReviewPreview() && card.language !== 'ar'
+          ? developmentPersianExplanation(card.question_id)
+          : '';
+      const explanationPt =
+        isPortugueseReviewPreview() && card.language !== 'ar'
+          ? developmentPortugueseExplanation(card.question_id)
+          : '';
+      const explanationUr =
+        isUrduReviewPreview() && card.language !== 'ar'
+          ? developmentUrduExplanation(card.question_id)
+          : '';
       if (card.language === 'ar') return card;
       const explanationAr = arabicByQuestion.get(card.question_id);
-      if (!explanationAr) return card;
-      return { ...card, explanation_ar: explanationAr, arabic_review: null };
+      if (!explanationAr && !explanationPl && !explanationRo && !explanationBn && !explanationFa && !explanationPt && !explanationUr) return card;
+      return {
+        ...card,
+        ...(explanationAr ? { explanation_ar: explanationAr, arabic_review: null } : {}),
+        ...(explanationPl ? { explanation_pl: explanationPl } : {}),
+        ...(explanationRo ? { explanation_ro: explanationRo } : {}),
+        ...(explanationBn ? { explanation_bn: explanationBn } : {}),
+        ...(explanationFa ? { explanation_fa: explanationFa } : {}),
+        ...(explanationPt ? { explanation_pt: explanationPt } : {}),
+        ...(explanationUr ? { explanation_ur: explanationUr } : {}),
+      };
     });
     return NextResponse.json({
       ...library,

@@ -1,6 +1,6 @@
 'use client';
 
-import { fillProgress, progressCopy, progressDir } from '@/lib/progress/copy';
+import { fillProgress, progressCopy, progressDir, progressDocumentLang } from '@/lib/progress/copy';
 
 function SummaryRow({ label, value }: { label: string; value: number }) {
   return (
@@ -36,7 +36,7 @@ export default function RetrySessionSummary({
 }) {
   const copy = progressCopy(lang);
   return (
-    <div dir={progressDir(lang)} lang={lang === 'ar' ? 'ar' : 'en'} data-testid="retry-summary">
+    <div dir={progressDir(lang)} lang={progressDocumentLang(lang)} data-testid="retry-summary">
       <h3 className="text-base font-bold text-[#102D4E]">{copy.retrySessionLabel}</h3>
       <div className="mt-4 space-y-2 rounded-xl border border-[#E6EDF5] bg-[#F7F9FC] p-4">
         <SummaryRow label={copy.reviewed} value={reviewed} />

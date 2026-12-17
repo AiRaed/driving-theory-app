@@ -15,6 +15,8 @@ export function toTitleCaseLabel(topicKey: string | undefined | null): string {
     return '';
   }
   
+  if (topicKey === 'safety-vehicle') return 'Vehicle Safety';
+
   const smallWords = new Set(['of', 'the', 'and', 'to', 'a', 'an', 'in', 'on', 'at', 'for', 'by']);
   
   return topicKey

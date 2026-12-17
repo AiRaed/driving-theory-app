@@ -74,7 +74,18 @@ run('caption copy stays English or Arabic and does not replace authorship text',
   assert.equal(arabic.dir, 'rtl');
   assert.equal(arabic.lang, 'ar');
   assert.equal(arabic.text, 'صورة توضيحية تعليمية بمساعدة الذكاء الاصطناعي');
-  assert.equal(aiIllustrationCaption('ur').lang, 'en');
+  const urdu = aiIllustrationCaption('ur');
+  assert.equal(urdu.lang, 'ur');
+  assert.equal(urdu.dir, 'rtl');
+  assert.equal(urdu.text, 'مصنوعی ذہانت سے معاون تعلیمی تصویر');
+  const romanian = aiIllustrationCaption('ro');
+  assert.equal(romanian.lang, 'ro');
+  assert.equal(romanian.dir, 'ltr');
+  assert.equal(romanian.text, 'Ilustrație educațională asistată de inteligența artificială');
+  const persian = aiIllustrationCaption('fa');
+  assert.equal(persian.lang, 'fa');
+  assert.equal(persian.dir, 'rtl');
+  assert.equal(persian.text, 'تصویر آموزشی با کمک هوش مصنوعی');
 
   const hints = readFileSync(path.join(root, 'lib/learning-cards/hintDialog.ts'), 'utf8');
   const keywords = readFileSync(path.join(root, 'lib/keyword-cards/dialog.ts'), 'utf8');

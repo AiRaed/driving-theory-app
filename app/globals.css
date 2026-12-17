@@ -630,6 +630,15 @@
     text-transform: uppercase;
   }
 
+  .lt-keyword-card-kicker.is-subtitle {
+    margin-top: 0.2rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 1.35;
+    text-transform: none;
+  }
+
   .lt-keyword-card-book {
     width: 0.95rem;
     height: 0.95rem;
@@ -980,6 +989,21 @@
     margin-top: 0.85rem;
   }
 
+  .lt-dialog-actions {
+    flex-shrink: 0;
+    padding: 0.75rem 1rem max(0.85rem, var(--lt-safe-bottom));
+    border-top: 1px solid #e6edf3;
+    background: var(--surface);
+  }
+
+  .lt-dialog-actions .lt-hint-dialog-footer {
+    margin-top: 0;
+  }
+
+  .lt-dialog-actions .lt-keyword-save {
+    margin-top: 0;
+  }
+
   .lt-hint-dialog-done {
     width: 100%;
   }
@@ -988,8 +1012,11 @@
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
+    max-width: 100%;
+    height: auto;
     min-height: 2.75rem;
     padding: 0.5rem 1rem;
+    white-space: normal;
     border-radius: 999px;
     border-width: 1px;
     border-style: solid;
@@ -1092,7 +1119,7 @@
   .lt-highway-dialog-header {
     display: flex;
     flex-shrink: 0;
-    align-items: center;
+    align-items: flex-start;
     gap: 0.75rem;
     padding: 0.9rem 0.95rem 0.9rem 1.05rem;
     background: #102d4e;

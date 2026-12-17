@@ -61,7 +61,7 @@ export default function AnswerOptionContent({
       ) : null}
       {hasText ? (
         keywordQuestionId ? (
-          <div className={enClassName}>
+          <div className={enClassName} dir="ltr" lang="en">
             <PracticeKeywordText
               questionId={keywordQuestionId}
               language={keywordLanguage || 'en'}

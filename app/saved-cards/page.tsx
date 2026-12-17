@@ -6,6 +6,7 @@ import AiIllustrationCaption from '@/components/AiIllustrationCaption';
 import PracticeHintDialog from '@/components/PracticeHintDialog';
 import PracticeKeywordDialog from '@/components/PracticeKeywordDialog';
 import { savedCardLanguageView } from '@/lib/i18n/arabic/display';
+import { learningAidLanguage } from '@/lib/i18n/languages';
 import { useLanguage } from '@/lib/i18n/LanguageProvider';
 import { useSessionUserId } from '@/lib/saved-cards/useSessionUserId';
 import type { LearnerKeywordCard } from '@/lib/keyword-cards/types';
@@ -19,6 +20,18 @@ type NewKeyword = {
   translation_ar?: string | null;
   explanation_en: string;
   explanation_ar?: string | null;
+  translation_pl?: string | null;
+  explanation_pl?: string | null;
+  translation_ur?: string | null;
+  explanation_ur?: string | null;
+  translation_ro?: string | null;
+  explanation_ro?: string | null;
+  translation_bn?: string | null;
+  explanation_bn?: string | null;
+  translation_fa?: string | null;
+  explanation_fa?: string | null;
+  translation_pt?: string | null;
+  explanation_pt?: string | null;
   image_url?: string | null;
   image_alt?: string | null;
   arabic_review?: 'approved' | 'draft' | null;
@@ -43,6 +56,12 @@ type ExplanationCard = {
   image_alt?: string | null;
   video_url?: string | null;
   explanation_ar?: string | null;
+  explanation_pl?: string | null;
+  explanation_ro?: string | null;
+  explanation_bn?: string | null;
+  explanation_fa?: string | null;
+  explanation_pt?: string | null;
+  explanation_ur?: string | null;
   arabic_review?: 'approved' | 'draft' | null;
 };
 
@@ -95,6 +114,18 @@ function toLearnerKeyword(card: NewKeyword): LearnerKeywordCard {
     translation_ar: card.translation_ar || '',
     explanation_en: card.explanation_en || '',
     explanation_ar: card.explanation_ar || '',
+    translation_pl: card.translation_pl || '',
+    explanation_pl: card.explanation_pl || '',
+    translation_ur: card.translation_ur || '',
+    explanation_ur: card.explanation_ur || '',
+    translation_ro: card.translation_ro || '',
+    explanation_ro: card.explanation_ro || '',
+    translation_bn: card.translation_bn || '',
+    explanation_bn: card.explanation_bn || '',
+    translation_fa: card.translation_fa || '',
+    explanation_fa: card.explanation_fa || '',
+    translation_pt: card.translation_pt || '',
+    explanation_pt: card.explanation_pt || '',
     image_url: card.image_url || null,
     image_alt: card.image_alt || null,
     arabic_review: card.arabic_review === 'draft' || card.arabic_review === 'approved' ? card.arabic_review : undefined,
@@ -124,6 +155,12 @@ function toHintCard(card: ExplanationCard): PracticeHintCard {
     image_alt: card.image_alt,
     video_url: card.video_url,
     explanation_ar: card.explanation_ar,
+    explanation_pl: card.explanation_pl,
+    explanation_ro: card.explanation_ro,
+    explanation_bn: card.explanation_bn,
+    explanation_fa: card.explanation_fa,
+    explanation_pt: card.explanation_pt,
+    explanation_ur: card.explanation_ur,
     arabic_review: card.arabic_review,
   };
 }
@@ -131,6 +168,9 @@ function toHintCard(card: ExplanationCard): PracticeHintCard {
 export default function SavedCardsPage() {
   const { lang } = useLanguage();
   const arabicUi = lang === 'ar';
+  const polishUi = lang === 'pl';
+  const urduUi = lang === 'ur';
+  const aidLanguage = learningAidLanguage(lang);
   const sessionUserId = useSessionUserId();
   const requestRef = useRef(0);
   const [filter, setFilter] = useState<Filter>('all');
@@ -260,9 +300,23 @@ export default function SavedCardsPage() {
               </svg>
             </span>
             <div className="min-w-0 flex-1">
-              <h1 className="text-xl font-bold tracking-tight sm:text-[1.7rem]">Saved Cards</h1>
-              <p className="mt-0.5 text-xs font-medium leading-snug text-white/85 sm:text-sm">
-                Your saved keywords and explanations.
+              <h1
+                className="text-xl font-bold tracking-tight sm:text-[1.7rem]"
+                dir={urduUi ? 'rtl' : 'ltr'}
+                lang={urduUi ? 'ur' : polishUi ? 'pl' : 'en'}
+              >
+                {urduUi ? 'محفوظ کارڈز' : polishUi ? 'Zapisane karty' : 'Saved Cards'}
+              </h1>
+              <p
+                className="mt-0.5 text-xs font-medium leading-snug text-white/85 sm:text-sm"
+                dir={urduUi ? 'rtl' : 'ltr'}
+                lang={urduUi ? 'ur' : polishUi ? 'pl' : 'en'}
+              >
+                {urduUi
+                  ? 'آپ کے محفوظ الفاظ اور وضاحتیں۔'
+                  : polishUi
+                    ? 'Zapisane karty słownictwa i wyjaśnienia.'
+                    : 'Your saved keywords and explanations.'}
               </p>
             </div>
           </div>
@@ -271,11 +325,11 @@ export default function SavedCardsPage() {
         <div className="mt-4 flex flex-wrap items-center gap-2" role="group" aria-label="Saved card type">
           {(
             [
-              ['all', 'All', 'الكل'],
-              ['keywords', 'Keywords', 'كلمات'],
-              ['explanations', 'Explanations', 'شروح'],
+              ['all', 'All', 'الكل', 'Wszystkie', 'تمام'],
+              ['keywords', 'Keywords', 'كلمات', 'Słownictwo', 'الفاظ'],
+              ['explanations', 'Explanations', 'شروح', 'Wyjaśnienia', 'وضاحتیں'],
             ] as const
-          ).map(([value, label, arabicLabel]) => {
+          ).map(([value, label, arabicLabel, polishLabel, urduLabel]) => {
             const active = filter === value;
             return (
               <button
@@ -287,15 +341,21 @@ export default function SavedCardsPage() {
                     ? 'min-h-11 rounded-full bg-[#D71920] px-4 text-sm font-semibold text-white'
                     : 'min-h-11 rounded-full border border-[#D5DEE8] bg-white px-4 text-sm font-semibold text-[#102D4E]'
                 }
+                dir={urduUi ? 'rtl' : arabicUi ? 'rtl' : 'ltr'}
+                lang={urduUi ? 'ur' : arabicUi ? 'ar' : polishUi ? 'pl' : 'en'}
                 onClick={() => setFilter(value)}
               >
-                {arabicUi ? arabicLabel : label}
+                {urduUi ? urduLabel : polishUi ? polishLabel : arabicUi ? arabicLabel : label}
               </button>
             );
           })}
         </div>
 
-        {loading ? <p className="mt-6 text-sm text-[#4E5D73]">Loading saved cards…</p> : null}
+        {loading ? (
+          <p className="mt-6 text-sm text-[#4E5D73]" dir={urduUi ? 'rtl' : 'ltr'} lang={urduUi ? 'ur' : polishUi ? 'pl' : 'en'}>
+            {urduUi ? 'محفوظ کارڈز لوڈ ہو رہے ہیں…' : polishUi ? 'Ładowanie zapisanych kart…' : 'Loading saved cards…'}
+          </p>
+        ) : null}
         {error ? (
           <p className="mt-6 text-sm font-medium text-[#102D4E]" role="status">
             {error}
@@ -303,11 +363,17 @@ export default function SavedCardsPage() {
         ) : null}
         {empty ? (
           <div className="mt-6 rounded-[14px] border border-[#D5DEE8] bg-white px-4 py-8 text-center shadow-[0_8px_20px_rgba(16,45,78,0.05)]">
-            <p className="text-sm font-semibold text-[#102D4E]">Nothing saved in this view.</p>
-            <p className="mt-1 text-sm text-[#4E5D73]">
-              Save a keyword or an explanation from{' '}
+            <p className="text-sm font-semibold text-[#102D4E]" dir={urduUi ? 'rtl' : 'ltr'} lang={urduUi ? 'ur' : polishUi ? 'pl' : 'en'}>
+              {urduUi ? 'اس منظر میں کچھ محفوظ نہیں۔' : polishUi ? 'Nic nie zapisano w tym widoku.' : 'Nothing saved in this view.'}
+            </p>
+            <p className="mt-1 text-sm text-[#4E5D73]" dir={urduUi ? 'rtl' : 'ltr'} lang={urduUi ? 'ur' : polishUi ? 'pl' : 'en'}>
+              {urduUi
+                ? 'مشق سے کوئی لفظ یا وضاحت محفوظ کریں: '
+                : polishUi
+                  ? 'Zapisz kartę słownictwa albo wyjaśnienie w '
+                  : 'Save a keyword or an explanation from '}
               <Link href="/practice" className="font-semibold text-[#168CBA]">
-                Practice
+                {urduUi ? 'مشق' : polishUi ? 'Ćwiczeniach' : 'Practice'}
               </Link>
               .
             </p>
@@ -323,6 +389,20 @@ export default function SavedCardsPage() {
                 englishBody: learner.explanation_en,
                 arabicTitle: learner.translation_ar,
                 arabicBody: learner.explanation_ar,
+                selected:
+                  lang === 'pl'
+                    ? { lang: 'pl', title: learner.translation_pl, body: learner.explanation_pl }
+                    : lang === 'ur'
+                      ? { lang: 'ur', title: learner.translation_ur, body: learner.explanation_ur }
+                      : lang === 'ro'
+                        ? { lang: 'ro', title: learner.translation_ro, body: learner.explanation_ro }
+                        : lang === 'bn'
+                          ? { lang: 'bn', title: learner.translation_bn, body: learner.explanation_bn }
+                          : lang === 'fa'
+                            ? { lang: 'fa', title: learner.translation_fa, body: learner.explanation_fa }
+                            : lang === 'pt'
+                              ? { lang: 'pt', title: learner.translation_pt, body: learner.explanation_pt }
+                              : null,
               });
               return (
                 <li key={`${kind}-${card.id}`} className="h-full min-w-0">
@@ -386,7 +466,7 @@ export default function SavedCardsPage() {
                             setOpenKeyword({ kind, card: learner });
                           }}
                         >
-                          View
+                          {urduUi ? 'دیکھیں' : polishUi ? 'Zobacz' : 'View'}
                         </button>
                       </div>
                     </div>
@@ -401,6 +481,20 @@ export default function SavedCardsPage() {
                 language: lang,
                 englishBody: storedArabic ? '' : card.explanation,
                 arabicBody: card.explanation_ar || (storedArabic ? card.explanation : ''),
+                selected:
+                  lang === 'pl' && card.explanation_pl
+                    ? { lang: 'pl', body: card.explanation_pl }
+                    : lang === 'ro' && card.explanation_ro
+                    ? { lang: 'ro', body: card.explanation_ro }
+                    : lang === 'bn' && card.explanation_bn
+                      ? { lang: 'bn', body: card.explanation_bn }
+                      : lang === 'fa' && card.explanation_fa
+                        ? { lang: 'fa', body: card.explanation_fa }
+                        : lang === 'pt' && card.explanation_pt
+                          ? { lang: 'pt', body: card.explanation_pt }
+                          : lang === 'ur' && card.explanation_ur
+                            ? { lang: 'ur', body: card.explanation_ur }
+                            : null,
               });
               return (
                 <li key={card.id} className="h-full min-w-0">
@@ -417,6 +511,36 @@ export default function SavedCardsPage() {
                         {arabicUi ? (
                           <p dir="rtl" lang="ar" className="mt-1 text-base font-bold leading-snug text-[#102D4E]">
                             شرح مراجعة DVSA
+                          </p>
+                        ) : null}
+                        {aidLanguage === 'ur' ? (
+                          <p dir="rtl" lang="ur" className="mt-1 text-base font-bold leading-snug text-[#102D4E]">
+                            DVSA کی نظرثانی وضاحت
+                          </p>
+                        ) : null}
+                        {aidLanguage === 'pl' ? (
+                          <p dir="ltr" lang="pl" className="mt-1 text-base font-bold leading-snug text-[#102D4E]">
+                            Wyjaśnienie do pytania DVSA
+                          </p>
+                        ) : null}
+                        {aidLanguage === 'ro' ? (
+                          <p dir="ltr" lang="ro" className="mt-1 text-base font-bold leading-snug text-[#102D4E]">
+                            Explicație de revizuire DVSA
+                          </p>
+                        ) : null}
+                        {aidLanguage === 'bn' ? (
+                          <p dir="ltr" lang="bn" className="mt-1 text-base font-bold leading-snug text-[#102D4E]">
+                            DVSA রিভিশন ব্যাখ্যা
+                          </p>
+                        ) : null}
+                        {aidLanguage === 'fa' ? (
+                          <p dir="rtl" lang="fa" className="mt-1 text-base font-bold leading-snug text-[#102D4E]">
+                            توضیح بازبینی DVSA
+                          </p>
+                        ) : null}
+                        {aidLanguage === 'pt' ? (
+                          <p dir="ltr" lang="pt" className="mt-1 text-base font-bold leading-snug text-[#102D4E]">
+                            Explicação de revisão da DVSA
                           </p>
                         ) : null}
                         <h2 dir="ltr" lang="en" className="mt-1 break-words text-[1.15rem] font-extrabold leading-tight tracking-tight text-[#102D4E]">
@@ -473,7 +597,7 @@ export default function SavedCardsPage() {
                             setOpenExplanation(card);
                           }}
                         >
-                          View
+                          {urduUi ? 'دیکھیں' : polishUi ? 'Zobacz' : 'View'}
                         </button>
                       </div>
                     </div>
@@ -488,7 +612,7 @@ export default function SavedCardsPage() {
       <PracticeKeywordDialog
         open={!!openKeyword}
         keywords={openKeyword ? [openKeyword.card] : []}
-        language={arabicUi ? 'ar' : 'en'}
+        language={aidLanguage}
         initialKeywordId={openKeyword?.card.id}
         returnFocusRef={returnFocusRef}
         performSave={openKeyword?.kind === 'legacy' ? saveLegacyKeyword : saveNewKeyword}
@@ -504,7 +628,7 @@ export default function SavedCardsPage() {
       <PracticeHintDialog
         open={!!openExplanation}
         card={openExplanation ? toHintCard(openExplanation) : null}
-        uiLanguage={arabicUi ? 'ar' : 'en'}
+        uiLanguage={aidLanguage}
         returnFocusRef={returnFocusRef}
         requestSave={
           openExplanation ? () => saveExplanation(openExplanation.id) : undefined

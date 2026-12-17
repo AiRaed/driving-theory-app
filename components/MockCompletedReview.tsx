@@ -4,9 +4,9 @@ import { useState } from 'react';
 import { PracticeExplanationHint } from '@/components/PracticeLearningAids';
 import PracticeKeywordControl from '@/components/PracticeKeywordControl';
 import QuestionKeywordScope from '@/components/QuestionKeywordScope';
-import { isLtrTranslationLang, type TranslationLang } from '@/lib/i18n/languages';
+import { isLtrTranslationLang, learningAidLanguage, type TranslationLang } from '@/lib/i18n/languages';
 import { mockCopy, mockDir } from '@/lib/mock/copy';
-import { mockOptionTranslation, mockPromptTranslation } from '@/lib/mock/display';
+import { mockLearnerExplanation, mockOptionTranslation, mockPromptTranslation } from '@/lib/mock/display';
 import {
   formatMockClock,
   moveReviewIndex,
@@ -16,6 +16,29 @@ import {
 } from '@/lib/mock/exam';
 import type { TranslationData } from '@/lib/translations';
 import { cn } from '@/lib/utils';
+
+function localeExplanation(
+  localeData: TranslationData | null,
+  topic: string,
+  questionId: string,
+  lang: TranslationLang
+): string {
+  if (!localeData || (lang !== 'pl' && lang !== 'ur' && lang !== 'ro' && lang !== 'bn' && lang !== 'pt' && lang !== 'fa')) return '';
+  const row = localeData[topic]?.[questionId] as {
+    explanationPl?: string;
+    explanationUr?: string;
+    explanationRo?: string;
+    explanationBn?: string;
+    explanationPt?: string;
+    explanationFa?: string;
+  } | undefined;
+  if (lang === 'ur') return String(row?.explanationUr || '').trim();
+  if (lang === 'ro') return String(row?.explanationRo || '').trim();
+  if (lang === 'bn') return String(row?.explanationBn || '').trim();
+  if (lang === 'pt') return String(row?.explanationPt || '').trim();
+  if (lang === 'fa') return String(row?.explanationFa || '').trim();
+  return String(row?.explanationPl || '').trim();
+}
 
 function AnswerFace({
   answer,
@@ -71,7 +94,7 @@ export default function MockCompletedReview({
   const [reviewOpen, setReviewOpen] = useState(false);
   const [reviewIndex, setReviewIndex] = useState(0);
   const dir = mockDir(lang);
-  const aidLanguage = lang === 'ar' ? 'ar' : 'en';
+  const aidLanguage = learningAidLanguage(lang);
   const motivation =
     result.reviews.length === 0
       ? mockCopy(lang, 'perfectMotivation')
@@ -93,6 +116,11 @@ export default function MockCompletedReview({
       },
       lang,
       localeData
+    );
+    const translatedExplanation = mockLearnerExplanation(
+      lang,
+      item.explanationExtra,
+      localeExplanation(localeData, item.topic, item.questionId, lang)
     );
     return (
       <article
@@ -180,13 +208,13 @@ export default function MockCompletedReview({
                     {item.explanationAr}
                   </p>
                 ) : null}
-                {lang !== 'off' && lang !== 'ar' && item.explanationExtra?.[lang] ? (
+                {translatedExplanation ? (
                   <p
                     dir={isLtrTranslationLang(lang) ? 'ltr' : 'rtl'}
                     lang={lang}
                     className="whitespace-pre-wrap leading-relaxed text-[var(--text-secondary)]"
                   >
-                    {item.explanationExtra[lang]}
+                    {translatedExplanation}
                   </p>
                 ) : null}
               </div>
